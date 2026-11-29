@@ -1,168 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-21",
-      "id": "f841d7a6d6b4",
-      "title_ja": "MiniMax、画像生成・編集統合モデル「H3-Image」を公開",
-      "urls": [
-        "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "id": "8ece5e32cabe",
-      "title_ja": "AWS、文書向け生成AI機能「Textract Insights」をGA提供開始",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "id": "364859f834c8",
-      "title_ja": "Tencent、Hunyuan系MoEモデル「Hy4」「Hy4-flash」を公開",
-      "urls": [
-        "https://huggingface.co/tencent/Hy4-flash"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "id": "756bd32258a5",
-      "title_ja": "AWS、分散KVキャッシュでLLM推論のコストと遅延を削減",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "id": "48003ca6dcdc",
-      "title_ja": "SageMaker HyperPodに複数リージョン対応の推論ゲートウェイ",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters/"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "id": "3381c1b46b2b",
-      "title_ja": "AIが設計・検証した新CPUアーキテクチャ「Frostbite」",
-      "urls": [
-        "https://architectlabs.com/blog/frostbite"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "id": "a3fed7d591a7",
-      "title_ja": "35研究室のAIエージェントが協働する「AI科学コミュニティ」実験",
-      "urls": [
-        "https://bsky.app/profile/emollick.bsky.social/post/3n2pqcy4cbs2g"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "id": "1e52228e1c5c",
-      "title_ja": "Thinking Machines、軽量マルチモーダルモデル「Inkling 2 Mini」公開",
-      "urls": [
-        "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-        "https://huggingface.co/blog/inkling2mini",
-        "https://thinkingmachines.ai/news/inkling-2-mini/"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "id": "8145fefb47ff",
-      "title_ja": "Hebbia、GPT-6 Astraで金融リサーチの精度向上を確認",
-      "urls": [
-        "https://openai.com/business/customer-stories/hebbia"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "id": "8332904eb70b",
-      "title_ja": "Standard Bank、生成AIのリスク評価プロセスを自動化",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "id": "845fd769a93f",
-      "title_ja": "SageMaker HyperPod Slurmに観測性・ユーザー管理の拡張機能",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/introducing-managed-cluster-extensions-for-observability-and-user-management-in-amazon-sagemaker-hyperpod-slurm/"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "id": "8288c457eabd",
-      "title_ja": "Apple、Mac操作を担うAIエージェントを開発中か",
-      "urls": [
-        "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "id": "478ea25aeed3",
-      "title_ja": "AI製品ChatPRDでトークン詐欺被害が深刻化と報告",
-      "urls": [
-        "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "id": "f808ee90f673",
-      "title_ja": "OpenAI Python SDK v3.57.0がリリース",
-      "urls": [
-        "https://github.com/openai/openai-python/releases/tag/v3.57.0"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "id": "536d4386c711",
-      "title_ja": "Google Duplex、Geminiで企業への自動電話機能に進化",
-      "urls": [
-        "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "id": "701a571706ec",
-      "title_ja": "Hugging Face、モデルを実行環境に適応させる「harnessアダプタ」発表",
-      "urls": [
-        "https://huggingface.co/blog/harness-adapters-at-scale"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "id": "9a9f7eafdd9b",
-      "title_ja": "SageMaker HyperPod、GPU訓練障害診断の観測性機能を強化",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues/"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "id": "ae5a204aaba7",
-      "title_ja": "Google検索、AIチャット履歴表示のホームページに刷新",
-      "urls": [
-        "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "id": "c15425f0c7f1",
-      "title_ja": "OpenAI・Anthropicの蒸留規制強化がオープンモデル停滞の一因か",
-      "urls": [
-        "https://bsky.app/profile/emollick.bsky.social/post/3n2req7quy225"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "id": "a9abc0070a7c",
-      "title_ja": "LongCat、音声駆動動画生成モデル「Avatar 1.6」を公開",
-      "urls": [
-        "https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6"
-      ]
-    },
-    {
       "date": "2026-11-22",
       "id": "6b1a37a3501d",
       "title_ja": "AWS Quickが複数エージェント連携やフロー機能を強化",
@@ -821,6 +659,54 @@
       "title_ja": "Qwen3.8-27Bのπ適応版モデルが公開",
       "urls": [
         "https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "92c1824269f4",
+      "title_ja": "Lightricks、画像・音声対応の動画生成モデルLTX-2.5公開",
+      "urls": [
+        "https://huggingface.co/Lightricks/LTX-2.5"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "82d791fb8b44",
+      "title_ja": "Claude Codeのタスク設計が挙動に与える影響を調査",
+      "urls": [
+        "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "8b716eecbb95",
+      "title_ja": "Hugging FaceのGGUFモデルにマルウェア混入、被害2400人超",
+      "urls": [
+        "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "86dc88a31c8f",
+      "title_ja": "Sakana AI CEO、国産モデルの意義は安全保障超えた競争力強化",
+      "urls": [
+        "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "dd05f6b63cb6",
+      "title_ja": "コード生成によるAIイラストが専用画像モデルより実用的との指摘",
+      "urls": [
+        "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "id": "17ac3c70352d",
+      "title_ja": "抽象分野のAI進展が重要技術に波及との見方",
+      "urls": [
+        "https://bsky.app/profile/emollick.bsky.social/post/3n3dqyr6nnc2b"
       ]
     }
   ]

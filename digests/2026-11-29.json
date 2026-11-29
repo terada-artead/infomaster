@@ -1,0 +1,101 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T09:28:13+09:00",
+  "stats": {
+    "collected": 50,
+    "fresh": 33,
+    "selected": 6,
+    "published": 6
+  },
+  "highlights": [
+    "Lightricksが画像・音声から動画生成するLTX-2.5をHuggingFaceで公開",
+    "Hugging Face上のGGUF形式LLMモデルにマルウェア混入、2400人超が被害",
+    "Sakana AIのCEOが国産モデルの意義は安全保障以上の産業競争力強化と言及"
+  ],
+  "items": [
+    {
+      "id": "92c1824269f4",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "Lightricks、画像・音声対応の動画生成モデルLTX-2.5公開",
+      "summary_ja": "LightricksがHugging Face上に新モデル「LTX-2.5」を公開した。image-to-video、text-to-video、audio-to-videoなど複数のタスクに対応し、いいね数13852、ダウンロード数308万超を記録している。diffusion-single-file形式で提供されており、既存の動画生成パイプラインに組み込みやすい点が実務上のポイントとなる。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/Lightricks/LTX-2.5"
+        }
+      ]
+    },
+    {
+      "id": "82d791fb8b44",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Claude Codeのタスク設計が挙動に与える影響を調査",
+      "summary_ja": "タスクの与え方がClaude Codeの動作にどう影響するかを検証した予備的研究が公開された。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+        }
+      ]
+    },
+    {
+      "id": "8b716eecbb95",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "Hugging FaceのGGUFモデルにマルウェア混入、被害2400人超",
+      "summary_ja": "Hugging Face上で配布されていたGGUF形式のLLMモデルにマルウェアが仕込まれていたことが判明し、被害者数は2400人に達したと報じられている。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+        }
+      ]
+    },
+    {
+      "id": "86dc88a31c8f",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "Sakana AI CEO、国産モデルの意義は安全保障超えた競争力強化",
+      "summary_ja": "Sakana AIのCEOは、同社の国産AIモデル開発が日本の国家安全保障にとどまらず、産業競争力の強化を目的としていると述べた。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+        }
+      ]
+    },
+    {
+      "id": "dd05f6b63cb6",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "コード生成によるAIイラストが専用画像モデルより実用的との指摘",
+      "summary_ja": "2026年後半に登場したフロンティアLLMは視覚的推論やデザイン能力が向上しており、コードを介して生成する2D・3D画像の方が専用の画像生成モデルより実用的な結果を得やすいとの指摘がある。",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+        }
+      ]
+    },
+    {
+      "id": "17ac3c70352d",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "抽象分野のAI進展が重要技術に波及との見方",
+      "summary_ja": "暗号分野などの抽象的な領域でのAI進展が、一見関係のなさそうな重要技術に影響を及ぼすケースが今後増えるとの見方が示されている。",
+      "sources": [
+        {
+          "name": "Bluesky @emollick.bsky.social",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3dqyr6nnc2b"
+        }
+      ]
+    }
+  ],
+  "budget": {
+    "spent_usd": 11.7209,
+    "run_cost_usd": 0.0414,
+    "average_run_usd": 0.0903,
+    "runs_recorded": 121
+  }
+}

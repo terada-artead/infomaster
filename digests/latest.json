@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T10:53:30+09:00",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T09:28:13+09:00",
   "stats": {
     "collected": 50,
     "fresh": 33,
@@ -8,94 +8,94 @@
     "published": 6
   },
   "highlights": [
-    "Meta、画像・動画セグメンテーションモデルSAM3を公開",
-    "Google、DeepCrossAttentionで推論速度最大3倍を実現",
-    "Kimi for Scienceが科学的アイデア創出を支援"
+    "Lightricksが画像・音声から動画生成するLTX-2.5をHuggingFaceで公開",
+    "Hugging Face上のGGUF形式LLMモデルにマルウェア混入、2400人超が被害",
+    "Sakana AIのCEOが国産モデルの意義は安全保障以上の産業競争力強化と言及"
   ],
   "items": [
     {
-      "id": "f2bc736c0ee7",
+      "id": "92c1824269f4",
       "importance": "high",
       "category": "product",
-      "title_ja": "Meta、セグメンテーションモデル「SAM3」をHugging Faceで公開",
-      "summary_ja": "Metaが画像・動画のマスク生成（セグメンテーション）に対応した新モデル「facebook/sam3」をHugging Faceに公開した。公開後すぐにいいね8374件、ダウンロード172万件超と大きな反響を集めている。transformers/safetensors形式で提供されており、既存のHugging Faceパイプラインにそのまま組み込んでセグメンテーションタスクに利用できる点が実務上のメリットとなる。",
+      "title_ja": "Lightricks、画像・音声対応の動画生成モデルLTX-2.5公開",
+      "summary_ja": "LightricksがHugging Face上に新モデル「LTX-2.5」を公開した。image-to-video、text-to-video、audio-to-videoなど複数のタスクに対応し、いいね数13852、ダウンロード数308万超を記録している。diffusion-single-file形式で提供されており、既存の動画生成パイプラインに組み込みやすい点が実務上のポイントとなる。",
       "sources": [
         {
           "name": "Hugging Face",
-          "url": "https://huggingface.co/facebook/sam3"
+          "url": "https://huggingface.co/Lightricks/LTX-2.5"
         }
       ]
     },
     {
-      "id": "990f58ceeb05",
+      "id": "82d791fb8b44",
       "importance": "medium",
       "category": "product",
-      "title_ja": "Google、DeepCrossAttentionで推論を最大3倍高速化",
-      "summary_ja": "Googleが新しいアテンション手法DeepCrossAttentionを発表し、同等のモデル品質を保ちながら最大3倍の高速化を達成したと報告している。",
+      "title_ja": "Claude Codeのタスク設計が挙動に与える影響を調査",
+      "summary_ja": "タスクの与え方がClaude Codeの動作にどう影響するかを検証した予備的研究が公開された。",
       "sources": [
         {
           "name": "Hacker News",
-          "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
         }
       ]
     },
     {
-      "id": "c2bd79531046",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "Trainium3でLTX-2.5動画生成を実施",
-      "summary_ja": "Hugging FaceのブログでAWSのTrainium3チップを用いたLTX-2.5による動画生成の事例が紹介された。",
-      "sources": [
-        {
-          "name": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/video-trainium3"
-        }
-      ]
-    },
-    {
-      "id": "aa1371a3feb2",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "「Kimi for Science」、科学的アイデア創出を支援と発表",
-      "summary_ja": "Kimiが科学研究向けの新機能「Kimi for Science」を発表し、より多くの科学的アイデアの創出を可能にするとしている。",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://www.kimi.ai/news/kimi-for-science-program"
-        }
-      ]
-    },
-    {
-      "id": "ce72d87d424c",
+      "id": "8b716eecbb95",
       "importance": "medium",
       "category": "business",
-      "title_ja": "携帯電話で誰にでも個別支援を安価に提供可能との指摘",
-      "summary_ja": "研究者が、どの言語でも携帯電話を持つ誰にでも優れた個別人間支援に相当するものを安価に提供できる段階に来ていると指摘し、教育・医療・開発分野の難問解決への野心が不足していると述べた。",
+      "title_ja": "Hugging FaceのGGUFモデルにマルウェア混入、被害2400人超",
+      "summary_ja": "Hugging Face上で配布されていたGGUF形式のLLMモデルにマルウェアが仕込まれていたことが判明し、被害者数は2400人に達したと報じられている。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+        }
+      ]
+    },
+    {
+      "id": "86dc88a31c8f",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "Sakana AI CEO、国産モデルの意義は安全保障超えた競争力強化",
+      "summary_ja": "Sakana AIのCEOは、同社の国産AIモデル開発が日本の国家安全保障にとどまらず、産業競争力の強化を目的としていると述べた。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+        }
+      ]
+    },
+    {
+      "id": "dd05f6b63cb6",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "コード生成によるAIイラストが専用画像モデルより実用的との指摘",
+      "summary_ja": "2026年後半に登場したフロンティアLLMは視覚的推論やデザイン能力が向上しており、コードを介して生成する2D・3D画像の方が専用の画像生成モデルより実用的な結果を得やすいとの指摘がある。",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+        }
+      ]
+    },
+    {
+      "id": "17ac3c70352d",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "抽象分野のAI進展が重要技術に波及との見方",
+      "summary_ja": "暗号分野などの抽象的な領域でのAI進展が、一見関係のなさそうな重要技術に影響を及ぼすケースが今後増えるとの見方が示されている。",
       "sources": [
         {
           "name": "Bluesky @emollick.bsky.social",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3b62phpek2b"
-        }
-      ]
-    },
-    {
-      "id": "dbede62d4d71",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "Qwen3.8-27Bのπ適応版モデルが公開",
-      "summary_ja": "harness-hubがLoRAとGRPOを用いたエージェント向けモデル「Qwen3.8-27B-pi-adapted」をHugging Faceで公開した。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted"
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3dqyr6nnc2b"
         }
       ]
     }
   ],
   "budget": {
-    "spent_usd": 11.6795,
-    "run_cost_usd": 0.0392,
-    "average_run_usd": 0.0918,
-    "runs_recorded": 120
+    "spent_usd": 11.7209,
+    "run_cost_usd": 0.0414,
+    "average_run_usd": 0.0903,
+    "runs_recorded": 121
   }
 }
