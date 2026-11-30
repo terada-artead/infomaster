@@ -1,0 +1,166 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T10:15:39+09:00",
+  "stats": {
+    "collected": 51,
+    "fresh": 35,
+    "selected": 12,
+    "published": 11
+  },
+  "highlights": [
+    "Thinking Machines LabがInkling 2 Mini公開、GGUF量子化版も登場",
+    "Anthropicが理論暗号解析で大きな進展と報じられる",
+    "インドのAIコーディング支援Rocketが資金難で事業終了"
+  ],
+  "items": [
+    {
+      "id": "1e52228e1c5c",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "Thinking Machines LabがマルチモーダルモデルInkling 2 Miniを公開",
+      "summary_ja": "Thinking Machines Labがテキスト・画像入力に対応するMoE構成のマルチモーダルモデル「Inkling 2 Mini」をApache 2.0ライセンスで公開した。エージェント型システムやコーディング支援、RAGなど幅広い用途を想定している。Unsloth提供のGGUF量子化版も既に公開されており、UD-Q4_K_M等の量子化で元モデルに近い出力一致率を保ちつつllama.cppやUnsloth経由でのローカル実行・ファインチューニングが可能になっている。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+        }
+      ]
+    },
+    {
+      "id": "090d8ba26feb",
+      "importance": "medium",
+      "category": "new_model",
+      "title_ja": "Anthropicが理論暗号解析で大きな進展と報じられる",
+      "summary_ja": "AnthropicがAIを用いた理論暗号解析で大きな進展を遂げたとHacker Newsで報じられている。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
+        }
+      ]
+    },
+    {
+      "id": "5e3b6c9f20fc",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Google Antigravityのカスタムエージェント機能でクォータ消費4倍の不具合",
+      "summary_ja": "Google AntigravityのACPで「custom-agent」を使用すると、トークンあたりのクォータ消費が通常の4倍になる問題が報告されている。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+        }
+      ]
+    },
+    {
+      "id": "6b99468b971a",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "印コーディング支援Rocket、資金調達中止で事業終了",
+      "summary_ja": "LovableやReplitのインド版競合であったRocketが、投資家による予定していた資金調達の取りやめを受けて数ヶ月分の運転資金しか残らず、事業を終了した。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+        }
+      ]
+    },
+    {
+      "id": "e7e8cb3d14ff",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "Simon WillisonがLennyのポッドキャストでコーディングAIの変化を語る",
+      "summary_ja": "Simon WillisonがLenny's Podcastに再出演し、過去1年間でコーディングエージェントの普及によりソフトウェア開発がどう変化したかを議論した。",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+        }
+      ]
+    },
+    {
+      "id": "cb97ae290e88",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "中国製オープンモデル、蒸留対策下でも性能向上続く",
+      "summary_ja": "Ethan Mollickの分析によると、中国の蒸留対策は一定の効果を見せているものの、中国のオープンウェイトモデルは今秋も性能向上を続けた一方、米国のクローズドモデルはそれ以上の速度で進化し、能力差が拡大していると報じられている。",
+      "sources": [
+        {
+          "name": "Bluesky @emollick.bsky.social",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3gfjqsx322b"
+        }
+      ]
+    },
+    {
+      "id": "36c9d589cbcc",
+      "importance": "medium",
+      "category": "new_model",
+      "title_ja": "Aleph-AlphaがドイツのMoE推論モデルKolibri-1.1を公開",
+      "summary_ja": "Aleph-AlphaがドイツのMoE構成の推論特化テキスト生成モデル「Kolibri-1.1」を公開した。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1.1"
+        }
+      ]
+    },
+    {
+      "id": "400c8653c500",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "Nvidia製チップ中国流出、4件の連邦訴訟で9.74億ドル相当判明",
+      "summary_ja": "4件の連邦訴訟により、総額9.74億ドル相当のNvidia製チップおよびサーバーが中国に流出していた経路が明らかになったと報じられている。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://ailately.com/articles/chip-smuggling-route-to-china"
+        }
+      ]
+    },
+    {
+      "id": "d50884f5fc3a",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "数学問題解決プラットフォームLeft to Solveの運用データ",
+      "summary_ja": "新設された数学問題解決サイト「Left to Solve」でのサイト開設以降の解決済み・審査待ち問題数が報告され、学術界が小規模な新知見を吸収する仕組みを持たない課題を示している。",
+      "sources": [
+        {
+          "name": "Bluesky @emollick.bsky.social",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3hv2mgfwk2b"
+        }
+      ]
+    },
+    {
+      "id": "271e1bbd8b38",
+      "importance": "medium",
+      "category": "new_model",
+      "title_ja": "KRAFTONがテキスト生成モデルRaon-1-miniを公開",
+      "summary_ja": "KRAFTONがApache 2.0ライセンスでテキスト生成モデル「Raon-1-mini」を公開した。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/KRAFTON/Raon-1-mini"
+        }
+      ]
+    },
+    {
+      "id": "4950e643e6de",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Gemini利用でGoogleアカウントが凍結された事例が報告",
+      "summary_ja": "Gemini利用に関連してGoogleアカウントが凍結されたとする事例がHacker Newsで報告されている。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://twitter.com/complex_maths/status/2126864616538165581"
+        }
+      ]
+    }
+  ],
+  "budget": {
+    "spent_usd": 11.7765,
+    "run_cost_usd": 0.0556,
+    "average_run_usd": 0.0873,
+    "runs_recorded": 122
+  }
+}

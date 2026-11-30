@@ -1,62 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-22",
-      "id": "6b1a37a3501d",
-      "title_ja": "AWS Quickが複数エージェント連携やフロー機能を強化",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/"
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "id": "4bdb6d39f683",
-      "title_ja": "Transformers v5.24.0にThinking Machines製マルチモーダルモデル追加",
-      "urls": [
-        "https://github.com/huggingface/transformers/releases/tag/v5.24.0"
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "id": "85d0c5a4a983",
-      "title_ja": "Metaが2030年ネットゼロ目標を再検討",
-      "urls": [
-        "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/"
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "id": "1376e40b20c3",
-      "title_ja": "Apple、単眼深度推定モデルDepth Pro 2を公開",
-      "urls": [
-        "https://huggingface.co/apple/DepthPro2"
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "id": "be21ba74d256",
-      "title_ja": "NVIDIAが軽量モデルNemotron-3.5-Bolt-E4Bを公開",
-      "urls": [
-        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB"
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "id": "bf485886c9d7",
-      "title_ja": "リーマン予想のLean形式検証が話題に",
-      "urls": [
-        "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "id": "552aaf9e3350",
-      "title_ja": "Inworld、音声分離モデルVoice Isolatorを公開",
-      "urls": [
-        "https://huggingface.co/inworld/voice-isolator"
-      ]
-    },
-    {
       "date": "2026-11-23",
       "id": "8c9d1d1bd769",
       "title_ja": "Anthropicの2028年電力計画、ガス87%・石炭11%",
@@ -707,6 +651,94 @@
       "title_ja": "抽象分野のAI進展が重要技術に波及との見方",
       "urls": [
         "https://bsky.app/profile/emollick.bsky.social/post/3n3dqyr6nnc2b"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": "1e52228e1c5c",
+      "title_ja": "Thinking Machines LabがマルチモーダルモデルInkling 2 Miniを公開",
+      "urls": [
+        "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": "090d8ba26feb",
+      "title_ja": "Anthropicが理論暗号解析で大きな進展と報じられる",
+      "urls": [
+        "https://twitter.com/AndrewCurran_/status/2127127873802911864"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": "5e3b6c9f20fc",
+      "title_ja": "Google Antigravityのカスタムエージェント機能でクォータ消費4倍の不具合",
+      "urls": [
+        "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": "6b99468b971a",
+      "title_ja": "印コーディング支援Rocket、資金調達中止で事業終了",
+      "urls": [
+        "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": "e7e8cb3d14ff",
+      "title_ja": "Simon WillisonがLennyのポッドキャストでコーディングAIの変化を語る",
+      "urls": [
+        "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": "cb97ae290e88",
+      "title_ja": "中国製オープンモデル、蒸留対策下でも性能向上続く",
+      "urls": [
+        "https://bsky.app/profile/emollick.bsky.social/post/3n3gfjqsx322b"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": "36c9d589cbcc",
+      "title_ja": "Aleph-AlphaがドイツのMoE推論モデルKolibri-1.1を公開",
+      "urls": [
+        "https://huggingface.co/Aleph-Alpha/Kolibri-1.1"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": "400c8653c500",
+      "title_ja": "Nvidia製チップ中国流出、4件の連邦訴訟で9.74億ドル相当判明",
+      "urls": [
+        "https://ailately.com/articles/chip-smuggling-route-to-china"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": "d50884f5fc3a",
+      "title_ja": "数学問題解決プラットフォームLeft to Solveの運用データ",
+      "urls": [
+        "https://bsky.app/profile/emollick.bsky.social/post/3n3hv2mgfwk2b"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": "271e1bbd8b38",
+      "title_ja": "KRAFTONがテキスト生成モデルRaon-1-miniを公開",
+      "urls": [
+        "https://huggingface.co/KRAFTON/Raon-1-mini"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": "4950e643e6de",
+      "title_ja": "Gemini利用でGoogleアカウントが凍結された事例が報告",
+      "urls": [
+        "https://twitter.com/complex_maths/status/2126864616538165581"
       ]
     }
   ]
