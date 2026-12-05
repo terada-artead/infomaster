@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T05:08:38+09:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T10:42:50+09:00",
   "stats": {
-    "collected": 95,
-    "fresh": 88,
+    "collected": 82,
+    "fresh": 80,
     "selected": 0,
     "published": 0
   },
@@ -12,7 +12,7 @@
   "budget": {
     "spent_usd": 11.7765,
     "run_cost_usd": 0,
-    "average_run_usd": 0.0749,
-    "runs_recorded": 124
+    "average_run_usd": 0.0688,
+    "runs_recorded": 125
   }
 }
