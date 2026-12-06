@@ -1,18 +1,186 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T10:42:50+09:00",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T09:54:46+09:00",
   "stats": {
-    "collected": 82,
-    "fresh": 80,
-    "selected": 0,
-    "published": 0
+    "collected": 66,
+    "fresh": 64,
+    "selected": 28,
+    "published": 11
   },
-  "highlights": [],
-  "items": [],
+  "highlights": [
+    "OpenAIとAnthropicがインターネット暗号の脆弱性を共同発表",
+    "AmazonがSWEタスク特化の1.1兆パラメータMoEモデルErgoを公開",
+    "QwenがVLM新モデルQwen3.8-27BをHugging Faceで公開"
+  ],
+  "items": [
+    {
+      "id": "ca26bca182f6",
+      "importance": "high",
+      "category": "new_model",
+      "title_ja": "Qwen3.8-27B、画像対応の新モデルがHugging Faceに登場",
+      "summary_ja": "Alibabaの新モデルQwen/Qwen3.8-27BがHugging Faceで公開され、image-text-to-textタスクに対応する。Apache 2.0ライセンスで提供され、公開直後から高いダウンロード数といいね数を記録しており、VLM用途での採用検討が進みやすい。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/Qwen/Qwen3.8-27B"
+        }
+      ]
+    },
+    {
+      "id": "4f74d0be6288",
+      "importance": "high",
+      "category": "business",
+      "title_ja": "OpenAIとAnthropic、インターネット暗号の脆弱性を共同発表",
+      "summary_ja": "両社は未公開モデルのテスト中に、インターネットセキュリティを支える暗号方式の数学的な脆弱性を別々に発見し、米政府に速やかに報告したと共同声明で明らかにした。この脆弱性はNISTの耐量子暗号標準には影響せず、直ちに脅威になるものではないとしつつ、両社は耐量子暗号への移行を数年単位ではなく数カ月単位で加速するよう政府に求めている。実務上は、依存するTLS等の暗号実装のアップデート計画を前倒しで検討する材料になる。",
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        },
+        {
+          "name": "Bluesky @emollick.bsky.social",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wviv6m6c2d"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        },
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+        }
+      ]
+    },
+    {
+      "id": "c3885bfd5623",
+      "importance": "high",
+      "category": "new_model",
+      "title_ja": "Amazon、ソフトウェア工学特化の1.1兆パラメータMoEモデルErgoを公開",
+      "summary_ja": "Amazonは、ソフトウェア工学とエージェント型ワークフロー向けのオープンウェイトモデルErgoを発表した。1.1兆パラメータ・アクティブ55億パラメータのMoE構成で1Mトークンのコンテキストウィンドウを持ち、DeepSWEで74.2%、Terminal-Bench 4.0で46.2%を記録している。Amazon Bedrockで毎秒400トークン以上の生成速度を実現し、Turboモードではプレビューで2,200トークン/秒に達するため、コーディングエージェント用途での速度・コスト効率を重視する開発者にとって選択肢が増える。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo"
+        }
+      ]
+    },
+    {
+      "id": "7bbde4382a9f",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "Inkling-2-MiniのGGUF量子化版をunslothが公開",
+      "summary_ja": "Thinking MachinesのMoEモデルInkling-2-MiniをベースにしたGGUF量子化版がunslothからHugging Faceに公開され、image-text-to-textタスクに対応する。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
+        }
+      ]
+    },
+    {
+      "id": "8070e13f8298",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "OpenAIの年換算売上、500億ドル規模と報じられる",
+      "summary_ja": "OpenAIの年換算売上が四半期では横ばいの約500億ドルにとどまったと報じられており、同社は新フロンティアモデル2種の請求に問題があったと説明している。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+        }
+      ]
+    },
+    {
+      "id": "ff9b767423a0",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "Mistral、大規模コードベース向けコーディングエージェントVibeを発表",
+      "summary_ja": "MistralがVibeという名称の、大規模なコードベースの扱いを想定したコーディングエージェントを発表した。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://mistral.ai/products/vibe/"
+        }
+      ]
+    },
+    {
+      "id": "5b5935909a68",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "YouTube、完全AI生成楽曲の収益分配を制限",
+      "summary_ja": "YouTubeは「完全にAI生成」された楽曲をサブスクリプションの収益分配対象から除外すると発表したが、削除や全面的な収益化停止までは行わない。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+        }
+      ]
+    },
+    {
+      "id": "82e48de6d5fb",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "AIが実際に企業を興すベンチマーク「Make Me a Million-Bench」登場",
+      "summary_ja": "AIエージェントが実世界で企業を立ち上げる能力を測る新ベンチマーク「Make Me a Million-Bench」が公開された。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://andonlabs.com/evals/mmm-bench"
+        }
+      ]
+    },
+    {
+      "id": "31a5d4a34c03",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "OpenAI、ファイルシステム操作用MCPツール「mcpfs」を公開",
+      "summary_ja": "OpenAIがMCP（Model Context Protocol）対応のファイルシステム操作ツール群「mcpfs」を公開した。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/openai/mcpfs"
+        }
+      ]
+    },
+    {
+      "id": "0b498806f574",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "OpenRouterのGPT-4/3.5ラベル付きエンドポイントが実際は別モデル",
+      "summary_ja": "OpenRouterで「GPT-4」「GPT-3.5」と表示されるエンドポイントが実際にはGPT-4.1 miniや4oに転送されていることが指摘され、旧モデルを前提とした研究の再現が困難になっている。",
+      "sources": [
+        {
+          "name": "Bluesky @emollick.bsky.social",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d"
+        }
+      ]
+    },
+    {
+      "id": "3a75fd8ad4b0",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "OpenAI Python SDK v3.65.0がリリース",
+      "summary_ja": "openai-pythonのv3.65.0が公開され、Completions APIの使用量・コストを完了ウィンドウ単位でグループ化する機能が追加された。",
+      "sources": [
+        {
+          "name": "GitHub openai/openai-python",
+          "url": "https://github.com/openai/openai-python/releases/tag/v3.65.0"
+        }
+      ]
+    }
+  ],
   "budget": {
-    "spent_usd": 11.7765,
-    "run_cost_usd": 0,
-    "average_run_usd": 0.0688,
-    "runs_recorded": 125
+    "spent_usd": 11.8553,
+    "run_cost_usd": 0.0788,
+    "average_run_usd": 0.0671,
+    "runs_recorded": 126
   }
 }

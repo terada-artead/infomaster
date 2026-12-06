@@ -1,54 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-28",
-      "id": "f2bc736c0ee7",
-      "title_ja": "Meta、セグメンテーションモデル「SAM3」をHugging Faceで公開",
-      "urls": [
-        "https://huggingface.co/facebook/sam3"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "id": "990f58ceeb05",
-      "title_ja": "Google、DeepCrossAttentionで推論を最大3倍高速化",
-      "urls": [
-        "https://research.google/blog/supercharging-transformer-residual-connections/"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "id": "c2bd79531046",
-      "title_ja": "Trainium3でLTX-2.5動画生成を実施",
-      "urls": [
-        "https://huggingface.co/blog/video-trainium3"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "id": "aa1371a3feb2",
-      "title_ja": "「Kimi for Science」、科学的アイデア創出を支援と発表",
-      "urls": [
-        "https://www.kimi.ai/news/kimi-for-science-program"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "id": "ce72d87d424c",
-      "title_ja": "携帯電話で誰にでも個別支援を安価に提供可能との指摘",
-      "urls": [
-        "https://bsky.app/profile/emollick.bsky.social/post/3n3b62phpek2b"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "id": "dbede62d4d71",
-      "title_ja": "Qwen3.8-27Bのπ適応版モデルが公開",
-      "urls": [
-        "https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted"
-      ]
-    },
-    {
       "date": "2026-11-29",
       "id": "92c1824269f4",
       "title_ja": "Lightricks、画像・音声対応の動画生成モデルLTX-2.5公開",
@@ -182,6 +134,99 @@
       "title_ja": "Gemini利用でGoogleアカウントが凍結された事例が報告",
       "urls": [
         "https://twitter.com/complex_maths/status/2126864616538165581"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "ca26bca182f6",
+      "title_ja": "Qwen3.8-27B、画像対応の新モデルがHugging Faceに登場",
+      "urls": [
+        "https://huggingface.co/Qwen/Qwen3.8-27B"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "4f74d0be6288",
+      "title_ja": "OpenAIとAnthropic、インターネット暗号の脆弱性を共同発表",
+      "urls": [
+        "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "https://bsky.app/profile/emollick.bsky.social/post/3n3wviv6m6c2d",
+        "https://www.anthropic.com/news/joint-statement-cryptography",
+        "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "c3885bfd5623",
+      "title_ja": "Amazon、ソフトウェア工学特化の1.1兆パラメータMoEモデルErgoを公開",
+      "urls": [
+        "https://huggingface.co/Amazon-FMR/Ergo"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "7bbde4382a9f",
+      "title_ja": "Inkling-2-MiniのGGUF量子化版をunslothが公開",
+      "urls": [
+        "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "8070e13f8298",
+      "title_ja": "OpenAIの年換算売上、500億ドル規模と報じられる",
+      "urls": [
+        "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "ff9b767423a0",
+      "title_ja": "Mistral、大規模コードベース向けコーディングエージェントVibeを発表",
+      "urls": [
+        "https://mistral.ai/products/vibe/"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "5b5935909a68",
+      "title_ja": "YouTube、完全AI生成楽曲の収益分配を制限",
+      "urls": [
+        "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "82e48de6d5fb",
+      "title_ja": "AIが実際に企業を興すベンチマーク「Make Me a Million-Bench」登場",
+      "urls": [
+        "https://andonlabs.com/evals/mmm-bench"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "31a5d4a34c03",
+      "title_ja": "OpenAI、ファイルシステム操作用MCPツール「mcpfs」を公開",
+      "urls": [
+        "https://github.com/openai/mcpfs"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "0b498806f574",
+      "title_ja": "OpenRouterのGPT-4/3.5ラベル付きエンドポイントが実際は別モデル",
+      "urls": [
+        "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": "3a75fd8ad4b0",
+      "title_ja": "OpenAI Python SDK v3.65.0がリリース",
+      "urls": [
+        "https://github.com/openai/openai-python/releases/tag/v3.65.0"
       ]
     }
   ]
