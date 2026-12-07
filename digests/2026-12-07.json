@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T10:08:28+09:00",
+  "stats": {
+    "collected": 56,
+    "fresh": 52,
+    "selected": 23,
+    "published": 12
+  },
+  "highlights": [
+    "Baiduが0.5Bパラメータで画像をSVG化する新モデルを公開",
+    "IBMのGranite Docling V2 2Bが文書構造化OCRで高精度を達成",
+    "Apple、AIエージェント向けApp Store構想が報道で浮上"
+  ],
+  "items": [
+    {
+      "id": "59a89b432895",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "Baidu、画像をSVGに変換する軽量モデルUnlimited-SVGを公開",
+      "summary_ja": "Baiduが、DeepSeek-OCRをベースに任意の画像を構造化・編集可能なSVGへ変換するマルチモーダルモデル「Unlimited-SVG」を公開した。活性化パラメータはわずか0.5Bで、DeepEncoderにより2048×2048画像を1024の視覚トークンに圧縮し、小さな文字や細い線も保持しつつ長大なSVG生成（1万トークン超）のボトルネックを解消している。Hugging Face SpacesおよびModelScopeでデモが利用可能で、画像からベクター素材を自動生成するワークフローへの応用が見込める。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG"
+        }
+      ]
+    },
+    {
+      "id": "6f962f2646f3",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "MAI Transcribe 2.5、新世代の音声認識モデルとして公開",
+      "summary_ja": "音声認識モデル「MAI Transcribe 2.5」がHacker Newsで紹介された。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
+        }
+      ]
+    },
+    {
+      "id": "15f7ae1fa1a4",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "IBM、文書構造を保持するGranite Docling V2 2Bを公開",
+      "summary_ja": "IBMのDoclingチームが、ページ画像を見出し・表・数式・画像キャプションなどを含む独自マークアップ言語「DocLang」に変換する小型VLM「Granite Docling V2 2B」を公開した。10種のベンチマーク・2万ページ超で content 1-NED 95.8%を達成し、既存モデルを上回る精度を示した。docling-coreでMarkdown・HTML・JSONへの出力も可能で、文書解析パイプラインに組み込みやすい。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
+        }
+      ]
+    },
+    {
+      "id": "ce12d6ce94ea",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Google、細胞応答予測用モデルCellGemma-E4Bを公開",
+      "summary_ja": "Google DeepMindが、Gemma 4 E4Bアーキテクチャをベースに摂動に対する細胞応答予測向けにファインチューニングした軽量モデル「CellGemma」を公開した。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/google/cellgemma-e4b"
+        }
+      ]
+    },
+    {
+      "id": "75e5dd0c4a7c",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Gemini API、会話途中でのシステム指示変更に対応",
+      "summary_ja": "Gemini APIが会話の途中でシステム指示を変更できる機能をサポートした。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+        }
+      ]
+    },
+    {
+      "id": "2d5f451276cd",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "Apple、AIエージェント向けApp Store構想が報道で浮上",
+      "summary_ja": "Bloombergのマーク・ガーマン氏の報道によると、AppleはSiriをエージェント型AIに拡張する一環として、サードパーティのAIエージェント向けApp Store的な仕組みを検討していると伝えられている。",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+        }
+      ]
+    },
+    {
+      "id": "1340e8f9aae7",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "OpenAI CFO、広告収益「30億ドルのラン・レート」発言を訂正",
+      "summary_ja": "OpenAIのCFOが、以前言及した広告収益「30億ドルのラン・レート」は単に1日分の数値を年換算したものだったと明らかにした。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://twitter.com/ns123abc/status/2128911006709457268"
+        }
+      ]
+    },
+    {
+      "id": "2a85c7e34ed3",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "バイブコーディング企業Anything、評価額100億円規模から1年でAIアプリビルダー終了",
+      "summary_ja": "AIアプリビルダーを手がけるAnythingが、評価額1億ドル到達から約1年でサービスを終了し、顧客にはライバルのReplitへの移行を推奨している。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+        }
+      ]
+    },
+    {
+      "id": "15836b6a47a7",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "数学研究者向けオープンソースAIアシスタントの信頼性議論",
+      "summary_ja": "オープンソースモデルを数学研究者にとって信頼できるリサーチアシスタントにする取り組みがHacker Newsで議論されている。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+        }
+      ]
+    },
+    {
+      "id": "389582f99437",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "ChatGPT・Claude・Geminiに広がる回答内インタラクティブ表現",
+      "summary_ja": "ChatGPT、Claude、Geminiの回答に小さな図解やシミュレーションを埋め込む「インライン体験」が広がっていると、専門家が指摘している。",
+      "sources": [
+        {
+          "name": "Bluesky @emollick.bsky.social",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3zr3ti6rk2l"
+        }
+      ]
+    },
+    {
+      "id": "457c231f2452",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "Datasette、SQLiteデータ分析支援AI「Datasette Agent」を公開",
+      "summary_ja": "Datasette Advent企画の一環として、SQLiteデータベースの分析・可視化を支援するAIアシスタント「Datasette Agent」が紹介された。",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+        }
+      ]
+    },
+    {
+      "id": "9d0b38f89731",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "AIエージェントの記憶設計を巡る「苦い教訓」論",
+      "summary_ja": "AIエージェントのメモリ設計における「苦い教訓（bitter lesson）」についての考察がHacker Newsで話題になっている。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+        }
+      ]
+    }
+  ],
+  "budget": {
+    "spent_usd": 11.9265,
+    "run_cost_usd": 0.0712,
+    "average_run_usd": 0.0674,
+    "runs_recorded": 127
+  }
+}

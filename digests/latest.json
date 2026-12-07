@@ -1,186 +1,179 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T09:54:46+09:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T10:08:28+09:00",
   "stats": {
-    "collected": 66,
-    "fresh": 64,
-    "selected": 28,
-    "published": 11
+    "collected": 56,
+    "fresh": 52,
+    "selected": 23,
+    "published": 12
   },
   "highlights": [
-    "OpenAIとAnthropicがインターネット暗号の脆弱性を共同発表",
-    "AmazonがSWEタスク特化の1.1兆パラメータMoEモデルErgoを公開",
-    "QwenがVLM新モデルQwen3.8-27BをHugging Faceで公開"
+    "Baiduが0.5Bパラメータで画像をSVG化する新モデルを公開",
+    "IBMのGranite Docling V2 2Bが文書構造化OCRで高精度を達成",
+    "Apple、AIエージェント向けApp Store構想が報道で浮上"
   ],
   "items": [
     {
-      "id": "ca26bca182f6",
+      "id": "59a89b432895",
       "importance": "high",
-      "category": "new_model",
-      "title_ja": "Qwen3.8-27B、画像対応の新モデルがHugging Faceに登場",
-      "summary_ja": "Alibabaの新モデルQwen/Qwen3.8-27BがHugging Faceで公開され、image-text-to-textタスクに対応する。Apache 2.0ライセンスで提供され、公開直後から高いダウンロード数といいね数を記録しており、VLM用途での採用検討が進みやすい。",
+      "category": "product",
+      "title_ja": "Baidu、画像をSVGに変換する軽量モデルUnlimited-SVGを公開",
+      "summary_ja": "Baiduが、DeepSeek-OCRをベースに任意の画像を構造化・編集可能なSVGへ変換するマルチモーダルモデル「Unlimited-SVG」を公開した。活性化パラメータはわずか0.5Bで、DeepEncoderにより2048×2048画像を1024の視覚トークンに圧縮し、小さな文字や細い線も保持しつつ長大なSVG生成（1万トークン超）のボトルネックを解消している。Hugging Face SpacesおよびModelScopeでデモが利用可能で、画像からベクター素材を自動生成するワークフローへの応用が見込める。",
       "sources": [
         {
           "name": "Hugging Face",
-          "url": "https://huggingface.co/Qwen/Qwen3.8-27B"
+          "url": "https://huggingface.co/baidu/Unlimited-SVG"
         }
       ]
     },
     {
-      "id": "4f74d0be6288",
-      "importance": "high",
-      "category": "business",
-      "title_ja": "OpenAIとAnthropic、インターネット暗号の脆弱性を共同発表",
-      "summary_ja": "両社は未公開モデルのテスト中に、インターネットセキュリティを支える暗号方式の数学的な脆弱性を別々に発見し、米政府に速やかに報告したと共同声明で明らかにした。この脆弱性はNISTの耐量子暗号標準には影響せず、直ちに脅威になるものではないとしつつ、両社は耐量子暗号への移行を数年単位ではなく数カ月単位で加速するよう政府に求めている。実務上は、依存するTLS等の暗号実装のアップデート計画を前倒しで検討する材料になる。",
+      "id": "6f962f2646f3",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "MAI Transcribe 2.5、新世代の音声認識モデルとして公開",
+      "summary_ja": "音声認識モデル「MAI Transcribe 2.5」がHacker Newsで紹介された。",
       "sources": [
         {
-          "name": "OpenAI News",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-        },
+          "name": "Hacker News",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
+        }
+      ]
+    },
+    {
+      "id": "15f7ae1fa1a4",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "IBM、文書構造を保持するGranite Docling V2 2Bを公開",
+      "summary_ja": "IBMのDoclingチームが、ページ画像を見出し・表・数式・画像キャプションなどを含む独自マークアップ言語「DocLang」に変換する小型VLM「Granite Docling V2 2B」を公開した。10種のベンチマーク・2万ページ超で content 1-NED 95.8%を達成し、既存モデルを上回る精度を示した。docling-coreでMarkdown・HTML・JSONへの出力も可能で、文書解析パイプラインに組み込みやすい。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
+        }
+      ]
+    },
+    {
+      "id": "ce12d6ce94ea",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Google、細胞応答予測用モデルCellGemma-E4Bを公開",
+      "summary_ja": "Google DeepMindが、Gemma 4 E4Bアーキテクチャをベースに摂動に対する細胞応答予測向けにファインチューニングした軽量モデル「CellGemma」を公開した。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/google/cellgemma-e4b"
+        }
+      ]
+    },
+    {
+      "id": "75e5dd0c4a7c",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Gemini API、会話途中でのシステム指示変更に対応",
+      "summary_ja": "Gemini APIが会話の途中でシステム指示を変更できる機能をサポートした。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+        }
+      ]
+    },
+    {
+      "id": "2d5f451276cd",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "Apple、AIエージェント向けApp Store構想が報道で浮上",
+      "summary_ja": "Bloombergのマーク・ガーマン氏の報道によると、AppleはSiriをエージェント型AIに拡張する一環として、サードパーティのAIエージェント向けApp Store的な仕組みを検討していると伝えられている。",
+      "sources": [
         {
           "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
-        },
-        {
-          "name": "Bluesky @emollick.bsky.social",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wviv6m6c2d"
-        },
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+        }
+      ]
+    },
+    {
+      "id": "1340e8f9aae7",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "OpenAI CFO、広告収益「30億ドルのラン・レート」発言を訂正",
+      "summary_ja": "OpenAIのCFOが、以前言及した広告収益「30億ドルのラン・レート」は単に1日分の数値を年換算したものだったと明らかにした。",
+      "sources": [
         {
           "name": "Hacker News",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-        },
+          "url": "https://twitter.com/ns123abc/status/2128911006709457268"
+        }
+      ]
+    },
+    {
+      "id": "2a85c7e34ed3",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "バイブコーディング企業Anything、評価額100億円規模から1年でAIアプリビルダー終了",
+      "summary_ja": "AIアプリビルダーを手がけるAnythingが、評価額1億ドル到達から約1年でサービスを終了し、顧客にはライバルのReplitへの移行を推奨している。",
+      "sources": [
         {
           "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
-        },
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+        }
+      ]
+    },
+    {
+      "id": "15836b6a47a7",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "数学研究者向けオープンソースAIアシスタントの信頼性議論",
+      "summary_ja": "オープンソースモデルを数学研究者にとって信頼できるリサーチアシスタントにする取り組みがHacker Newsで議論されている。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+        }
+      ]
+    },
+    {
+      "id": "389582f99437",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "ChatGPT・Claude・Geminiに広がる回答内インタラクティブ表現",
+      "summary_ja": "ChatGPT、Claude、Geminiの回答に小さな図解やシミュレーションを埋め込む「インライン体験」が広がっていると、専門家が指摘している。",
+      "sources": [
+        {
+          "name": "Bluesky @emollick.bsky.social",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3zr3ti6rk2l"
+        }
+      ]
+    },
+    {
+      "id": "457c231f2452",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "Datasette、SQLiteデータ分析支援AI「Datasette Agent」を公開",
+      "summary_ja": "Datasette Advent企画の一環として、SQLiteデータベースの分析・可視化を支援するAIアシスタント「Datasette Agent」が紹介された。",
+      "sources": [
         {
           "name": "Simon Willison",
-          "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
         }
       ]
     },
     {
-      "id": "c3885bfd5623",
-      "importance": "high",
-      "category": "new_model",
-      "title_ja": "Amazon、ソフトウェア工学特化の1.1兆パラメータMoEモデルErgoを公開",
-      "summary_ja": "Amazonは、ソフトウェア工学とエージェント型ワークフロー向けのオープンウェイトモデルErgoを発表した。1.1兆パラメータ・アクティブ55億パラメータのMoE構成で1Mトークンのコンテキストウィンドウを持ち、DeepSWEで74.2%、Terminal-Bench 4.0で46.2%を記録している。Amazon Bedrockで毎秒400トークン以上の生成速度を実現し、Turboモードではプレビューで2,200トークン/秒に達するため、コーディングエージェント用途での速度・コスト効率を重視する開発者にとって選択肢が増える。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/Amazon-FMR/Ergo"
-        }
-      ]
-    },
-    {
-      "id": "7bbde4382a9f",
-      "importance": "high",
-      "category": "product",
-      "title_ja": "Inkling-2-MiniのGGUF量子化版をunslothが公開",
-      "summary_ja": "Thinking MachinesのMoEモデルInkling-2-MiniをベースにしたGGUF量子化版がunslothからHugging Faceに公開され、image-text-to-textタスクに対応する。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
-        }
-      ]
-    },
-    {
-      "id": "8070e13f8298",
+      "id": "9d0b38f89731",
       "importance": "medium",
       "category": "business",
-      "title_ja": "OpenAIの年換算売上、500億ドル規模と報じられる",
-      "summary_ja": "OpenAIの年換算売上が四半期では横ばいの約500億ドルにとどまったと報じられており、同社は新フロンティアモデル2種の請求に問題があったと説明している。",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-        }
-      ]
-    },
-    {
-      "id": "ff9b767423a0",
-      "importance": "medium",
-      "category": "tool",
-      "title_ja": "Mistral、大規模コードベース向けコーディングエージェントVibeを発表",
-      "summary_ja": "MistralがVibeという名称の、大規模なコードベースの扱いを想定したコーディングエージェントを発表した。",
+      "title_ja": "AIエージェントの記憶設計を巡る「苦い教訓」論",
+      "summary_ja": "AIエージェントのメモリ設計における「苦い教訓（bitter lesson）」についての考察がHacker Newsで話題になっている。",
       "sources": [
         {
           "name": "Hacker News",
-          "url": "https://mistral.ai/products/vibe/"
-        }
-      ]
-    },
-    {
-      "id": "5b5935909a68",
-      "importance": "medium",
-      "category": "business",
-      "title_ja": "YouTube、完全AI生成楽曲の収益分配を制限",
-      "summary_ja": "YouTubeは「完全にAI生成」された楽曲をサブスクリプションの収益分配対象から除外すると発表したが、削除や全面的な収益化停止までは行わない。",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
-        }
-      ]
-    },
-    {
-      "id": "82e48de6d5fb",
-      "importance": "medium",
-      "category": "tool",
-      "title_ja": "AIが実際に企業を興すベンチマーク「Make Me a Million-Bench」登場",
-      "summary_ja": "AIエージェントが実世界で企業を立ち上げる能力を測る新ベンチマーク「Make Me a Million-Bench」が公開された。",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://andonlabs.com/evals/mmm-bench"
-        }
-      ]
-    },
-    {
-      "id": "31a5d4a34c03",
-      "importance": "medium",
-      "category": "tool",
-      "title_ja": "OpenAI、ファイルシステム操作用MCPツール「mcpfs」を公開",
-      "summary_ja": "OpenAIがMCP（Model Context Protocol）対応のファイルシステム操作ツール群「mcpfs」を公開した。",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://github.com/openai/mcpfs"
-        }
-      ]
-    },
-    {
-      "id": "0b498806f574",
-      "importance": "medium",
-      "category": "tool",
-      "title_ja": "OpenRouterのGPT-4/3.5ラベル付きエンドポイントが実際は別モデル",
-      "summary_ja": "OpenRouterで「GPT-4」「GPT-3.5」と表示されるエンドポイントが実際にはGPT-4.1 miniや4oに転送されていることが指摘され、旧モデルを前提とした研究の再現が困難になっている。",
-      "sources": [
-        {
-          "name": "Bluesky @emollick.bsky.social",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d"
-        }
-      ]
-    },
-    {
-      "id": "3a75fd8ad4b0",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "OpenAI Python SDK v3.65.0がリリース",
-      "summary_ja": "openai-pythonのv3.65.0が公開され、Completions APIの使用量・コストを完了ウィンドウ単位でグループ化する機能が追加された。",
-      "sources": [
-        {
-          "name": "GitHub openai/openai-python",
-          "url": "https://github.com/openai/openai-python/releases/tag/v3.65.0"
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
         }
       ]
     }
   ],
   "budget": {
-    "spent_usd": 11.8553,
-    "run_cost_usd": 0.0788,
-    "average_run_usd": 0.0671,
-    "runs_recorded": 126
+    "spent_usd": 11.9265,
+    "run_cost_usd": 0.0712,
+    "average_run_usd": 0.0674,
+    "runs_recorded": 127
   }
 }

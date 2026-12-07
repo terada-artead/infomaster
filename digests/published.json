@@ -1,54 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-29",
-      "id": "92c1824269f4",
-      "title_ja": "Lightricks、画像・音声対応の動画生成モデルLTX-2.5公開",
-      "urls": [
-        "https://huggingface.co/Lightricks/LTX-2.5"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "id": "82d791fb8b44",
-      "title_ja": "Claude Codeのタスク設計が挙動に与える影響を調査",
-      "urls": [
-        "https://xinyadu.github.io/blog/claude-code-sabotage.html"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "id": "8b716eecbb95",
-      "title_ja": "Hugging FaceのGGUFモデルにマルウェア混入、被害2400人超",
-      "urls": [
-        "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "id": "86dc88a31c8f",
-      "title_ja": "Sakana AI CEO、国産モデルの意義は安全保障超えた競争力強化",
-      "urls": [
-        "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "id": "dd05f6b63cb6",
-      "title_ja": "コード生成によるAIイラストが専用画像モデルより実用的との指摘",
-      "urls": [
-        "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "id": "17ac3c70352d",
-      "title_ja": "抽象分野のAI進展が重要技術に波及との見方",
-      "urls": [
-        "https://bsky.app/profile/emollick.bsky.social/post/3n3dqyr6nnc2b"
-      ]
-    },
-    {
       "date": "2026-11-30",
       "id": "1e52228e1c5c",
       "title_ja": "Thinking Machines LabがマルチモーダルモデルInkling 2 Miniを公開",
@@ -227,6 +179,102 @@
       "title_ja": "OpenAI Python SDK v3.65.0がリリース",
       "urls": [
         "https://github.com/openai/openai-python/releases/tag/v3.65.0"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "id": "59a89b432895",
+      "title_ja": "Baidu、画像をSVGに変換する軽量モデルUnlimited-SVGを公開",
+      "urls": [
+        "https://huggingface.co/baidu/Unlimited-SVG"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "id": "6f962f2646f3",
+      "title_ja": "MAI Transcribe 2.5、新世代の音声認識モデルとして公開",
+      "urls": [
+        "https://microsoft.ai/news/mai-transcribe-2-5/"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "id": "15f7ae1fa1a4",
+      "title_ja": "IBM、文書構造を保持するGranite Docling V2 2Bを公開",
+      "urls": [
+        "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "id": "ce12d6ce94ea",
+      "title_ja": "Google、細胞応答予測用モデルCellGemma-E4Bを公開",
+      "urls": [
+        "https://huggingface.co/google/cellgemma-e4b"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "id": "75e5dd0c4a7c",
+      "title_ja": "Gemini API、会話途中でのシステム指示変更に対応",
+      "urls": [
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "id": "2d5f451276cd",
+      "title_ja": "Apple、AIエージェント向けApp Store構想が報道で浮上",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "id": "1340e8f9aae7",
+      "title_ja": "OpenAI CFO、広告収益「30億ドルのラン・レート」発言を訂正",
+      "urls": [
+        "https://twitter.com/ns123abc/status/2128911006709457268"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "id": "2a85c7e34ed3",
+      "title_ja": "バイブコーディング企業Anything、評価額100億円規模から1年でAIアプリビルダー終了",
+      "urls": [
+        "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "id": "15836b6a47a7",
+      "title_ja": "数学研究者向けオープンソースAIアシスタントの信頼性議論",
+      "urls": [
+        "https://hy.tencent.ai/research/hymath?langVersion=en"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "id": "389582f99437",
+      "title_ja": "ChatGPT・Claude・Geminiに広がる回答内インタラクティブ表現",
+      "urls": [
+        "https://bsky.app/profile/emollick.bsky.social/post/3n3zr3ti6rk2l"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "id": "457c231f2452",
+      "title_ja": "Datasette、SQLiteデータ分析支援AI「Datasette Agent」を公開",
+      "urls": [
+        "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "id": "9d0b38f89731",
+      "title_ja": "AIエージェントの記憶設計を巡る「苦い教訓」論",
+      "urls": [
+        "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
       ]
     }
   ]
