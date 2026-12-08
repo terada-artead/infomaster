@@ -1,94 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-30",
-      "id": "1e52228e1c5c",
-      "title_ja": "Thinking Machines LabがマルチモーダルモデルInkling 2 Miniを公開",
-      "urls": [
-        "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "id": "090d8ba26feb",
-      "title_ja": "Anthropicが理論暗号解析で大きな進展と報じられる",
-      "urls": [
-        "https://twitter.com/AndrewCurran_/status/2127127873802911864"
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "id": "5e3b6c9f20fc",
-      "title_ja": "Google Antigravityのカスタムエージェント機能でクォータ消費4倍の不具合",
-      "urls": [
-        "https://github.com/google-antigravity/antigravity-cli/issues/1890"
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "id": "6b99468b971a",
-      "title_ja": "印コーディング支援Rocket、資金調達中止で事業終了",
-      "urls": [
-        "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "id": "e7e8cb3d14ff",
-      "title_ja": "Simon WillisonがLennyのポッドキャストでコーディングAIの変化を語る",
-      "urls": [
-        "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "id": "cb97ae290e88",
-      "title_ja": "中国製オープンモデル、蒸留対策下でも性能向上続く",
-      "urls": [
-        "https://bsky.app/profile/emollick.bsky.social/post/3n3gfjqsx322b"
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "id": "36c9d589cbcc",
-      "title_ja": "Aleph-AlphaがドイツのMoE推論モデルKolibri-1.1を公開",
-      "urls": [
-        "https://huggingface.co/Aleph-Alpha/Kolibri-1.1"
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "id": "400c8653c500",
-      "title_ja": "Nvidia製チップ中国流出、4件の連邦訴訟で9.74億ドル相当判明",
-      "urls": [
-        "https://ailately.com/articles/chip-smuggling-route-to-china"
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "id": "d50884f5fc3a",
-      "title_ja": "数学問題解決プラットフォームLeft to Solveの運用データ",
-      "urls": [
-        "https://bsky.app/profile/emollick.bsky.social/post/3n3hv2mgfwk2b"
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "id": "271e1bbd8b38",
-      "title_ja": "KRAFTONがテキスト生成モデルRaon-1-miniを公開",
-      "urls": [
-        "https://huggingface.co/KRAFTON/Raon-1-mini"
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "id": "4950e643e6de",
-      "title_ja": "Gemini利用でGoogleアカウントが凍結された事例が報告",
-      "urls": [
-        "https://twitter.com/complex_maths/status/2126864616538165581"
-      ]
-    },
-    {
       "date": "2026-12-06",
       "id": "ca26bca182f6",
       "title_ja": "Qwen3.8-27B、画像対応の新モデルがHugging Faceに登場",
@@ -275,6 +187,169 @@
       "title_ja": "AIエージェントの記憶設計を巡る「苦い教訓」論",
       "urls": [
         "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "92c1824269f4",
+      "title_ja": "Lightricks、画像から動画生成のLTX-2.5公開",
+      "urls": [
+        "https://huggingface.co/Lightricks/LTX-2.5"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "25e08989eeb4",
+      "title_ja": "Nvidiaと中国政府の秘密契約、DeepSeekの学習に関与と判明",
+      "urls": [
+        "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "479aad624a0c",
+      "title_ja": "Qwen4-35B-A3B公開、MTPモジュールで生成速度向上",
+      "urls": [
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "35eaeaa01ebc",
+      "title_ja": "AWS、Quickのエージェント基盤「Agentic OS」を解説",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "8944fc9f4e1a",
+      "title_ja": "Telia Play、Bedrock AgentCoreでチーム所有型エージェントを運用",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "3142ec775a27",
+      "title_ja": "Carbon Arc、AgentCoreでデータパイプライン構築を数時間に短縮",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "f3ce020785b1",
+      "title_ja": "Nvidia・Microsoft・OpenAIがエージェント間連携の標準化で協業",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "8eb5062b143a",
+      "title_ja": "OpenBMB、オンデバイス向けMoEモデルMiniCPM5-15B-A2.5B公開",
+      "urls": [
+        "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "007e22ecd4c3",
+      "title_ja": "Meta、個人向けAIエージェント「Muse」をEUで提供開始",
+      "urls": [
+        "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "a3ce5f624750",
+      "title_ja": "CNX、Bedrockで企業文書対応AI「Dwight」構築",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "f4bbeef1469b",
+      "title_ja": "InstinctとDoorDash、エージェント主導の配送で提携",
+      "urls": [
+        "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "c6b5fec3df59",
+      "title_ja": "SageMaker Studio、HyperPod EKSの学習・観測機能を統合",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "d1e5b9f8c097",
+      "title_ja": "Commonwealth Bank、AgentCoreでデータ系譜エージェント構築",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "3ffdcc5ef281",
+      "title_ja": "AWSとPhylo、強化学習で生物医学データベースエージェントを最適化",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "6db4baca7435",
+      "title_ja": "Cohere、音声認識モデル「Transcribe 2」をApache 2.0で公開",
+      "urls": [
+        "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+        "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+        "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "7a170e9012b8",
+      "title_ja": "Bedrock AgentCoreとElastiCacheで文書・画像検索を高速化",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "fc8b854315f1",
+      "title_ja": "SageMaker AIでLLMのプロンプトキャッシュを活用する方法を解説",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "f0b7861735bd",
+      "title_ja": "AgentCore Gateway、複数サービスの認証を一元化",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "db356eed1e42",
+      "title_ja": "AWS Quick、ダッシュボードとデータセットをエージェント会話に統合",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "id": "7672424dabc5",
+      "title_ja": "Bedrock AgentCoreにPolicyによるコンテンツ安全ガードレール機能",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/"
       ]
     }
   ]
