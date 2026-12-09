@@ -1,295 +1,295 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T15:26:33+09:00",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T13:06:01+09:00",
   "stats": {
-    "collected": 91,
-    "fresh": 86,
-    "selected": 40,
+    "collected": 97,
+    "fresh": 89,
+    "selected": 37,
     "published": 20
   },
   "highlights": [
-    "Nvidia・中国政府間の秘密契約がDeepSeekの学習に利用と判明",
-    "OpenAI・Nvidia・MicrosoftがAIエージェント間連携の標準化で連携",
-    "Qwen4-35B-A3BやLTX-2.5など新モデルが相次いで公開"
+    "AmazonがTranscribeの同期API提供、数秒で文字起こし完了",
+    "vllm v0.35.0公開、Kimi K3.1 ProなどをBlackwell/MI355Xで対応",
+    "Niantic SpatialがVega発表、写真から高速3Dマップ生成"
   ],
   "items": [
     {
-      "id": "92c1824269f4",
+      "id": "0535feeffd64",
       "importance": "high",
-      "category": "new_model",
-      "title_ja": "Lightricks、画像から動画生成のLTX-2.5公開",
-      "summary_ja": "LightricksがHugging Faceにimage-to-video、text-to-video等複数タスクに対応したLTX-2.5を公開した。いいね数14,666、ダウンロード数316万件超と高い注目を集めており、動画生成を自社パイプラインに組み込む際の有力な選択肢になる。",
+      "category": "product",
+      "title_ja": "Amazon Transcribe、同期APIで数秒文字起こし",
+      "summary_ja": "Amazon Transcribeに同期処理のTranscribeAudio APIが追加された。音声ファイルを1回のリクエストで送信するだけで数秒以内に全文を返し、ジョブ開始やステータスポーリング、ストリーミング接続の管理が不要になる。バッチ処理相当の精度を保ったまま実装を簡略化できるため、短尺音声の即時文字起こしを扱うアプリケーションの実装コストを下げられる。",
       "sources": [
         {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/Lightricks/LTX-2.5"
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/"
         }
       ]
     },
     {
-      "id": "25e08989eeb4",
+      "id": "63cc90e12195",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "vllm v0.35.0リリース、Kimi K3.1 Pro対応など大型更新",
+      "summary_ja": "vllm-projectがv0.35.0をリリースし、571人の貢献者による1709コミットを含む。新モデルとしてKimi K3.1 ProがNVIDIA BlackwellとAMD MI355Xで専用のデコード・DCP・P/D分離機能とともに提供可能になったほか、Tencent HY4やThinking Machines Inkling 2など複数モデルの対応が追加された。推論基盤を自前で運用するエンジニアは、これらの新モデル対応とハードウェア最適化の恩恵をすぐに受けられる。",
+      "sources": [
+        {
+          "name": "GitHub vllm-project/vllm",
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+        }
+      ]
+    },
+    {
+      "id": "086798cdbde2",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "OdysseyのワールドモデルをB200で高速化、Hopper比2.1倍",
+      "summary_ja": "ワールドモデルのリアルタイム推論はレイテンシが製品上の制約となるため、OdysseyはAWSのForward Deployed Engineeringと協力しH100からB200への移行を実施した。Amazon EC2 P6-B200インスタンスでの最適化により、BlackwellのHopperに対する高速化率は1.6倍から2.1倍に向上した。リアルタイム性が求められる推論ワークロードの移行事例として、GPU選定やチューニングの参考になる。",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/"
+        }
+      ]
+    },
+    {
+      "id": "f63e5d0156b1",
       "importance": "high",
       "category": "business",
-      "title_ja": "Nvidiaと中国政府の秘密契約、DeepSeekの学習に関与と判明",
-      "summary_ja": "DeepSeekが2024年にフロンティアLLMを学習する際、Nvidiaと中国政府の間の秘密契約の対象となった技術を使用していたことが明らかになった。米国の輸出規制の実効性や、中国AI企業のキャッチアップの背景を理解する上で重要な情報であり、今後の地政学的リスク評価に影響する。",
+      "title_ja": "PerplexityのComputer、NVIDIA基盤で社内生産性向上",
+      "summary_ja": "Perplexityはクラウドからユーザーのローカルマシンへエージェントを拡張するPerplexity Computerを展開し、NVIDIAアクセラレーテッドコンピューティングとNemotronオープンモデルを採用している。NVIDIA社内では、このエージェント基盤が社内知識と外部調査を連携させ、現場業務から経営戦略、コンプライアンス対応まで幅広い業務の効率化に使われている。",
+      "sources": [
+        {
+          "name": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
+        }
+      ]
+    },
+    {
+      "id": "e197f2b6f671",
+      "importance": "high",
+      "category": "funding",
+      "title_ja": "Inco AI、AIエージェントで推論高速化を目指し45億円調達",
+      "summary_ja": "設立6カ月のスタートアップInco AIが4500万ドルを調達し、AIエージェントを使って他のAIの推論を高速かつ低コストにする技術を開発している。研究成果を無償公開しつつも、高価なチップを扱うエンジニアリングの知見で優位性を維持する戦略を取っている。",
       "sources": [
         {
           "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+          "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
         }
       ]
     },
     {
-      "id": "479aad624a0c",
+      "id": "bf46f0cae61e",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "Niantic Spatial、写真から3Dマップ生成するVega発表",
+      "summary_ja": "Pokémon Go開発元からスピンオフしたNiantic Spatialが、写真とセンサーデータから現実世界の正確な3Dマップを従来より高速に生成するAIモデルVegaを発表した。同社はこのモデルが機械の現実世界ナビゲーションを支援すると説明しており、ロボティクスや空間認識アプリケーションへの応用が見込まれる。",
+      "sources": [
+        {
+          "name": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+        }
+      ]
+    },
+    {
+      "id": "125d883b78bc",
       "importance": "high",
       "category": "new_model",
-      "title_ja": "Qwen4-35B-A3B公開、MTPモジュールで生成速度向上",
-      "summary_ja": "QwenがHugging FaceにQwen4-35B-A3Bを公開し、Transformers・vLLM・SGLang等に対応する。Multi-Token Prediction（MTP）モジュールを更新し生成速度を改善しており、本体の重みは変更されていないため出力品質は維持されるとしている。本番運用にはQwen CloudのAPIサービスも提供されており、自社ホストとマネージドAPIの両方から選択できる。",
+      "title_ja": "リアルタイム動画生成モデルVidu S3公開",
+      "summary_ja": "Hugging Faceにリアルタイムのアバターおよびビデオエディティング生成に対応したVidu S3が公開された。複数のコンシューマー向けGPUで1080pのストリーミングが可能で、Pro/Miniバックボーンとオフライン推論にも対応している。",
       "sources": [
         {
           "name": "Hugging Face",
-          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+          "url": "https://huggingface.co/GensPI/Vidu-S3"
         }
       ]
     },
     {
-      "id": "35eaeaa01ebc",
+      "id": "fb828fc93bb9",
       "importance": "high",
       "category": "product",
-      "title_ja": "AWS、Quickのエージェント基盤「Agentic OS」を解説",
-      "summary_ja": "AWSはQuickが長時間稼働するエージェントを管理する「エージェントOS」の仕組みを公開した。決定論的なコーディネーターが隔離されたワーカーを統制し、追記専用のイベントログでセッションを維持することでクラッシュ耐性を確保しており、この仕組みはStrands AgentsとAI Functionsとしてオープンソース化されている。実際にエージェント基盤を自前実装する際の設計指針として参考になる。",
+      "title_ja": "2bit量子化の27Bモデル、Ternary-Bonsai公開",
+      "summary_ja": "llama.cpp向けGGUF形式の2bit三値量子化モデルTernary-Bonsai-2.5-27Bが公開され、CUDA・Metal環境でのオンデバイス推論に対応している。",
       "sources": [
         {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/"
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
         }
       ]
     },
     {
-      "id": "8944fc9f4e1a",
-      "importance": "high",
-      "category": "business",
-      "title_ja": "Telia Play、Bedrock AgentCoreでチーム所有型エージェントを運用",
-      "summary_ja": "通信事業者Telia Playは各チームが自領域のエージェントを所有し、共有のオーケストレーション層の下で稼働させる構成をAmazon Bedrock AgentCore上に構築した。すべてのやり取りでアイデンティティを検証し、書き込み操作には人間の確認を挟む設計で、最初のエージェントはサポート対応工数を約90%削減した。エンタープライズでのAIパイロットを本番化する際の組織設計の参考になる。",
+      "id": "bc6025967d0f",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Google、画像編集強化のNano Banana 3を発表",
+      "summary_ja": "GoogleがNano Banana 3を発表し、物体の識別精度向上や画像のレイヤー分割、複数ターンにわたる編集に対応した画像生成モデルとしてGoogle検索にも統合された。",
       "sources": [
         {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/"
+          "name": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+        },
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+        },
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
         }
       ]
     },
     {
-      "id": "3142ec775a27",
-      "importance": "high",
-      "category": "business",
-      "title_ja": "Carbon Arc、AgentCoreでデータパイプライン構築を数時間に短縮",
-      "summary_ja": "データインフラのスタートアップCarbon ArcはAmazon Bedrock AgentCoreを使い、従来は手書きコードで中央値59日かかっていたパイプラインのオンボーディングを、自動実行約2.5時間に短縮した。エンジニアはパイプラインを手作業で構築する代わりに、生成された結果をレビュー・承認する役割に変わっている。",
-      "sources": [
-        {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/"
-        }
-      ]
-    },
-    {
-      "id": "f3ce020785b1",
-      "importance": "high",
-      "category": "business",
-      "title_ja": "Nvidia・Microsoft・OpenAIがエージェント間連携の標準化で協業",
-      "summary_ja": "OpenAI、Nvidia、Microsoft、Notionが参加する新たな取り組みが、異なるプラットフォーム間でAIエージェントを接続することを目指している。各社は「Interoperable Context」と呼ばれる新旧の標準を採用し、エージェント間でスキルやプラグイン、指示を共有できるようにすることを表明した。",
+      "id": "0984068ac188",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Canva、プラットフォーム全体を操作するAIエージェントCora投入",
+      "summary_ja": "Canvaは成長鈍化とレイオフを経て、プレゼンやドキュメント、サイト、動画などを自動生成できるAIエージェント「Cora」を新たに提供開始した。",
       "sources": [
         {
           "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+          "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+        },
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
         }
       ]
     },
     {
-      "id": "8eb5062b143a",
-      "importance": "high",
+      "id": "1e52228e1c5c",
+      "importance": "medium",
       "category": "new_model",
-      "title_ja": "OpenBMB、オンデバイス向けMoEモデルMiniCPM5-15B-A2.5B公開",
-      "summary_ja": "OpenBMBがスマートフォンやPC上でのオンデバイスエージェント向けに設計されたMoEモデルMiniCPM5-15B-A2.5Bを公開した。iPhone 18 Pro Maxでは52トークン/秒のデコード速度を達成し、Codex、Claude Code、DeepSeek Harness等のエージェントハーネスと互換性があり、ユーザーのプライベートデータを端末内に保持できる。",
+      "title_ja": "Thinking Machines、マルチモーダルモデルInkling 2 Mini公開",
+      "summary_ja": "Thinking Machines Labがテキストと画像入力に対応するオープンウェイトのマルチモーダルモデルInkling 2 Miniを、Apache 2.0ライセンスで公開した。",
       "sources": [
         {
           "name": "Hugging Face",
-          "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
         }
       ]
     },
     {
-      "id": "007e22ecd4c3",
+      "id": "4816f202c85e",
       "importance": "medium",
       "category": "product",
-      "title_ja": "Meta、個人向けAIエージェント「Muse」をEUで提供開始",
-      "summary_ja": "MetaはパーソナルAIエージェント「Muse」をEUで提供開始し、アプリやWhatsApp上でチャットしてタスクを依頼できる。",
+      "title_ja": "科学論文検索向け埋め込みモデルSPECTER3公開",
+      "summary_ja": "Hugging Faceが科学論文検索や特許検索向けの埋め込みモデルSPECTER3を公開した。",
       "sources": [
         {
-          "name": "Meta Newsroom",
-          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/allenai/specter3"
         }
       ]
     },
     {
-      "id": "a3ce5f624750",
+      "id": "d597b0ae3437",
       "importance": "medium",
       "category": "business",
-      "title_ja": "CNX、Bedrockで企業文書対応AI「Dwight」構築",
-      "summary_ja": "CNX ResourcesはAWSパートナーPariveda社と共にAmazon Bedrock上で統制されたエンタープライズAIを構築し、76TBの文書とSnowflakeデータレイクに引用付きで回答するアシスタント「Dwight」を運用している。",
+      "title_ja": "CentralSquare、AI駆動開発の実践事例を公開",
+      "summary_ja": "CentralSquare TechnologiesがKiroとClaude Codeを用いたAI駆動開発ライフサイクルをAWSワークショップで実践し、適用できた領域とそうでなかった領域についての知見をまとめた。",
       "sources": [
         {
           "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/"
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/"
         }
       ]
     },
     {
-      "id": "f4bbeef1469b",
+      "id": "0f00f1037769",
       "importance": "medium",
-      "category": "business",
-      "title_ja": "InstinctとDoorDash、エージェント主導の配送で提携",
-      "summary_ja": "InstinctとDoorDashが提携し、AIエージェントによる食品配送の自動化を進める。",
+      "category": "funding",
+      "title_ja": "Concept、AIエージェント育成支援に18億円調達",
+      "summary_ja": "スタートアップConceptが、企業の目標や役割をAIエージェントに理解させる訓練手法の開発のため1800万ドルを調達した。",
       "sources": [
         {
           "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+          "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
         }
       ]
     },
     {
-      "id": "c6b5fec3df59",
+      "id": "50454235b460",
       "importance": "medium",
-      "category": "product",
-      "title_ja": "SageMaker Studio、HyperPod EKSの学習・観測機能を統合",
-      "summary_ja": "Amazon SageMaker Studioに、SageMaker HyperPod EKS向けの学習ジョブ送信・モデルデプロイ・観測機能が追加され、Kubernetesマニフェスト作成やkubectlコマンド実行なしでPyTorchやRayのジョブを操作できるようになった。",
+      "category": "funding",
+      "title_ja": "Grubhub共同創業者のBites、AIネイティブ注文で6億円調達",
+      "summary_ja": "Grubhub共同創業者が立ち上げたAIネイティブ食品注文スタートアップBitesが、ChatGPTなどのAIアシスタント経由で消費者とレストランを直接つなぐモデルで600万ドルを調達した。",
       "sources": [
         {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/"
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
         }
       ]
     },
     {
-      "id": "d1e5b9f8c097",
-      "importance": "medium",
-      "category": "business",
-      "title_ja": "Commonwealth Bank、AgentCoreでデータ系譜エージェント構築",
-      "summary_ja": "Commonwealth Bank of AustraliaはAWS生成AIイノベーションセンターと共にAmazon Bedrock AgentCoreとAmazon Neptune Analytics上でデータ系譜アプリ「CommDataIQ」を構築し、影響分析の時間を50%以上短縮した。",
-      "sources": [
-        {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/"
-        }
-      ]
-    },
-    {
-      "id": "3ffdcc5ef281",
+      "id": "aa07a61aa0f8",
       "importance": "medium",
       "category": "business",
-      "title_ja": "AWSとPhylo、強化学習で生物医学データベースエージェントを最適化",
-      "summary_ja": "AWSとPhyloはAmazon Bedrock AgentCoreとRLツールキットを用いて生物医学データベースエージェントを強化学習で訓練し、精度を47.8%から73.2%に向上、フロンティアモデルのトークン使用量を75%削減した。",
+      "title_ja": "AIゲーム生成研究、AI進化に追い越され公開",
+      "summary_ja": "ウォートン校の研究チームが、AIにゲームを作らせるためのスキャフォールディング研究を半年進めた結果、AI自体の性能向上により研究の必要性がなくなったとして成果とツールを公開した。",
       "sources": [
         {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/"
+          "name": "Bluesky @emollick.bsky.social",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n46bdfvy522a"
         }
       ]
     },
     {
-      "id": "6db4baca7435",
+      "id": "9d9823e93f22",
       "importance": "medium",
-      "category": "product",
-      "title_ja": "Cohere、音声認識モデル「Transcribe 2」をApache 2.0で公開",
-      "summary_ja": "Cohereが通常版とnano版の2種類からなる新しい音声認識モデル「Transcribe 2」をApache 2.0ライセンスで公開した。",
+      "category": "business",
+      "title_ja": "Millennium、OpenAIとの提携を拡大",
+      "summary_ja": "投資会社MillenniumがChatGPTとCodexへのアクセスを複数年契約で拡大し、OpenAIのエンジニアとの協業を継続する。",
       "sources": [
         {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
-        },
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/millennium-expands-openai-access"
+        }
+      ]
+    },
+    {
+      "id": "ce34a5ed73c7",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Nori、家庭管理向けAIエージェントSuperNoriを公開",
+      "summary_ja": "スタートアップNoriが、食事計画や食料品注文、電話対応、書類整理などを行う家庭向けAIエージェントSuperNoriを発表した。",
+      "sources": [
         {
-          "name": "GitHub huggingface/transformers",
-          "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0"
-        },
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+        }
+      ]
+    },
+    {
+      "id": "c3fa0b8576eb",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "AIデータセンターのチップ需要、自動車価格に影響",
+      "summary_ja": "AIデータセンター向けのチップ需要増加によりメモリチップが不足し、自動車メーカーが必要とするチップ供給が逼迫して車両価格上昇につながっている。",
+      "sources": [
+        {
+          "name": "Ars Technica AI",
+          "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
+        }
+      ]
+    },
+    {
+      "id": "de77ce4ef05a",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "オンデバイス音声認識ツールEarshotを公開",
+      "summary_ja": "開発者が933MBの音声認識モデルをONNX変換・4bit量子化してサイズを縮小し、ブラウザのWebAssembly上で動作する端末完結型の音声テキスト変換ツールEarshotを公開した。",
+      "sources": [
         {
           "name": "Simon Willison",
-          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
-        },
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
-        }
-      ]
-    },
-    {
-      "id": "7a170e9012b8",
-      "importance": "medium",
-      "category": "tool",
-      "title_ja": "Bedrock AgentCoreとElastiCacheで文書・画像検索を高速化",
-      "summary_ja": "ドキュメントごとの再処理を避けるため、Amazon Bedrock AgentCoreとAmazon ElastiCacheを用いた多層キャッシュを構築し、追質問にミリ秒未満のレイテンシで応答できるようにした。",
-      "sources": [
-        {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/"
-        }
-      ]
-    },
-    {
-      "id": "fc8b854315f1",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "SageMaker AIでLLMのプロンプトキャッシュを活用する方法を解説",
-      "summary_ja": "Amazon SageMaker AI上でSGLangのプレフィックスキャッシュを有効化することで、オープンウェイトLLMのリアルタイムエンドポイントの初回トークン時間・スループット・コストを改善する方法が紹介された。",
-      "sources": [
-        {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/"
-        }
-      ]
-    },
-    {
-      "id": "f0b7861735bd",
-      "importance": "medium",
-      "category": "tool",
-      "title_ja": "AgentCore Gateway、複数サービスの認証を一元化",
-      "summary_ja": "Amazon Bedrock AgentCore Gatewayは3LO・2LO・IAMの3つの認証方式を単一のMCPエンドポイントに統合し、エージェントコード側で個別の認証情報を扱う必要をなくす。",
-      "sources": [
-        {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/"
-        }
-      ]
-    },
-    {
-      "id": "db356eed1e42",
-      "importance": "medium",
-      "category": "tool",
-      "title_ja": "AWS Quick、ダッシュボードとデータセットをエージェント会話に統合",
-      "summary_ja": "AWS QuickはMCPとAmazon Bedrock AgentCoreを使い、ダッシュボードとデータセット、エージェントを一つの会話に統合し、ユーザーがデータソースを指定しなくても適切な情報源から回答できるアーキテクチャを示した。",
-      "sources": [
-        {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/"
-        }
-      ]
-    },
-    {
-      "id": "7672424dabc5",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "Bedrock AgentCoreにPolicyによるコンテンツ安全ガードレール機能",
-      "summary_ja": "Amazon Bedrock AgentCore GatewayにPolicy機能とBedrock Guardrailsを組み合わせ、ゲートウェイ境界でリクエストとツール出力を評価し、有害なコンテンツをエージェントに届く前にブロックできるようになった。",
-      "sources": [
-        {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/"
+          "url": "https://simonwillison.net/2026/Dec/8/earshot/"
         }
       ]
     }
   ],
   "budget": {
-    "spent_usd": 12.0513,
-    "run_cost_usd": 0.1248,
-    "average_run_usd": 0.0705,
-    "runs_recorded": 128
+    "spent_usd": 12.1678,
+    "run_cost_usd": 0.1165,
+    "average_run_usd": 0.0698,
+    "runs_recorded": 129
   }
 }

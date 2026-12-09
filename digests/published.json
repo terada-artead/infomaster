@@ -351,6 +351,169 @@
       "urls": [
         "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/"
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "0535feeffd64",
+      "title_ja": "Amazon Transcribe、同期APIで数秒文字起こし",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "63cc90e12195",
+      "title_ja": "vllm v0.35.0リリース、Kimi K3.1 Pro対応など大型更新",
+      "urls": [
+        "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "086798cdbde2",
+      "title_ja": "OdysseyのワールドモデルをB200で高速化、Hopper比2.1倍",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "f63e5d0156b1",
+      "title_ja": "PerplexityのComputer、NVIDIA基盤で社内生産性向上",
+      "urls": [
+        "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "e197f2b6f671",
+      "title_ja": "Inco AI、AIエージェントで推論高速化を目指し45億円調達",
+      "urls": [
+        "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "bf46f0cae61e",
+      "title_ja": "Niantic Spatial、写真から3Dマップ生成するVega発表",
+      "urls": [
+        "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "125d883b78bc",
+      "title_ja": "リアルタイム動画生成モデルVidu S3公開",
+      "urls": [
+        "https://huggingface.co/GensPI/Vidu-S3"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "fb828fc93bb9",
+      "title_ja": "2bit量子化の27Bモデル、Ternary-Bonsai公開",
+      "urls": [
+        "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "bc6025967d0f",
+      "title_ja": "Google、画像編集強化のNano Banana 3を発表",
+      "urls": [
+        "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+        "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+        "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "0984068ac188",
+      "title_ja": "Canva、プラットフォーム全体を操作するAIエージェントCora投入",
+      "urls": [
+        "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+        "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "1e52228e1c5c",
+      "title_ja": "Thinking Machines、マルチモーダルモデルInkling 2 Mini公開",
+      "urls": [
+        "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "4816f202c85e",
+      "title_ja": "科学論文検索向け埋め込みモデルSPECTER3公開",
+      "urls": [
+        "https://huggingface.co/blog/allenai/specter3"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "d597b0ae3437",
+      "title_ja": "CentralSquare、AI駆動開発の実践事例を公開",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "0f00f1037769",
+      "title_ja": "Concept、AIエージェント育成支援に18億円調達",
+      "urls": [
+        "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "50454235b460",
+      "title_ja": "Grubhub共同創業者のBites、AIネイティブ注文で6億円調達",
+      "urls": [
+        "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "aa07a61aa0f8",
+      "title_ja": "AIゲーム生成研究、AI進化に追い越され公開",
+      "urls": [
+        "https://bsky.app/profile/emollick.bsky.social/post/3n46bdfvy522a"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "9d9823e93f22",
+      "title_ja": "Millennium、OpenAIとの提携を拡大",
+      "urls": [
+        "https://openai.com/index/millennium-expands-openai-access"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "ce34a5ed73c7",
+      "title_ja": "Nori、家庭管理向けAIエージェントSuperNoriを公開",
+      "urls": [
+        "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "c3fa0b8576eb",
+      "title_ja": "AIデータセンターのチップ需要、自動車価格に影響",
+      "urls": [
+        "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "de77ce4ef05a",
+      "title_ja": "オンデバイス音声認識ツールEarshotを公開",
+      "urls": [
+        "https://simonwillison.net/2026/Dec/8/earshot/"
+      ]
     }
   ]
 }

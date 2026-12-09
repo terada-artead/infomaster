@@ -1,0 +1,295 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T13:06:01+09:00",
+  "stats": {
+    "collected": 97,
+    "fresh": 89,
+    "selected": 37,
+    "published": 20
+  },
+  "highlights": [
+    "AmazonがTranscribeの同期API提供、数秒で文字起こし完了",
+    "vllm v0.35.0公開、Kimi K3.1 ProなどをBlackwell/MI355Xで対応",
+    "Niantic SpatialがVega発表、写真から高速3Dマップ生成"
+  ],
+  "items": [
+    {
+      "id": "0535feeffd64",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "Amazon Transcribe、同期APIで数秒文字起こし",
+      "summary_ja": "Amazon Transcribeに同期処理のTranscribeAudio APIが追加された。音声ファイルを1回のリクエストで送信するだけで数秒以内に全文を返し、ジョブ開始やステータスポーリング、ストリーミング接続の管理が不要になる。バッチ処理相当の精度を保ったまま実装を簡略化できるため、短尺音声の即時文字起こしを扱うアプリケーションの実装コストを下げられる。",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/"
+        }
+      ]
+    },
+    {
+      "id": "63cc90e12195",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "vllm v0.35.0リリース、Kimi K3.1 Pro対応など大型更新",
+      "summary_ja": "vllm-projectがv0.35.0をリリースし、571人の貢献者による1709コミットを含む。新モデルとしてKimi K3.1 ProがNVIDIA BlackwellとAMD MI355Xで専用のデコード・DCP・P/D分離機能とともに提供可能になったほか、Tencent HY4やThinking Machines Inkling 2など複数モデルの対応が追加された。推論基盤を自前で運用するエンジニアは、これらの新モデル対応とハードウェア最適化の恩恵をすぐに受けられる。",
+      "sources": [
+        {
+          "name": "GitHub vllm-project/vllm",
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+        }
+      ]
+    },
+    {
+      "id": "086798cdbde2",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "OdysseyのワールドモデルをB200で高速化、Hopper比2.1倍",
+      "summary_ja": "ワールドモデルのリアルタイム推論はレイテンシが製品上の制約となるため、OdysseyはAWSのForward Deployed Engineeringと協力しH100からB200への移行を実施した。Amazon EC2 P6-B200インスタンスでの最適化により、BlackwellのHopperに対する高速化率は1.6倍から2.1倍に向上した。リアルタイム性が求められる推論ワークロードの移行事例として、GPU選定やチューニングの参考になる。",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/"
+        }
+      ]
+    },
+    {
+      "id": "f63e5d0156b1",
+      "importance": "high",
+      "category": "business",
+      "title_ja": "PerplexityのComputer、NVIDIA基盤で社内生産性向上",
+      "summary_ja": "Perplexityはクラウドからユーザーのローカルマシンへエージェントを拡張するPerplexity Computerを展開し、NVIDIAアクセラレーテッドコンピューティングとNemotronオープンモデルを採用している。NVIDIA社内では、このエージェント基盤が社内知識と外部調査を連携させ、現場業務から経営戦略、コンプライアンス対応まで幅広い業務の効率化に使われている。",
+      "sources": [
+        {
+          "name": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
+        }
+      ]
+    },
+    {
+      "id": "e197f2b6f671",
+      "importance": "high",
+      "category": "funding",
+      "title_ja": "Inco AI、AIエージェントで推論高速化を目指し45億円調達",
+      "summary_ja": "設立6カ月のスタートアップInco AIが4500万ドルを調達し、AIエージェントを使って他のAIの推論を高速かつ低コストにする技術を開発している。研究成果を無償公開しつつも、高価なチップを扱うエンジニアリングの知見で優位性を維持する戦略を取っている。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+        }
+      ]
+    },
+    {
+      "id": "bf46f0cae61e",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "Niantic Spatial、写真から3Dマップ生成するVega発表",
+      "summary_ja": "Pokémon Go開発元からスピンオフしたNiantic Spatialが、写真とセンサーデータから現実世界の正確な3Dマップを従来より高速に生成するAIモデルVegaを発表した。同社はこのモデルが機械の現実世界ナビゲーションを支援すると説明しており、ロボティクスや空間認識アプリケーションへの応用が見込まれる。",
+      "sources": [
+        {
+          "name": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+        }
+      ]
+    },
+    {
+      "id": "125d883b78bc",
+      "importance": "high",
+      "category": "new_model",
+      "title_ja": "リアルタイム動画生成モデルVidu S3公開",
+      "summary_ja": "Hugging Faceにリアルタイムのアバターおよびビデオエディティング生成に対応したVidu S3が公開された。複数のコンシューマー向けGPUで1080pのストリーミングが可能で、Pro/Miniバックボーンとオフライン推論にも対応している。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/GensPI/Vidu-S3"
+        }
+      ]
+    },
+    {
+      "id": "fb828fc93bb9",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "2bit量子化の27Bモデル、Ternary-Bonsai公開",
+      "summary_ja": "llama.cpp向けGGUF形式の2bit三値量子化モデルTernary-Bonsai-2.5-27Bが公開され、CUDA・Metal環境でのオンデバイス推論に対応している。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+        }
+      ]
+    },
+    {
+      "id": "bc6025967d0f",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Google、画像編集強化のNano Banana 3を発表",
+      "summary_ja": "GoogleがNano Banana 3を発表し、物体の識別精度向上や画像のレイヤー分割、複数ターンにわたる編集に対応した画像生成モデルとしてGoogle検索にも統合された。",
+      "sources": [
+        {
+          "name": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+        },
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+        },
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+        }
+      ]
+    },
+    {
+      "id": "0984068ac188",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Canva、プラットフォーム全体を操作するAIエージェントCora投入",
+      "summary_ja": "Canvaは成長鈍化とレイオフを経て、プレゼンやドキュメント、サイト、動画などを自動生成できるAIエージェント「Cora」を新たに提供開始した。",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+        },
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+        }
+      ]
+    },
+    {
+      "id": "1e52228e1c5c",
+      "importance": "medium",
+      "category": "new_model",
+      "title_ja": "Thinking Machines、マルチモーダルモデルInkling 2 Mini公開",
+      "summary_ja": "Thinking Machines Labがテキストと画像入力に対応するオープンウェイトのマルチモーダルモデルInkling 2 Miniを、Apache 2.0ライセンスで公開した。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+        }
+      ]
+    },
+    {
+      "id": "4816f202c85e",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "科学論文検索向け埋め込みモデルSPECTER3公開",
+      "summary_ja": "Hugging Faceが科学論文検索や特許検索向けの埋め込みモデルSPECTER3を公開した。",
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/allenai/specter3"
+        }
+      ]
+    },
+    {
+      "id": "d597b0ae3437",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "CentralSquare、AI駆動開発の実践事例を公開",
+      "summary_ja": "CentralSquare TechnologiesがKiroとClaude Codeを用いたAI駆動開発ライフサイクルをAWSワークショップで実践し、適用できた領域とそうでなかった領域についての知見をまとめた。",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/"
+        }
+      ]
+    },
+    {
+      "id": "0f00f1037769",
+      "importance": "medium",
+      "category": "funding",
+      "title_ja": "Concept、AIエージェント育成支援に18億円調達",
+      "summary_ja": "スタートアップConceptが、企業の目標や役割をAIエージェントに理解させる訓練手法の開発のため1800万ドルを調達した。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+        }
+      ]
+    },
+    {
+      "id": "50454235b460",
+      "importance": "medium",
+      "category": "funding",
+      "title_ja": "Grubhub共同創業者のBites、AIネイティブ注文で6億円調達",
+      "summary_ja": "Grubhub共同創業者が立ち上げたAIネイティブ食品注文スタートアップBitesが、ChatGPTなどのAIアシスタント経由で消費者とレストランを直接つなぐモデルで600万ドルを調達した。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
+        }
+      ]
+    },
+    {
+      "id": "aa07a61aa0f8",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "AIゲーム生成研究、AI進化に追い越され公開",
+      "summary_ja": "ウォートン校の研究チームが、AIにゲームを作らせるためのスキャフォールディング研究を半年進めた結果、AI自体の性能向上により研究の必要性がなくなったとして成果とツールを公開した。",
+      "sources": [
+        {
+          "name": "Bluesky @emollick.bsky.social",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n46bdfvy522a"
+        }
+      ]
+    },
+    {
+      "id": "9d9823e93f22",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "Millennium、OpenAIとの提携を拡大",
+      "summary_ja": "投資会社MillenniumがChatGPTとCodexへのアクセスを複数年契約で拡大し、OpenAIのエンジニアとの協業を継続する。",
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/millennium-expands-openai-access"
+        }
+      ]
+    },
+    {
+      "id": "ce34a5ed73c7",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Nori、家庭管理向けAIエージェントSuperNoriを公開",
+      "summary_ja": "スタートアップNoriが、食事計画や食料品注文、電話対応、書類整理などを行う家庭向けAIエージェントSuperNoriを発表した。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+        }
+      ]
+    },
+    {
+      "id": "c3fa0b8576eb",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "AIデータセンターのチップ需要、自動車価格に影響",
+      "summary_ja": "AIデータセンター向けのチップ需要増加によりメモリチップが不足し、自動車メーカーが必要とするチップ供給が逼迫して車両価格上昇につながっている。",
+      "sources": [
+        {
+          "name": "Ars Technica AI",
+          "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
+        }
+      ]
+    },
+    {
+      "id": "de77ce4ef05a",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "オンデバイス音声認識ツールEarshotを公開",
+      "summary_ja": "開発者が933MBの音声認識モデルをONNX変換・4bit量子化してサイズを縮小し、ブラウザのWebAssembly上で動作する端末完結型の音声テキスト変換ツールEarshotを公開した。",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/8/earshot/"
+        }
+      ]
+    }
+  ],
+  "budget": {
+    "spent_usd": 12.1678,
+    "run_cost_usd": 0.1165,
+    "average_run_usd": 0.0698,
+    "runs_recorded": 129
+  }
+}
