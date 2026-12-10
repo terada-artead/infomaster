@@ -514,6 +514,166 @@
       "urls": [
         "https://simonwillison.net/2026/Dec/8/earshot/"
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "f2944333fc3d",
+      "title_ja": "AI創薬スタートアップValkai、評価額15億ドルでシリーズB調達",
+      "urls": [
+        "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "670ef1c5ca3b",
+      "title_ja": "Kimi K3.1 Pro、サイバー領域でClaude Mythos 5と同等性能",
+      "urls": [
+        "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "2973dea73102",
+      "title_ja": "Anthropic、Claudeアーティファクトのアプリストア「Explore」発表",
+      "urls": [
+        "https://claude.com/resources/articles/explore-artifacts"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "752407b3f175",
+      "title_ja": "AWS AgentCore、エージェント型決済機能を追加",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "8c2df18285f9",
+      "title_ja": "Hercules、業務アプリ自動生成のバイブコーディングで41億円調達",
+      "urls": [
+        "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "8f147ba9fed4",
+      "title_ja": "米国でオープンウェイトAIモデル公開を制限する法案草案が浮上",
+      "urls": [
+        "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "d4fdf6e8fbc0",
+      "title_ja": "OpenAI、クエリごとのエネルギー・水使用量データを公開",
+      "urls": [
+        "https://bsky.app/profile/emollick.bsky.social/post/3n4bcingo722v"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "8e6b1c07d0ac",
+      "title_ja": "MazdaとOpenAI、Astraで自動車設計を共同検討",
+      "urls": [
+        "https://openai.com/index/mazda-openai-automotive-design-astra"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "943c5e21e1fb",
+      "title_ja": "World Mechanics、AIニューラルネットワーク解釈で30億円調達し設立",
+      "urls": [
+        "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "3f211fa93f58",
+      "title_ja": "Reflection Robotics、電子機器製造向けで1.2億円のシード調達",
+      "urls": [
+        "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "394475ebb23c",
+      "title_ja": "Meta、5種の脳デバイス対応の統合脳モデルを発表",
+      "urls": [
+        "https://github.com/facebookresearch/universal-brain"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "3774a79705a1",
+      "title_ja": "Anthropic SDK Python v2.19.0がリリース",
+      "urls": [
+        "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "638e4d02c75f",
+      "title_ja": "Google、医療特化モデルMedGemma-2-26B-A4B-itを公開",
+      "urls": [
+        "https://huggingface.co/google/medgemma-2-26B-A4B-it"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "5bbdcb7ea144",
+      "title_ja": "元X製品責任者、ボット識別の信頼基盤スタートアップFoilを設立",
+      "urls": [
+        "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "1d6d97387a99",
+      "title_ja": "AgentPhone、AIエージェント専用電話番号サービスで4.5億円調達",
+      "urls": [
+        "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "9c0851c31e47",
+      "title_ja": "ニューラルネットワークの重み自体を学習するモデル「Theta」発表",
+      "urls": [
+        "https://weightspacelabs.ai/theta/"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "6c41414defb5",
+      "title_ja": "ComfyUI v0.48.0リリース、Ideogram 4.6対応",
+      "urls": [
+        "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "c780fca3156b",
+      "title_ja": "3BパラメータのエージェントモデルNanbeige4.3-3B公開",
+      "urls": [
+        "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "24af17d4f6e9",
+      "title_ja": "Google AI Ultraプラン、対応コーディングエージェントで利用可能に",
+      "urls": [
+        "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": "0c95bfcf4aa2",
+      "title_ja": "AI投資のジェボンズパラドックスに陰りとの研究",
+      "urls": [
+        "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
+      ]
     }
   ]
 }

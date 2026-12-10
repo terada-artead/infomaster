@@ -1,295 +1,283 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T13:06:01+09:00",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T17:12:58+09:00",
   "stats": {
-    "collected": 97,
-    "fresh": 89,
-    "selected": 37,
+    "collected": 92,
+    "fresh": 82,
+    "selected": 31,
     "published": 20
   },
   "highlights": [
-    "AmazonがTranscribeの同期API提供、数秒で文字起こし完了",
-    "vllm v0.35.0公開、Kimi K3.1 ProなどをBlackwell/MI355Xで対応",
-    "Niantic SpatialがVega発表、写真から高速3Dマップ生成"
+    "AI創薬のValkaiが評価額15億ドルでシリーズB調達",
+    "AWSがAgentCoreでエージェント型決済を実現する機能を公開",
+    "Hercules、企業向けAI自動生成アプリで41億円調達"
   ],
   "items": [
     {
-      "id": "0535feeffd64",
+      "id": "f2944333fc3d",
+      "importance": "high",
+      "category": "funding",
+      "title_ja": "AI創薬スタートアップValkai、評価額15億ドルでシリーズB調達",
+      "summary_ja": "AI創薬スタートアップValkaiが水曜日にシリーズBの資金調達を発表し、評価額は15億ドルとなった。Sequoia、Index、a16zなどが出資しており、創業から約2年の企業としては大型の調達となる。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+        }
+      ]
+    },
+    {
+      "id": "670ef1c5ca3b",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Kimi K3.1 Pro、サイバー領域でClaude Mythos 5と同等性能",
+      "summary_ja": "新しいサイバー範囲でのテストにおいて、Kimi K3.1 ProがClaude Mythos 5と同等の性能を示したと報告されている。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+        }
+      ]
+    },
+    {
+      "id": "2973dea73102",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Anthropic、Claudeアーティファクトのアプリストア「Explore」発表",
+      "summary_ja": "AnthropicがClaude向けアーティファクトを扱う新サービス「Explore」を発表した。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://claude.com/resources/articles/explore-artifacts"
+        }
+      ]
+    },
+    {
+      "id": "752407b3f175",
       "importance": "high",
       "category": "product",
-      "title_ja": "Amazon Transcribe、同期APIで数秒文字起こし",
-      "summary_ja": "Amazon Transcribeに同期処理のTranscribeAudio APIが追加された。音声ファイルを1回のリクエストで送信するだけで数秒以内に全文を返し、ジョブ開始やステータスポーリング、ストリーミング接続の管理が不要になる。バッチ処理相当の精度を保ったまま実装を簡略化できるため、短尺音声の即時文字起こしを扱うアプリケーションの実装コストを下げられる。",
+      "title_ja": "AWS AgentCore、エージェント型決済機能を追加",
+      "summary_ja": "Amazon Bedrock AgentCoreに決済機能が追加され、Stripe・PayPal・Amazon Payを単一APIで扱えるようになった。購入者承認のホスティング、署名付きマンデート、可観測性が組み込まれており、エージェントが会話内で購入まで完結できる。これによりショッピングエージェント実装のハードルが下がり、決済フローの統合作業を簡略化できる。",
       "sources": [
         {
           "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/"
+          "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/"
         }
       ]
     },
     {
-      "id": "63cc90e12195",
-      "importance": "high",
-      "category": "product",
-      "title_ja": "vllm v0.35.0リリース、Kimi K3.1 Pro対応など大型更新",
-      "summary_ja": "vllm-projectがv0.35.0をリリースし、571人の貢献者による1709コミットを含む。新モデルとしてKimi K3.1 ProがNVIDIA BlackwellとAMD MI355Xで専用のデコード・DCP・P/D分離機能とともに提供可能になったほか、Tencent HY4やThinking Machines Inkling 2など複数モデルの対応が追加された。推論基盤を自前で運用するエンジニアは、これらの新モデル対応とハードウェア最適化の恩恵をすぐに受けられる。",
-      "sources": [
-        {
-          "name": "GitHub vllm-project/vllm",
-          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
-        }
-      ]
-    },
-    {
-      "id": "086798cdbde2",
-      "importance": "high",
-      "category": "product",
-      "title_ja": "OdysseyのワールドモデルをB200で高速化、Hopper比2.1倍",
-      "summary_ja": "ワールドモデルのリアルタイム推論はレイテンシが製品上の制約となるため、OdysseyはAWSのForward Deployed Engineeringと協力しH100からB200への移行を実施した。Amazon EC2 P6-B200インスタンスでの最適化により、BlackwellのHopperに対する高速化率は1.6倍から2.1倍に向上した。リアルタイム性が求められる推論ワークロードの移行事例として、GPU選定やチューニングの参考になる。",
-      "sources": [
-        {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/"
-        }
-      ]
-    },
-    {
-      "id": "f63e5d0156b1",
+      "id": "8c2df18285f9",
       "importance": "high",
       "category": "business",
-      "title_ja": "PerplexityのComputer、NVIDIA基盤で社内生産性向上",
-      "summary_ja": "Perplexityはクラウドからユーザーのローカルマシンへエージェントを拡張するPerplexity Computerを展開し、NVIDIAアクセラレーテッドコンピューティングとNemotronオープンモデルを採用している。NVIDIA社内では、このエージェント基盤が社内知識と外部調査を連携させ、現場業務から経営戦略、コンプライアンス対応まで幅広い業務の効率化に使われている。",
-      "sources": [
-        {
-          "name": "NVIDIA Blog",
-          "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
-        }
-      ]
-    },
-    {
-      "id": "e197f2b6f671",
-      "importance": "high",
-      "category": "funding",
-      "title_ja": "Inco AI、AIエージェントで推論高速化を目指し45億円調達",
-      "summary_ja": "設立6カ月のスタートアップInco AIが4500万ドルを調達し、AIエージェントを使って他のAIの推論を高速かつ低コストにする技術を開発している。研究成果を無償公開しつつも、高価なチップを扱うエンジニアリングの知見で優位性を維持する戦略を取っている。",
+      "title_ja": "Hercules、業務アプリ自動生成のバイブコーディングで41億円調達",
+      "summary_ja": "FigをAmazonに売却した創業者が立ち上げたHerculesが、General Catalystとa16zの支援で41億円を調達した。企業が既製ソフトウェアをAI生成のカスタムアプリケーションに置き換えることを支援する狙いで、業務システムのノーコード・ローコード開発に新たな選択肢を提供する可能性がある。",
       "sources": [
         {
           "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+          "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
         }
       ]
     },
     {
-      "id": "bf46f0cae61e",
-      "importance": "high",
-      "category": "product",
-      "title_ja": "Niantic Spatial、写真から3Dマップ生成するVega発表",
-      "summary_ja": "Pokémon Go開発元からスピンオフしたNiantic Spatialが、写真とセンサーデータから現実世界の正確な3Dマップを従来より高速に生成するAIモデルVegaを発表した。同社はこのモデルが機械の現実世界ナビゲーションを支援すると説明しており、ロボティクスや空間認識アプリケーションへの応用が見込まれる。",
-      "sources": [
-        {
-          "name": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
-        }
-      ]
-    },
-    {
-      "id": "125d883b78bc",
-      "importance": "high",
-      "category": "new_model",
-      "title_ja": "リアルタイム動画生成モデルVidu S3公開",
-      "summary_ja": "Hugging Faceにリアルタイムのアバターおよびビデオエディティング生成に対応したVidu S3が公開された。複数のコンシューマー向けGPUで1080pのストリーミングが可能で、Pro/Miniバックボーンとオフライン推論にも対応している。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/GensPI/Vidu-S3"
-        }
-      ]
-    },
-    {
-      "id": "fb828fc93bb9",
-      "importance": "high",
-      "category": "product",
-      "title_ja": "2bit量子化の27Bモデル、Ternary-Bonsai公開",
-      "summary_ja": "llama.cpp向けGGUF形式の2bit三値量子化モデルTernary-Bonsai-2.5-27Bが公開され、CUDA・Metal環境でのオンデバイス推論に対応している。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
-        }
-      ]
-    },
-    {
-      "id": "bc6025967d0f",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "Google、画像編集強化のNano Banana 3を発表",
-      "summary_ja": "GoogleがNano Banana 3を発表し、物体の識別精度向上や画像のレイヤー分割、複数ターンにわたる編集に対応した画像生成モデルとしてGoogle検索にも統合された。",
-      "sources": [
-        {
-          "name": "Google DeepMind Blog",
-          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
-        },
-        {
-          "name": "Google AI Blog",
-          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
-        },
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
-        }
-      ]
-    },
-    {
-      "id": "0984068ac188",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "Canva、プラットフォーム全体を操作するAIエージェントCora投入",
-      "summary_ja": "Canvaは成長鈍化とレイオフを経て、プレゼンやドキュメント、サイト、動画などを自動生成できるAIエージェント「Cora」を新たに提供開始した。",
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
-        },
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
-        }
-      ]
-    },
-    {
-      "id": "1e52228e1c5c",
-      "importance": "medium",
-      "category": "new_model",
-      "title_ja": "Thinking Machines、マルチモーダルモデルInkling 2 Mini公開",
-      "summary_ja": "Thinking Machines Labがテキストと画像入力に対応するオープンウェイトのマルチモーダルモデルInkling 2 Miniを、Apache 2.0ライセンスで公開した。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
-        }
-      ]
-    },
-    {
-      "id": "4816f202c85e",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "科学論文検索向け埋め込みモデルSPECTER3公開",
-      "summary_ja": "Hugging Faceが科学論文検索や特許検索向けの埋め込みモデルSPECTER3を公開した。",
-      "sources": [
-        {
-          "name": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/allenai/specter3"
-        }
-      ]
-    },
-    {
-      "id": "d597b0ae3437",
+      "id": "8f147ba9fed4",
       "importance": "medium",
       "category": "business",
-      "title_ja": "CentralSquare、AI駆動開発の実践事例を公開",
-      "summary_ja": "CentralSquare TechnologiesがKiroとClaude Codeを用いたAI駆動開発ライフサイクルをAWSワークショップで実践し、適用できた領域とそうでなかった領域についての知見をまとめた。",
+      "title_ja": "米国でオープンウェイトAIモデル公開を制限する法案草案が浮上",
+      "summary_ja": "オープンウェイトのAIモデル公開を制限する可能性のある米国の法案草案がPDFで共有された。",
       "sources": [
         {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/"
+          "name": "Hacker News",
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
         }
       ]
     },
     {
-      "id": "0f00f1037769",
+      "id": "d4fdf6e8fbc0",
       "importance": "medium",
-      "category": "funding",
-      "title_ja": "Concept、AIエージェント育成支援に18億円調達",
-      "summary_ja": "スタートアップConceptが、企業の目標や役割をAIエージェントに理解させる訓練手法の開発のため1800万ドルを調達した。",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
-        }
-      ]
-    },
-    {
-      "id": "50454235b460",
-      "importance": "medium",
-      "category": "funding",
-      "title_ja": "Grubhub共同創業者のBites、AIネイティブ注文で6億円調達",
-      "summary_ja": "Grubhub共同創業者が立ち上げたAIネイティブ食品注文スタートアップBitesが、ChatGPTなどのAIアシスタント経由で消費者とレストランを直接つなぐモデルで600万ドルを調達した。",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
-        }
-      ]
-    },
-    {
-      "id": "aa07a61aa0f8",
-      "importance": "medium",
-      "category": "business",
-      "title_ja": "AIゲーム生成研究、AI進化に追い越され公開",
-      "summary_ja": "ウォートン校の研究チームが、AIにゲームを作らせるためのスキャフォールディング研究を半年進めた結果、AI自体の性能向上により研究の必要性がなくなったとして成果とツールを公開した。",
+      "category": "tool",
+      "title_ja": "OpenAI、クエリごとのエネルギー・水使用量データを公開",
+      "summary_ja": "OpenAIが実クエリサンプルに基づくエネルギー・水使用量のデータを公開し、中央値クエリの消費電力は0.33Whで2年前の水準と同等だった。",
       "sources": [
         {
           "name": "Bluesky @emollick.bsky.social",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n46bdfvy522a"
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4bcingo722v"
         }
       ]
     },
     {
-      "id": "9d9823e93f22",
+      "id": "8e6b1c07d0ac",
       "importance": "medium",
       "category": "business",
-      "title_ja": "Millennium、OpenAIとの提携を拡大",
-      "summary_ja": "投資会社MillenniumがChatGPTとCodexへのアクセスを複数年契約で拡大し、OpenAIのエンジニアとの協業を継続する。",
+      "title_ja": "MazdaとOpenAI、Astraで自動車設計を共同検討",
+      "summary_ja": "MazdaとOpenAIがAIエージェントを用いた自動車設計の取り組みを進め、衝突部品のシミュレーションや空力改善に活用している。",
       "sources": [
         {
           "name": "OpenAI News",
-          "url": "https://openai.com/index/millennium-expands-openai-access"
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
         }
       ]
     },
     {
-      "id": "ce34a5ed73c7",
+      "id": "943c5e21e1fb",
       "importance": "medium",
-      "category": "product",
-      "title_ja": "Nori、家庭管理向けAIエージェントSuperNoriを公開",
-      "summary_ja": "スタートアップNoriが、食事計画や食料品注文、電話対応、書類整理などを行う家庭向けAIエージェントSuperNoriを発表した。",
+      "category": "business",
+      "title_ja": "World Mechanics、AIニューラルネットワーク解釈で30億円調達し設立",
+      "summary_ja": "ロボットを動かす生成AIがどのように物理世界を理解しているかを解明するため、World Mechanicsが30億円の資金とともに設立された。",
       "sources": [
         {
           "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+          "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
         }
       ]
     },
     {
-      "id": "c3fa0b8576eb",
+      "id": "3f211fa93f58",
+      "importance": "medium",
+      "category": "funding",
+      "title_ja": "Reflection Robotics、電子機器製造向けで1.2億円のシード調達",
+      "summary_ja": "Reflection Roboticsが7月に1.2億円のシードラウンドを完了し、精密作業を素早く学習できるディープラーニングモデルの開発を目指している。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+        }
+      ]
+    },
+    {
+      "id": "394475ebb23c",
+      "importance": "medium",
+      "category": "new_model",
+      "title_ja": "Meta、5種の脳デバイス対応の統合脳モデルを発表",
+      "summary_ja": "Metaが113,000時間分のデータを用い、5種類の脳デバイスを単一エンコーダーでデコードするUniversal Brain Modelを発表した。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/facebookresearch/universal-brain"
+        }
+      ]
+    },
+    {
+      "id": "3774a79705a1",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Anthropic SDK Python v2.19.0がリリース",
+      "summary_ja": "Anthropic SDK Pythonのv2.19.0がリリースされ、非同期ツールやManaged Agentsのカスタムツールポリシーなどが追加された。",
+      "sources": [
+        {
+          "name": "GitHub anthropics/anthropic-sdk-python",
+          "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0"
+        }
+      ]
+    },
+    {
+      "id": "638e4d02c75f",
+      "importance": "medium",
+      "category": "new_model",
+      "title_ja": "Google、医療特化モデルMedGemma-2-26B-A4B-itを公開",
+      "summary_ja": "Googleが画像・テキスト対応の医療特化モデルMedGemma-2-26B-A4B-itをHugging Faceで公開した。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it"
+        }
+      ]
+    },
+    {
+      "id": "5bbdcb7ea144",
       "importance": "medium",
       "category": "business",
-      "title_ja": "AIデータセンターのチップ需要、自動車価格に影響",
-      "summary_ja": "AIデータセンター向けのチップ需要増加によりメモリチップが不足し、自動車メーカーが必要とするチップ供給が逼迫して車両価格上昇につながっている。",
+      "title_ja": "元X製品責任者、ボット識別の信頼基盤スタートアップFoilを設立",
+      "summary_ja": "元Xの製品責任者が、エージェントの普及に伴い善意のボットと悪意のボットを区別する信頼基盤スタートアップFoilを立ち上げた。",
       "sources": [
         {
-          "name": "Ars Technica AI",
-          "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
         }
       ]
     },
     {
-      "id": "de77ce4ef05a",
+      "id": "1d6d97387a99",
       "importance": "medium",
-      "category": "tool",
-      "title_ja": "オンデバイス音声認識ツールEarshotを公開",
-      "summary_ja": "開発者が933MBの音声認識モデルをONNX変換・4bit量子化してサイズを縮小し、ブラウザのWebAssembly上で動作する端末完結型の音声テキスト変換ツールEarshotを公開した。",
+      "category": "funding",
+      "title_ja": "AgentPhone、AIエージェント専用電話番号サービスで4.5億円調達",
+      "summary_ja": "YC出身のAgentPhoneが、AIエージェントに専用電話番号を持たせるサービスで4.5億円を調達した。",
       "sources": [
         {
-          "name": "Simon Willison",
-          "url": "https://simonwillison.net/2026/Dec/8/earshot/"
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
+        }
+      ]
+    },
+    {
+      "id": "9c0851c31e47",
+      "importance": "medium",
+      "category": "new_model",
+      "title_ja": "ニューラルネットワークの重み自体を学習するモデル「Theta」発表",
+      "summary_ja": "ニューラルネットワークの重みを直接学習データとする基盤モデル「Theta」が発表された。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://weightspacelabs.ai/theta/"
+        }
+      ]
+    },
+    {
+      "id": "6c41414defb5",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "ComfyUI v0.48.0リリース、Ideogram 4.6対応",
+      "summary_ja": "ComfyUIのv0.48.0がリリースされ、Ideogram 4.6対応やNvidia・AMD向けスパースアテンションなどが追加された。",
+      "sources": [
+        {
+          "name": "GitHub comfyanonymous/ComfyUI",
+          "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0"
+        }
+      ]
+    },
+    {
+      "id": "c780fca3156b",
+      "importance": "medium",
+      "category": "new_model",
+      "title_ja": "3BパラメータのエージェントモデルNanbeige4.3-3B公開",
+      "summary_ja": "Nanbeigeが3Bパラメータのエージェント型モデルNanbeige4.3-3Bを公開し、On-Policy Distillationにより4B以下のベースラインを上回る性能を示したとしている。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        }
+      ]
+    },
+    {
+      "id": "24af17d4f6e9",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Google AI Ultraプラン、対応コーディングエージェントで利用可能に",
+      "summary_ja": "Google AI Ultraプランが、Amp Codeなど複数の対応コーディングエージェントでGemini 4を直接利用できるようになった。",
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+        }
+      ]
+    },
+    {
+      "id": "0c95bfcf4aa2",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "AI投資のジェボンズパラドックスに陰りとの研究",
+      "summary_ja": "CitadelSecuritiesとRampの新たな調査により、AIインフラ投資の正当化根拠とされてきたジェボンズパラドックスに綻びが出始めていることが示唆された。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
         }
       ]
     }
   ],
   "budget": {
-    "spent_usd": 12.1678,
-    "run_cost_usd": 0.1165,
-    "average_run_usd": 0.0698,
-    "runs_recorded": 129
+    "spent_usd": 12.2694,
+    "run_cost_usd": 0.1016,
+    "average_run_usd": 0.0691,
+    "runs_recorded": 130
   }
 }
