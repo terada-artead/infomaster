@@ -834,6 +834,118 @@
       "urls": [
         "https://huggingface.co/LumineResearch/Lumine2"
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "c530ccf18939",
+      "title_ja": "OpenAI、新フラグシップ「GPT-6.3 Astra」を発表",
+      "urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "707e1fa2e1e8",
+      "title_ja": "AWS、Claude Managed AgentsをBedrockでプレビュー開始",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "225b05dda418",
+      "title_ja": "ACE Music V1 Flash、ループ型トランスフォーマーで高速音楽生成",
+      "urls": [
+        "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "d99b440e5f28",
+      "title_ja": "Meta、脳信号デコードの基盤モデルを公開",
+      "urls": [
+        "https://huggingface.co/facebook/universal-brain-base"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "34c9d7b5e73b",
+      "title_ja": "DeepMind、送電網の混雑緩和ツールCANOSを発表",
+      "urls": [
+        "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "7b7c31d0b328",
+      "title_ja": "Qwen4-35B-A3B、各種量子化・検閲解除版が相次ぎ公開",
+      "urls": [
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "afe76e65272a",
+      "title_ja": "ウォーレン上院議員、AI業界への規制強化を表明",
+      "urls": [
+        "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "b827c50a7456",
+      "title_ja": "データセンター冷却の熱ポンプ新興企業Karmanが320億円調達",
+      "urls": [
+        "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "0e6525780b25",
+      "title_ja": "Anthropic CEOのTRACE Act支持にオープンLLM規制懸念",
+      "urls": [
+        "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "3ba506ed22e3",
+      "title_ja": "AIの「ソフト国有化」、セキュリティクリアランスが障壁に",
+      "urls": [
+        "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "921bd3f501f1",
+      "title_ja": "Datasette、GraphQL対応とAIクエリ支援機能を追加",
+      "urls": [
+        "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "bf81f85f80fb",
+      "title_ja": "GoogleのSynthID検出器、C2PAメタデータにも対応",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "aadd54951392",
+      "title_ja": "OpenFace、オープンソースAIモデルの永久アーカイブを提供",
+      "urls": [
+        "https://openface.co/"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "d18b816cfa47",
+      "title_ja": "OpenAI Python SDK v3.68.0、エージェントセッション失効に対応",
+      "urls": [
+        "https://github.com/openai/openai-python/releases/tag/v3.68.0"
+      ]
     }
   ]
 }

@@ -1,283 +1,205 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T18:41:18+09:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T19:05:30+09:00",
   "stats": {
-    "collected": 98,
-    "fresh": 88,
-    "selected": 37,
-    "published": 20
+    "collected": 71,
+    "fresh": 59,
+    "selected": 24,
+    "published": 14
   },
   "highlights": [
-    "米議会でオープンウェイトAIを狙う規制法案が浮上",
-    "OpenAIがクライオ電顕解析ベンチマークCryoAnalysisBenchを公開",
-    "NvidiaのAnthropic向けデータセンター建設が一時停止"
+    "OpenAIが新フラグシップ「GPT-6.3 Astra」を発表",
+    "AWSがClaude Managed Agents for Bedrockをプレビュー公開",
+    "Qwen4-35B-A3Bを巡り量子化・検閲解除版が多数登場"
   ],
   "items": [
     {
-      "id": "ff5432ff1ab8",
-      "importance": "medium",
-      "category": "business",
-      "title_ja": "米議会、オープンウェイトAIを狙う2法案が浮上",
-      "summary_ja": "米政府とフロンティアAI企業がオープンウェイトモデルを規制しようとしているとHacker Newsで議論され、下院ではKYC確認や重み公開禁止を含む2法案が提出されたと報じられている。",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241"
-        }
-      ]
-    },
-    {
-      "id": "4009cd96dd72",
+      "id": "c530ccf18939",
       "importance": "high",
-      "category": "product",
-      "title_ja": "OpenAIとLigo、クライオ電顕解析ベンチマークを開発",
-      "summary_ja": "OpenAIとLigo Biosciencesは、AIによる分子構造解析を評価するため100件のクライオ電顕タスクからなるCryoAnalysisBenchを構築した。GPT-6.2 Astraは一部の比較的単純な分子構造でエキスパートと同等の結果を出した。構造生物学分野へのAI応用の評価基盤として、今後のモデル比較に使える。",
+      "category": "new_model",
+      "title_ja": "OpenAI、新フラグシップ「GPT-6.3 Astra」を発表",
+      "summary_ja": "OpenAIが最難関タスク向けの新しいフラグシップモデル「GPT-6.3 Astra」を発表した。詳細な性能数値は本文には記載されていないが、既存シリーズの後継として位置づけられている。実務では、既存のGPT系アプリケーションのモデル切り替えによる精度・コスト影響の検証が今後の検討事項になる。",
       "sources": [
         {
           "name": "OpenAI News",
-          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
         }
       ]
     },
     {
-      "id": "b9f3460ce759",
+      "id": "707e1fa2e1e8",
       "importance": "high",
       "category": "product",
-      "title_ja": "Jamf、Bedrock AgentCoreでエージェント型AIアシスタント構築",
-      "summary_ja": "JamfはAmazon Bedrock AgentCoreとStrands Agents SDKを用い、IT管理者が自然言語でApple端末群を照会できる本番エージェント型AIアシスタントを構築した。マルチテナントのセキュリティと可観測性を備えており、同様のエージェント基盤構築を検討するチームの参考になる。",
+      "title_ja": "AWS、Claude Managed AgentsをBedrockでプレビュー開始",
+      "summary_ja": "AnthropicのマネージドエージェントループがAWSサービスとして提供され、Bedrockでプレビュー公開された。モデル呼び出しはユーザーアカウントのIAMロール下で実行され、ツールはユーザー管理環境で動き、プライベートシステムへのアクセスはAgentCore Gateway経由となる。エージェント構築の権限管理とツール実行環境を自社インフラ内に保ちたいチームにとって、実装の参考になる構成が示されている。",
       "sources": [
         {
           "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/"
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/"
         }
       ]
     },
     {
-      "id": "af138dc56738",
-      "importance": "high",
-      "category": "business",
-      "title_ja": "Conduct、AI活用のソフト近代化で評価額13.5億ドルに",
-      "summary_ja": "Palantir出身者が設立したConductは、AIコーディングツールが見落とす領域の企業向けソフトウェア近代化事業で、半年足らずで評価額が4.5倍の13.5億ドルに上昇した。AIコード生成の限界を補うツールとして投資家の注目が集まっている分野であり、関連サービス選定の参考になる。",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
-        }
-      ]
-    },
-    {
-      "id": "413991a54afc",
+      "id": "225b05dda418",
       "importance": "high",
       "category": "new_model",
-      "title_ja": "Nvidia、Nemotronモデルの学習データを公開",
-      "summary_ja": "NvidiaはNemotronモデル群の学習に使われたオープンデータセットを公開した。",
+      "title_ja": "ACE Music V1 Flash、ループ型トランスフォーマーで高速音楽生成",
+      "summary_ja": "Qwen3.5 2Bをループ型トランスフォーマーに改造した音楽生成モデル「ACE Music V1 Flash」がHugging Faceに公開された。最大10分の48kHzステレオ楽曲を30言語または器楽で生成でき、RTX 5090では4.4秒で最初の音声出力が得られるなど、ローカル推論向けの高速性が特徴となっている。",
       "sources": [
         {
-          "name": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
         }
       ]
     },
     {
-      "id": "b81c7d7e7fb1",
+      "id": "d99b440e5f28",
       "importance": "high",
       "category": "product",
-      "title_ja": "Databox、Bedrock AgentCore MemoryでGenieに長期記憶を実装",
-      "summary_ja": "DataboxはAI分析アシスタントGenieにAmazon Bedrock AgentCore Memoryを導入し、ユーザーごとの文脈を会話間で保持できるようにした。各ターンの前にメモリを読み込む仕組みを採用しており、少人数チームがマネージド型メモリサービスを選んだ理由と全ユーザーへの展開結果が紹介されている。",
+      "title_ja": "Meta、脳信号デコードの基盤モデルを公開",
+      "summary_ja": "MetaがEEG・fMRI・fNIRS・iEEG・MEGなど複数の脳信号モダリティに対応した基盤モデル「universal-brain-base」をHugging Faceに公開した。",
       "sources": [
         {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/"
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/facebook/universal-brain-base"
         }
       ]
     },
     {
-      "id": "01eb3d304f43",
-      "importance": "high",
-      "category": "business",
-      "title_ja": "Nscale、Anthropic向けデータセンター建設を一時停止",
-      "summary_ja": "NscaleはNvidiaの投資引き締め（austerity）の影響を受け、Anthropic向けに建設中のデータセンターの工事を停止したと明らかにした。",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
-        }
-      ]
-    },
-    {
-      "id": "5085980f99dd",
+      "id": "34c9d7b5e73b",
       "importance": "medium",
-      "category": "new_model",
-      "title_ja": "Alibaba、Qwen-SVGモデルを公開",
-      "summary_ja": "AlibabaがSVG生成に関するQwen-SVGモデルをリリースしたとHacker Newsで取り上げられている。",
+      "category": "tool",
+      "title_ja": "DeepMind、送電網の混雑緩和ツールCANOSを発表",
+      "summary_ja": "Google DeepMindが送電網運用者向けにミリ秒単位で混雑を緩和するツール「CANOS-PST」と「CANOS-Switch」を公開した。",
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://github.com/QwenLM/Qwen-SVG"
+          "name": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
         }
       ]
     },
     {
-      "id": "e435c4d12969",
+      "id": "7b7c31d0b328",
       "importance": "medium",
       "category": "product",
-      "title_ja": "Amazon IVSとNova 2.5 Sonicで音声エージェント構築手法公開",
-      "summary_ja": "AWSはAmazon IVS Real-Time StreamingとAmazon Nova 2.5 Sonicを使い、WebRTC上で低遅延の会話型音声エージェントを構築する方法を解説した。",
+      "title_ja": "Qwen4-35B-A3B、各種量子化・検閲解除版が相次ぎ公開",
+      "summary_ja": "AlibabaのQwen4-35B-A3B（35Bパラメータ、推論時3B活性化のMoEモデル）を基にした量子化版・検閲解除版がUnsloth、Strata、ISTA-DASLabなど複数のコミュニティから公開された。GGUF形式での低VRAM動作や、abliteration（検閲解除）による制限緩和版が多数登場しており、ローカル環境での実行手段が急速に充実している。",
       "sources": [
         {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/"
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
         }
       ]
     },
     {
-      "id": "545a388b131a",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "Hylandら、AgentCoreでAIエージェントのガバナンス試作",
-      "summary_ja": "HylandとAWSはAmazon Bedrock AgentCore上で、各AIエージェントバージョンに署名付きの承認済み「パスポート」を付与し、呼び出しごとに検証する統治プロトタイプを構築した。",
-      "sources": [
-        {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/"
-        }
-      ]
-    },
-    {
-      "id": "33270ab39ee3",
-      "importance": "medium",
-      "category": "new_model",
-      "title_ja": "Allen Institute、Google Cloud TPUで次期Olmoを学習",
-      "summary_ja": "Allen Institute for AIはGoogle Cloud TPUを使って次世代Olmoモデルの学習を進めている。",
-      "sources": [
-        {
-          "name": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
-        }
-      ]
-    },
-    {
-      "id": "6ab5a7d659ab",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "Muse、Adobe・HubSpotなど業務アプリとの連携を拡大",
-      "summary_ja": "AIアシスタントMuseがAdobe、Airtable、Gusto、Hootsuite、HubSpot、Xero、Zendeskなど新たな業務アプリとの統合を追加した。",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
-        }
-      ]
-    },
-    {
-      "id": "b9382a098cc3",
+      "id": "afe76e65272a",
       "importance": "medium",
       "category": "business",
-      "title_ja": "Nvidia CEO、チップ密輸対策で所有権保持方針を表明",
-      "summary_ja": "Nvidiaのジェンセン・フアンCEOは、地域クラウド事業者に供給する計算システムについて「所有権を保持する」方針を米下院情報委員会の非公開審議で表明したと報じられている。",
+      "title_ja": "ウォーレン上院議員、AI業界への規制強化を表明",
+      "summary_ja": "上院銀行委員会の次期委員長に就くエリザベス・ウォーレン議員が、AIによる被害に対して経営者の刑事責任追及も辞さない姿勢を示した。",
       "sources": [
         {
           "name": "The Verge AI",
-          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+          "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
         }
       ]
     },
     {
-      "id": "a70e6e6d0125",
+      "id": "b827c50a7456",
       "importance": "medium",
-      "category": "product",
-      "title_ja": "Hugging Faceに画像対応モデルCactus-Compute/mirage登場",
-      "summary_ja": "画像からテキスト生成や物体検出などに対応する新モデルCactus-Compute/mirageがHugging Faceに公開された。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/Cactus-Compute/mirage"
-        }
-      ]
-    },
-    {
-      "id": "2ce398924a4d",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "Amazon SageMaker AI、データ準備を自動化する新機能",
-      "summary_ja": "Amazon SageMaker AI optimizerはタスク説明から学習用データ準備までをエージェントが支援する機能で、合成データ生成からラベリング、重複排除、ファインチューニングまでを一連の流れで行う。",
-      "sources": [
-        {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/"
-        }
-      ]
-    },
-    {
-      "id": "5beef147a781",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "開発者、フロンティアAIエージェントでOmniverseシミュレーション構築",
-      "summary_ja": "開発者らはフロンティアAIモデルとNVIDIA Omniverseライブラリを組み合わせ、シナリオ検証や不具合調査向けのシミュレーションアプリを構築している。",
-      "sources": [
-        {
-          "name": "NVIDIA Blog",
-          "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/"
-        }
-      ]
-    },
-    {
-      "id": "19da22fe1ca9",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "Instinct、Google MessagesとRCS連携でAIエージェント展開",
-      "summary_ja": "AIアシスタントInstinctはGoogleとの提携によりRCS経由でGoogle Messagesから利用できるようになり、新規アプリのインストールが不要になった。",
+      "category": "tool",
+      "title_ja": "データセンター冷却の熱ポンプ新興企業Karmanが320億円調達",
+      "summary_ja": "SpaceX出身者が設立したKarmanが、データセンター冷却用熱ポンプ(HPU)開発のため3億2000万ドルを調達した。",
       "sources": [
         {
           "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
         }
       ]
     },
     {
-      "id": "446eb411de6a",
+      "id": "0e6525780b25",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "Anthropic CEOのTRACE Act支持にオープンLLM規制懸念",
+      "summary_ja": "DarioAmodei氏がTRACE Actを通じてオープンウェイトAIモデルを制限しようとしているとの指摘がHacker Newsで議論されている。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+        }
+      ]
+    },
+    {
+      "id": "3ba506ed22e3",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "AIの「ソフト国有化」、セキュリティクリアランスが障壁に",
+      "summary_ja": "米政府が検討するAIの「ソフト国有化」構想において、外国籍や薬物使用歴などが一部のトップAI研究者のセキュリティクリアランス取得を妨げる可能性が指摘されている。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+        }
+      ]
+    },
+    {
+      "id": "921bd3f501f1",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "Datasette、GraphQL対応とAIクエリ支援機能を追加",
+      "summary_ja": "Datasetteのプラグインがsqlite向けGraphQLエンドポイントに対応し、Datasette AgentによるAI支援でのクエリ構築も可能になった。",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+        }
+      ]
+    },
+    {
+      "id": "bf81f85f80fb",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "GoogleのSynthID検出器、C2PAメタデータにも対応",
+      "summary_ja": "GoogleのSynthID DetectorがC2PAコンテンツ資格情報の検出にも対応し、AI生成・編集メディアの検知範囲が広がった。",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+        }
+      ]
+    },
+    {
+      "id": "aadd54951392",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "OpenFace、オープンソースAIモデルの永久アーカイブを提供",
+      "summary_ja": "オープンソースAIモデルを永続的に保存するアーカイブプロジェクト「OpenFace」がHacker Newsで紹介された。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://openface.co/"
+        }
+      ]
+    },
+    {
+      "id": "d18b816cfa47",
       "importance": "medium",
       "category": "product",
-      "title_ja": "Google、Gemini Notebookを更新しハルシネーション削減",
-      "summary_ja": "GoogleはGemini Notebookのモデルを更新し、ハルシネーションを93%削減したとしている。",
+      "title_ja": "OpenAI Python SDK v3.68.0、エージェントセッション失効に対応",
+      "summary_ja": "openai-pythonのv3.68.0がリリースされ、APIでのエージェントセッション有効期限機能がサポートされた。",
       "sources": [
         {
-          "name": "Ars Technica AI",
-          "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
-        }
-      ]
-    },
-    {
-      "id": "e92152ecb59a",
-      "importance": "medium",
-      "category": "new_model",
-      "title_ja": "Black Forest Labs、テキスト生成モデルflung-8bを公開",
-      "summary_ja": "Black Forest LabsがHugging Faceにテキスト生成モデルflung-8bを公開した。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/black-forest-labs/flung-8b"
-        }
-      ]
-    },
-    {
-      "id": "dbbfa2bd4a90",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "LumineResearch、マルチモーダルAIモデルLumine2を公開",
-      "summary_ja": "LumineResearchがキーボード・マウス操作に対応するゲームエージェント向けマルチモーダルモデルLumine2をHugging Faceに公開した。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/LumineResearch/Lumine2"
+          "name": "GitHub openai/openai-python",
+          "url": "https://github.com/openai/openai-python/releases/tag/v3.68.0"
         }
       ]
     }
   ],
   "budget": {
-    "spent_usd": 12.3749,
-    "run_cost_usd": 0.1056,
-    "average_run_usd": 0.0682,
-    "runs_recorded": 131
+    "spent_usd": 12.4639,
+    "run_cost_usd": 0.089,
+    "average_run_usd": 0.0669,
+    "runs_recorded": 132
   }
 }

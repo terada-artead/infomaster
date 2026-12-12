@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T19:05:30+09:00",
+  "stats": {
+    "collected": 71,
+    "fresh": 59,
+    "selected": 24,
+    "published": 14
+  },
+  "highlights": [
+    "OpenAIが新フラグシップ「GPT-6.3 Astra」を発表",
+    "AWSがClaude Managed Agents for Bedrockをプレビュー公開",
+    "Qwen4-35B-A3Bを巡り量子化・検閲解除版が多数登場"
+  ],
+  "items": [
+    {
+      "id": "c530ccf18939",
+      "importance": "high",
+      "category": "new_model",
+      "title_ja": "OpenAI、新フラグシップ「GPT-6.3 Astra」を発表",
+      "summary_ja": "OpenAIが最難関タスク向けの新しいフラグシップモデル「GPT-6.3 Astra」を発表した。詳細な性能数値は本文には記載されていないが、既存シリーズの後継として位置づけられている。実務では、既存のGPT系アプリケーションのモデル切り替えによる精度・コスト影響の検証が今後の検討事項になる。",
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        }
+      ]
+    },
+    {
+      "id": "707e1fa2e1e8",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "AWS、Claude Managed AgentsをBedrockでプレビュー開始",
+      "summary_ja": "AnthropicのマネージドエージェントループがAWSサービスとして提供され、Bedrockでプレビュー公開された。モデル呼び出しはユーザーアカウントのIAMロール下で実行され、ツールはユーザー管理環境で動き、プライベートシステムへのアクセスはAgentCore Gateway経由となる。エージェント構築の権限管理とツール実行環境を自社インフラ内に保ちたいチームにとって、実装の参考になる構成が示されている。",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/"
+        }
+      ]
+    },
+    {
+      "id": "225b05dda418",
+      "importance": "high",
+      "category": "new_model",
+      "title_ja": "ACE Music V1 Flash、ループ型トランスフォーマーで高速音楽生成",
+      "summary_ja": "Qwen3.5 2Bをループ型トランスフォーマーに改造した音楽生成モデル「ACE Music V1 Flash」がHugging Faceに公開された。最大10分の48kHzステレオ楽曲を30言語または器楽で生成でき、RTX 5090では4.4秒で最初の音声出力が得られるなど、ローカル推論向けの高速性が特徴となっている。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+        }
+      ]
+    },
+    {
+      "id": "d99b440e5f28",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "Meta、脳信号デコードの基盤モデルを公開",
+      "summary_ja": "MetaがEEG・fMRI・fNIRS・iEEG・MEGなど複数の脳信号モダリティに対応した基盤モデル「universal-brain-base」をHugging Faceに公開した。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/facebook/universal-brain-base"
+        }
+      ]
+    },
+    {
+      "id": "34c9d7b5e73b",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "DeepMind、送電網の混雑緩和ツールCANOSを発表",
+      "summary_ja": "Google DeepMindが送電網運用者向けにミリ秒単位で混雑を緩和するツール「CANOS-PST」と「CANOS-Switch」を公開した。",
+      "sources": [
+        {
+          "name": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+        }
+      ]
+    },
+    {
+      "id": "7b7c31d0b328",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Qwen4-35B-A3B、各種量子化・検閲解除版が相次ぎ公開",
+      "summary_ja": "AlibabaのQwen4-35B-A3B（35Bパラメータ、推論時3B活性化のMoEモデル）を基にした量子化版・検閲解除版がUnsloth、Strata、ISTA-DASLabなど複数のコミュニティから公開された。GGUF形式での低VRAM動作や、abliteration（検閲解除）による制限緩和版が多数登場しており、ローカル環境での実行手段が急速に充実している。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
+        }
+      ]
+    },
+    {
+      "id": "afe76e65272a",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "ウォーレン上院議員、AI業界への規制強化を表明",
+      "summary_ja": "上院銀行委員会の次期委員長に就くエリザベス・ウォーレン議員が、AIによる被害に対して経営者の刑事責任追及も辞さない姿勢を示した。",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+        }
+      ]
+    },
+    {
+      "id": "b827c50a7456",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "データセンター冷却の熱ポンプ新興企業Karmanが320億円調達",
+      "summary_ja": "SpaceX出身者が設立したKarmanが、データセンター冷却用熱ポンプ(HPU)開発のため3億2000万ドルを調達した。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+        }
+      ]
+    },
+    {
+      "id": "0e6525780b25",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "Anthropic CEOのTRACE Act支持にオープンLLM規制懸念",
+      "summary_ja": "DarioAmodei氏がTRACE Actを通じてオープンウェイトAIモデルを制限しようとしているとの指摘がHacker Newsで議論されている。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+        }
+      ]
+    },
+    {
+      "id": "3ba506ed22e3",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "AIの「ソフト国有化」、セキュリティクリアランスが障壁に",
+      "summary_ja": "米政府が検討するAIの「ソフト国有化」構想において、外国籍や薬物使用歴などが一部のトップAI研究者のセキュリティクリアランス取得を妨げる可能性が指摘されている。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+        }
+      ]
+    },
+    {
+      "id": "921bd3f501f1",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "Datasette、GraphQL対応とAIクエリ支援機能を追加",
+      "summary_ja": "Datasetteのプラグインがsqlite向けGraphQLエンドポイントに対応し、Datasette AgentによるAI支援でのクエリ構築も可能になった。",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+        }
+      ]
+    },
+    {
+      "id": "bf81f85f80fb",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "GoogleのSynthID検出器、C2PAメタデータにも対応",
+      "summary_ja": "GoogleのSynthID DetectorがC2PAコンテンツ資格情報の検出にも対応し、AI生成・編集メディアの検知範囲が広がった。",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+        }
+      ]
+    },
+    {
+      "id": "aadd54951392",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "OpenFace、オープンソースAIモデルの永久アーカイブを提供",
+      "summary_ja": "オープンソースAIモデルを永続的に保存するアーカイブプロジェクト「OpenFace」がHacker Newsで紹介された。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://openface.co/"
+        }
+      ]
+    },
+    {
+      "id": "d18b816cfa47",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "OpenAI Python SDK v3.68.0、エージェントセッション失効に対応",
+      "summary_ja": "openai-pythonのv3.68.0がリリースされ、APIでのエージェントセッション有効期限機能がサポートされた。",
+      "sources": [
+        {
+          "name": "GitHub openai/openai-python",
+          "url": "https://github.com/openai/openai-python/releases/tag/v3.68.0"
+        }
+      ]
+    }
+  ],
+  "budget": {
+    "spent_usd": 12.4639,
+    "run_cost_usd": 0.089,
+    "average_run_usd": 0.0669,
+    "runs_recorded": 132
+  }
+}
