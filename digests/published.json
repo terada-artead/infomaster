@@ -946,6 +946,55 @@
       "urls": [
         "https://github.com/openai/openai-python/releases/tag/v3.68.0"
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "id": "213784622328",
+      "title_ja": "OpenAI、11月の収益目標未達と報道",
+      "urls": [
+        "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "id": "d98f4525ecde",
+      "title_ja": "推論トークン削減版Qwen4-35B-A3Bモデル公開",
+      "urls": [
+        "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "id": "df3764bd70eb",
+      "title_ja": "GPT-6からGPT-6.3への3D性能差を検証",
+      "urls": [
+        "https://bsky.app/profile/emollick.bsky.social/post/3n4iof36hp22n"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "id": "bde8841b7e4f",
+      "title_ja": "Cohereが音声認識モデルtranscribe-2.0-nanoを公開",
+      "urls": [
+        "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "id": "fc7346e1d133",
+      "title_ja": "元OpenAI・Anthropic安全担当者が議員に規制を要請",
+      "urls": [
+        "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "id": "e8dd2d0261d0",
+      "title_ja": "Ideogram 4.6 devモデルが公開",
+      "urls": [
+        "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
+      ]
     }
   ]
 }
