@@ -1,99 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-12-06",
-      "id": "ca26bca182f6",
-      "title_ja": "Qwen3.8-27B、画像対応の新モデルがHugging Faceに登場",
-      "urls": [
-        "https://huggingface.co/Qwen/Qwen3.8-27B"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "id": "4f74d0be6288",
-      "title_ja": "OpenAIとAnthropic、インターネット暗号の脆弱性を共同発表",
-      "urls": [
-        "https://openai.com/index/joint-statement-recent-advances-cryptography",
-        "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-        "https://bsky.app/profile/emollick.bsky.social/post/3n3wviv6m6c2d",
-        "https://www.anthropic.com/news/joint-statement-cryptography",
-        "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-        "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "id": "c3885bfd5623",
-      "title_ja": "Amazon、ソフトウェア工学特化の1.1兆パラメータMoEモデルErgoを公開",
-      "urls": [
-        "https://huggingface.co/Amazon-FMR/Ergo"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "id": "7bbde4382a9f",
-      "title_ja": "Inkling-2-MiniのGGUF量子化版をunslothが公開",
-      "urls": [
-        "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "id": "8070e13f8298",
-      "title_ja": "OpenAIの年換算売上、500億ドル規模と報じられる",
-      "urls": [
-        "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "id": "ff9b767423a0",
-      "title_ja": "Mistral、大規模コードベース向けコーディングエージェントVibeを発表",
-      "urls": [
-        "https://mistral.ai/products/vibe/"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "id": "5b5935909a68",
-      "title_ja": "YouTube、完全AI生成楽曲の収益分配を制限",
-      "urls": [
-        "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "id": "82e48de6d5fb",
-      "title_ja": "AIが実際に企業を興すベンチマーク「Make Me a Million-Bench」登場",
-      "urls": [
-        "https://andonlabs.com/evals/mmm-bench"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "id": "31a5d4a34c03",
-      "title_ja": "OpenAI、ファイルシステム操作用MCPツール「mcpfs」を公開",
-      "urls": [
-        "https://github.com/openai/mcpfs"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "id": "0b498806f574",
-      "title_ja": "OpenRouterのGPT-4/3.5ラベル付きエンドポイントが実際は別モデル",
-      "urls": [
-        "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "id": "3a75fd8ad4b0",
-      "title_ja": "OpenAI Python SDK v3.65.0がリリース",
-      "urls": [
-        "https://github.com/openai/openai-python/releases/tag/v3.65.0"
-      ]
-    },
-    {
       "date": "2026-12-07",
       "id": "59a89b432895",
       "title_ja": "Baidu、画像をSVGに変換する軽量モデルUnlimited-SVGを公開",
@@ -994,6 +901,78 @@
       "title_ja": "Ideogram 4.6 devモデルが公開",
       "urls": [
         "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "id": "f2bc736c0ee7",
+      "title_ja": "Meta、画像・動画セグメンテーションモデルSAM3をHugging Faceで公開",
+      "urls": [
+        "https://huggingface.co/facebook/sam3"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "id": "d5827ccf0e7b",
+      "title_ja": "AIエージェント標的の悪性キャンペーン「AI Hulud」が拡散中",
+      "urls": [
+        "https://www.air.security/blog-posts/ai-hulud"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "id": "03805fc1dcdc",
+      "title_ja": "GPT-6.3 Astra、ドローン映像の安全性分析と産業変革アイデア生成を実演",
+      "urls": [
+        "https://bsky.app/profile/emollick.bsky.social/post/3n4lztexvr22n"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "id": "85dbfcb0f4a8",
+      "title_ja": "AI生成コンテンツ、公開インターネット相当量を15日ごとに生成",
+      "urls": [
+        "https://www.sid.ai/research/llm-output-vs-human-text"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "id": "cf323c6eba2f",
+      "title_ja": "ロボティクス向け小型モデルDexter-1-0.8BがHugging Faceに登場",
+      "urls": [
+        "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "id": "c7705fb4ece0",
+      "title_ja": "shot-scraperにエージェント作業動画化機能が追加",
+      "urls": [
+        "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "id": "4a6a1d649104",
+      "title_ja": "Google、リアルタイム音声生成モデルMagenta RealTime 3を公開",
+      "urls": [
+        "https://huggingface.co/google/magenta-realtime-3"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "id": "caa49b5410bf",
+      "title_ja": "若年層視聴者、AI生成コンテンツへの関心が低下",
+      "urls": [
+        "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "id": "147ee710fd93",
+      "title_ja": "Claudeユーザー調査、AIの安全性が最大の要望に",
+      "urls": [
+        "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
       ]
     }
   ]

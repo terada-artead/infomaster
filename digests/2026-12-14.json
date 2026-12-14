@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T17:34:24+09:00",
+  "stats": {
+    "collected": 44,
+    "fresh": 31,
+    "selected": 12,
+    "published": 9
+  },
+  "highlights": [
+    "Hugging FaceにMeta製セグメンテーションモデルSAM3が公開",
+    "Claudeユーザーの最大の要望はAIの安全性とAnthropic調査",
+    "AIエージェント標的の悪性キャンペーン「AI Hulud」拡大中"
+  ],
+  "items": [
+    {
+      "id": "f2bc736c0ee7",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "Meta、画像・動画セグメンテーションモデルSAM3をHugging Faceで公開",
+      "summary_ja": "MetaがマスクセグメンテーションモデルSAM3をHugging Faceで公開し、いいね8609件・ダウンロード117万件超と大きな反響を得ている。transformers対応のsafetensors形式で、画像・動画両方に対応するsam3_videoタグが付与されている。既存のセグメンテーション処理のベースラインモデルとして組み込み検討の価値がある。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/facebook/sam3"
+        }
+      ]
+    },
+    {
+      "id": "d5827ccf0e7b",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "AIエージェント標的の悪性キャンペーン「AI Hulud」が拡散中",
+      "summary_ja": "AIエージェントを標的とした悪性キャンペーン「AI Hulud」が現在進行形で拡散していると報じられている。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.air.security/blog-posts/ai-hulud"
+        }
+      ]
+    },
+    {
+      "id": "03805fc1dcdc",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "GPT-6.3 Astra、ドローン映像の安全性分析と産業変革アイデア生成を実演",
+      "summary_ja": "GPT-6.3 Astraが建設現場のドローン映像から安全対策の改善点を特定し、注釈付きで動画に反映する様子がデモされた。同モデルは1,012のNAICS産業分類についてAI活用による変革アイデアを生成する用途にも使われている。",
+      "sources": [
+        {
+          "name": "Bluesky @emollick.bsky.social",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4lztexvr22n"
+        }
+      ]
+    },
+    {
+      "id": "85dbfcb0f4a8",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "AI生成コンテンツ、公開インターネット相当量を15日ごとに生成",
+      "summary_ja": "AIが生成するコンテンツの量が、公開インターネット全体に相当する分量を15日ごとに生み出しているとの分析が示された。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+        }
+      ]
+    },
+    {
+      "id": "cf323c6eba2f",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "ロボティクス向け小型モデルDexter-1-0.8BがHugging Faceに登場",
+      "summary_ja": "GUIエージェントやブラウザ操作を想定した軽量ロボティクスモデルDexter-1-0.8BがHugging Faceで公開された。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
+        }
+      ]
+    },
+    {
+      "id": "c7705fb4ece0",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "shot-scraperにエージェント作業動画化機能が追加",
+      "summary_ja": "CLIツールshot-scraperに、エージェントの作業内容をYAML形式のシナリオで動画化するvideoコマンドが追加された。",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+        }
+      ]
+    },
+    {
+      "id": "4a6a1d649104",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Google、リアルタイム音声生成モデルMagenta RealTime 3を公開",
+      "summary_ja": "Google DeepMindがテキストから音声・音声から音声変換に対応するMagenta RealTime 3をHugging Faceで公開した。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/google/magenta-realtime-3"
+        }
+      ]
+    },
+    {
+      "id": "caa49b5410bf",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "若年層視聴者、AI生成コンテンツへの関心が低下",
+      "summary_ja": "若い世代の視聴者の間でAI生成コンテンツへの関心が薄れつつあると報じられている。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"
+        }
+      ]
+    },
+    {
+      "id": "147ee710fd93",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "Claudeユーザー調査、AIの安全性が最大の要望に",
+      "summary_ja": "Anthropicが49万人超のClaude・Claude Codeユーザーに生活への影響や要望を調査した結果、AIの安全性への要望が最も多かった。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+        }
+      ]
+    }
+  ],
+  "budget": {
+    "spent_usd": 12.5551,
+    "run_cost_usd": 0.0472,
+    "average_run_usd": 0.0638,
+    "runs_recorded": 134
+  }
+}
