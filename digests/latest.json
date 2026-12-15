@@ -1,140 +1,287 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T17:34:24+09:00",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T23:39:13+09:00",
   "stats": {
-    "collected": 44,
-    "fresh": 31,
-    "selected": 12,
-    "published": 9
+    "collected": 88,
+    "fresh": 75,
+    "selected": 29,
+    "published": 20
   },
   "highlights": [
-    "Hugging FaceにMeta製セグメンテーションモデルSAM3が公開",
-    "Claudeユーザーの最大の要望はAIの安全性とAnthropic調査",
-    "AIエージェント標的の悪性キャンペーン「AI Hulud」拡大中"
+    "Perplexityが350億ドル評価額で資金調達、Nvidiaも出資",
+    "OpenAIがMac操作エージェント「Skydive」を発表",
+    "英CMAがMetaにWhatsApp上の他社AIエージェント開放を命令"
   ],
   "items": [
     {
-      "id": "f2bc736c0ee7",
+      "id": "297804c941d4",
       "importance": "high",
-      "category": "product",
-      "title_ja": "Meta、画像・動画セグメンテーションモデルSAM3をHugging Faceで公開",
-      "summary_ja": "MetaがマスクセグメンテーションモデルSAM3をHugging Faceで公開し、いいね8609件・ダウンロード117万件超と大きな反響を得ている。transformers対応のsafetensors形式で、画像・動画両方に対応するsam3_videoタグが付与されている。既存のセグメンテーション処理のベースラインモデルとして組み込み検討の価値がある。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/facebook/sam3"
-        }
-      ]
-    },
-    {
-      "id": "d5827ccf0e7b",
-      "importance": "medium",
       "category": "business",
-      "title_ja": "AIエージェント標的の悪性キャンペーン「AI Hulud」が拡散中",
-      "summary_ja": "AIエージェントを標的とした悪性キャンペーン「AI Hulud」が現在進行形で拡散していると報じられている。",
+      "title_ja": "企業のAI活用、2026年に倍増と報告",
+      "summary_ja": "OpenAIによると、企業のAI活用は2026年に2倍以上に拡大し、エージェントが業界横断で広がっている。先進企業のAI活用事例と、2027年のエージェント型企業化に向けた準備が整理されている。導入格差が拡大しているため、自社の活用度合いを他社と比較する指標として参考になる。",
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://www.air.security/blog-posts/ai-hulud"
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/enterprise-ai-in-2027"
         }
       ]
     },
     {
-      "id": "03805fc1dcdc",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "GPT-6.3 Astra、ドローン映像の安全性分析と産業変革アイデア生成を実演",
-      "summary_ja": "GPT-6.3 Astraが建設現場のドローン映像から安全対策の改善点を特定し、注釈付きで動画に反映する様子がデモされた。同モデルは1,012のNAICS産業分類についてAI活用による変革アイデアを生成する用途にも使われている。",
-      "sources": [
-        {
-          "name": "Bluesky @emollick.bsky.social",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4lztexvr22n"
-        }
-      ]
-    },
-    {
-      "id": "85dbfcb0f4a8",
-      "importance": "medium",
-      "category": "business",
-      "title_ja": "AI生成コンテンツ、公開インターネット相当量を15日ごとに生成",
-      "summary_ja": "AIが生成するコンテンツの量が、公開インターネット全体に相当する分量を15日ごとに生み出しているとの分析が示された。",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://www.sid.ai/research/llm-output-vs-human-text"
-        }
-      ]
-    },
-    {
-      "id": "cf323c6eba2f",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "ロボティクス向け小型モデルDexter-1-0.8BがHugging Faceに登場",
-      "summary_ja": "GUIエージェントやブラウザ操作を想定した軽量ロボティクスモデルDexter-1-0.8BがHugging Faceで公開された。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
-        }
-      ]
-    },
-    {
-      "id": "c7705fb4ece0",
-      "importance": "medium",
-      "category": "tool",
-      "title_ja": "shot-scraperにエージェント作業動画化機能が追加",
-      "summary_ja": "CLIツールshot-scraperに、エージェントの作業内容をYAML形式のシナリオで動画化するvideoコマンドが追加された。",
-      "sources": [
-        {
-          "name": "Simon Willison",
-          "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
-        }
-      ]
-    },
-    {
-      "id": "4a6a1d649104",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "Google、リアルタイム音声生成モデルMagenta RealTime 3を公開",
-      "summary_ja": "Google DeepMindがテキストから音声・音声から音声変換に対応するMagenta RealTime 3をHugging Faceで公開した。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/google/magenta-realtime-3"
-        }
-      ]
-    },
-    {
-      "id": "caa49b5410bf",
-      "importance": "medium",
-      "category": "business",
-      "title_ja": "若年層視聴者、AI生成コンテンツへの関心が低下",
-      "summary_ja": "若い世代の視聴者の間でAI生成コンテンツへの関心が薄れつつあると報じられている。",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"
-        }
-      ]
-    },
-    {
-      "id": "147ee710fd93",
-      "importance": "medium",
-      "category": "business",
-      "title_ja": "Claudeユーザー調査、AIの安全性が最大の要望に",
-      "summary_ja": "Anthropicが49万人超のClaude・Claude Codeユーザーに生活への影響や要望を調査した結果、AIの安全性への要望が最も多かった。",
+      "id": "e818a8ac823d",
+      "importance": "high",
+      "category": "funding",
+      "title_ja": "Perplexity、350億ドル評価額で資金調達",
+      "summary_ja": "Perplexityが350億ドルの評価額で資金調達を実施し、Nvidiaも参加した。企業向けAI事業への転換が功を奏しているとされ、検索系AIスタートアップの企業市場シフトを示す事例として注目される。",
       "sources": [
         {
           "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+        }
+      ]
+    },
+    {
+      "id": "db0dc8bb8f48",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "OpenAI、Mac操作エージェント「Skydive」発表",
+      "summary_ja": "OpenAIがChatGPTからMacをリアルタイムで操作できる新機能「Skydive」を発表した。テキストや音声で指示を出し、作業中のエージェントをその場で誘導できる。デスクトップ操作の自動化用途として、既存のブラウザ操作系エージェントとの使い分けが検討対象になる。",
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/meet-skydive"
+        }
+      ]
+    },
+    {
+      "id": "e719e468787f",
+      "importance": "high",
+      "category": "business",
+      "title_ja": "英CMA、MetaにWhatsAppの他社AI開放を命令",
+      "summary_ja": "英競争・市場庁（CMA）は、MetaがWhatsApp上でブロックしていた他社AIエージェント「Instinct」について、調査継続中は他社エージェントを許可するよう命令した。プラットフォーム上でのAIエージェント競争に関する規制動向として、他地域の規制判断にも影響しうる。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+        }
+      ]
+    },
+    {
+      "id": "34e3f7bbc215",
+      "importance": "high",
+      "category": "business",
+      "title_ja": "Meta、AI学習用に書籍スキャン計画か",
+      "summary_ja": "Politicoの報道によると、Metaは著作権侵害を回避する目的で物理書籍を大量購入し、産業用スキャナーで読み込む「Project Vellum」計画を進めていた。著作権訴訟の内部文書で明らかになったもので、スキャン過程で書籍が破損する可能性もあったと報じられている。",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+        }
+      ]
+    },
+    {
+      "id": "694d603f1aae",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "AWS re:Invent、エージェント統制機能を発表",
+      "summary_ja": "AWS re:Invent 2026では、Amazon Bedrock、Bedrock AgentCore、Strands Agentsを中心にAIコスト管理とエージェント群の統制機能が発表された。業務システムでのエージェント運用や構築・実行環境の選択肢が広がる。",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/"
+        }
+      ]
+    },
+    {
+      "id": "b614dacc701a",
+      "importance": "high",
+      "category": "funding",
+      "title_ja": "Kara、人工ダイヤでAIチップ冷却へ820万ドル調達",
+      "summary_ja": "Karaが人工ダイヤモンドを使ったAIチップ冷却技術の開発に向けて820万ドルを調達した。AIチップの冷却はコストと技術面で業界の大きなボトルネックとなっている。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+        }
+      ]
+    },
+    {
+      "id": "6c2e4ad3655e",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "オープンソースの事後学習スタック「Grad」公開",
+      "summary_ja": "開発者向けのオープンソース事後学習（post-training）スタック「Grad」がHacker Newsで公開された。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/gradiated/grad"
+        }
+      ]
+    },
+    {
+      "id": "49ed5ffadecc",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "Neuralwatt、新規電力なしで推論能力倍増を主張",
+      "summary_ja": "Neuralwattは、既存データセンターの推論処理能力を追加の発電設備なしで倍増できるとするソフトウェアを開発したと発表した。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
+        }
+      ]
+    },
+    {
+      "id": "8e3524aa5ac5",
+      "importance": "medium",
+      "category": "funding",
+      "title_ja": "Freebuff、広告型無料AIツールで1500万ドル調達",
+      "summary_ja": "Y Combinator出身のFreebuffが広告収益で無料AIツールを提供するモデルで1500万ドルを調達し、ユーザー数100万人、年間経常収益750万ドルと発表した。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+        }
+      ]
+    },
+    {
+      "id": "7ce666b206b0",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Google、Gemini エージェント機能を刷新",
+      "summary_ja": "GoogleはGeminiのエージェント機能を刷新し、米国・カナダ・豪州・韓国で提供を開始した。MetaのMuseなど他社エージェント型AIに対抗する位置付けとされる。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+        }
+      ]
+    },
+    {
+      "id": "c3885bfd5623",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Amazon、新モデル「Ergo」をHugging Faceに公開",
+      "summary_ja": "AmazonのFMRチームがコーディング向けMoEモデル「Ergo」をHugging Faceで公開した。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo"
+        }
+      ]
+    },
+    {
+      "id": "b9a90148188f",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Claude、iOS/Android向けウィジェット作成機能追加",
+      "summary_ja": "AnthropicはClaudeアプリにiOSとAndroid向けのカスタムウィジェット作成機能を追加した。アプリストア申請不要の端末上ミニアプリとして動作する。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+        }
+      ]
+    },
+    {
+      "id": "4428b646c10b",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "AWS Quick、本番導入の実践ガイドを公開",
+      "summary_ja": "AWSはパイロット導入後に本番環境へ移行する際の実践知を「統治・連携・有効化・測定」の4軸で整理したガイドを公開した。",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/"
+        }
+      ]
+    },
+    {
+      "id": "a80f56f832cd",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "ComfyUI v0.49.0公開、タイリングノード追加",
+      "summary_ja": "ComfyUIのv0.49.0が公開され、ACE Music V1 Flashやシームレスタイリング生成ノード、旧世代GPU向けのスパースアテンション対応などが追加された。",
+      "sources": [
+        {
+          "name": "GitHub comfyanonymous/ComfyUI",
+          "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0"
+        }
+      ]
+    },
+    {
+      "id": "050531955e6e",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "DeepSeek、V4.1-Flash-1214を公開",
+      "summary_ja": "DeepSeekが「DeepSeek-V4.1-Flash-1214」をHugging Faceで公開し、旧版の課題を改善したと説明している。ベンチマークでは同規模のオープンソースモデルに匹敵する性能だが、最先端の独自モデルにはまだ及ばないとされる。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        }
+      ]
+    },
+    {
+      "id": "c5aed2515ead",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "Google、6000万件のAI対話から得た知見公開",
+      "summary_ja": "Googleは6000万件のAI対話データを分析した結果を「AI & Economy ATLAS v2.0 2026」として公開した。",
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "4d2081e7300d",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "Stack Overflow CEO、サービス存続を強調",
+      "summary_ja": "Stack OverflowのCEOがThe Vergeのインタビューで、AIエージェントによるコード生成が急増する中でも自社サービスは衰退していないと述べた。",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex"
+        }
+      ]
+    },
+    {
+      "id": "b739d6df3366",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Anthropic SDK Python v2.21.0公開",
+      "summary_ja": "Anthropicの公式Python SDKがv2.21.0に更新され、使用量・コストレポート関連フィールドの追加やプラグイン機能の正式対応などが行われた。",
+      "sources": [
+        {
+          "name": "GitHub anthropics/anthropic-sdk-python",
+          "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0"
+        }
+      ]
+    },
+    {
+      "id": "753f06bdc4db",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "NVIDIA、AIモデル進化下の投資戦略を解説",
+      "summary_ja": "NVIDIAはNemotron Labsブログで、AIモデルが進化し続ける中で企業が何に投資すべきかについて、オープンスタックを活用した実践例を紹介した。",
+      "sources": [
+        {
+          "name": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/"
         }
       ]
     }
   ],
   "budget": {
-    "spent_usd": 12.5551,
-    "run_cost_usd": 0.0472,
-    "average_run_usd": 0.0638,
-    "runs_recorded": 134
+    "spent_usd": 12.65,
+    "run_cost_usd": 0.0949,
+    "average_run_usd": 0.0664,
+    "runs_recorded": 135
   }
 }
