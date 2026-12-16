@@ -1,287 +1,295 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T23:39:13+09:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T17:56:45+09:00",
   "stats": {
-    "collected": 88,
-    "fresh": 75,
-    "selected": 29,
+    "collected": 112,
+    "fresh": 95,
+    "selected": 43,
     "published": 20
   },
   "highlights": [
-    "Perplexityが350億ドル評価額で資金調達、Nvidiaも出資",
-    "OpenAIがMac操作エージェント「Skydive」を発表",
-    "英CMAがMetaにWhatsApp上の他社AIエージェント開放を命令"
+    "AllstateがAIを使ったサイバー攻撃による障害を認める",
+    "NYTとGoogleがAIコンテンツライセンス契約を締結",
+    "Googleが決定特化モデルGemini Decision 2を発表"
   ],
   "items": [
     {
-      "id": "297804c941d4",
+      "id": "210921403214",
       "importance": "high",
       "category": "business",
-      "title_ja": "企業のAI活用、2026年に倍増と報告",
-      "summary_ja": "OpenAIによると、企業のAI活用は2026年に2倍以上に拡大し、エージェントが業界横断で広がっている。先進企業のAI活用事例と、2027年のエージェント型企業化に向けた準備が整理されている。導入格差が拡大しているため、自社の活用度合いを他社と比較する指標として参考になる。",
-      "sources": [
-        {
-          "name": "OpenAI News",
-          "url": "https://openai.com/index/enterprise-ai-in-2027"
-        }
-      ]
-    },
-    {
-      "id": "e818a8ac823d",
-      "importance": "high",
-      "category": "funding",
-      "title_ja": "Perplexity、350億ドル評価額で資金調達",
-      "summary_ja": "Perplexityが350億ドルの評価額で資金調達を実施し、Nvidiaも参加した。企業向けAI事業への転換が功を奏しているとされ、検索系AIスタートアップの企業市場シフトを示す事例として注目される。",
+      "title_ja": "Allstate、大規模障害の原因はAI駆使のサイバー攻撃と認める",
+      "summary_ja": "保険大手Allstateは、以前発生した大規模なシステム障害がAIを活用したサイバー攻撃によるものだったと認めた。同社は現在も影響範囲と被害規模を調査中としているが、財務への重大な影響はないとの見方を示している。",
       "sources": [
         {
           "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
         }
       ]
     },
     {
-      "id": "db0dc8bb8f48",
-      "importance": "high",
-      "category": "product",
-      "title_ja": "OpenAI、Mac操作エージェント「Skydive」発表",
-      "summary_ja": "OpenAIがChatGPTからMacをリアルタイムで操作できる新機能「Skydive」を発表した。テキストや音声で指示を出し、作業中のエージェントをその場で誘導できる。デスクトップ操作の自動化用途として、既存のブラウザ操作系エージェントとの使い分けが検討対象になる。",
-      "sources": [
-        {
-          "name": "OpenAI News",
-          "url": "https://openai.com/index/meet-skydive"
-        }
-      ]
-    },
-    {
-      "id": "e719e468787f",
+      "id": "ab546075fe29",
       "importance": "high",
       "category": "business",
-      "title_ja": "英CMA、MetaにWhatsAppの他社AI開放を命令",
-      "summary_ja": "英競争・市場庁（CMA）は、MetaがWhatsApp上でブロックしていた他社AIエージェント「Instinct」について、調査継続中は他社エージェントを許可するよう命令した。プラットフォーム上でのAIエージェント競争に関する規制動向として、他地域の規制判断にも影響しうる。",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
-        }
-      ]
-    },
-    {
-      "id": "34e3f7bbc215",
-      "importance": "high",
-      "category": "business",
-      "title_ja": "Meta、AI学習用に書籍スキャン計画か",
-      "summary_ja": "Politicoの報道によると、Metaは著作権侵害を回避する目的で物理書籍を大量購入し、産業用スキャナーで読み込む「Project Vellum」計画を進めていた。著作権訴訟の内部文書で明らかになったもので、スキャン過程で書籍が破損する可能性もあったと報じられている。",
+      "title_ja": "NYTとGoogle、AIコンテンツのライセンス契約締結",
+      "summary_ja": "New York TimesはGoogleとAIコンテンツのライセンス契約を締結したと発表した。複数年契約で、GoogleはNYTの記事をAIモデルの学習に利用でき、要約や抜粋をGoogleのAI製品に組み込むことも可能になる。これはNYTにとって2件目のAIライセンス契約であり、報道コンテンツとAI企業の商業的関係が広がっていることを示す事例として実務上注目に値する。",
       "sources": [
         {
           "name": "The Verge AI",
-          "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
         }
       ]
     },
     {
-      "id": "694d603f1aae",
-      "importance": "high",
-      "category": "product",
-      "title_ja": "AWS re:Invent、エージェント統制機能を発表",
-      "summary_ja": "AWS re:Invent 2026では、Amazon Bedrock、Bedrock AgentCore、Strands Agentsを中心にAIコスト管理とエージェント群の統制機能が発表された。業務システムでのエージェント運用や構築・実行環境の選択肢が広がる。",
-      "sources": [
-        {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/"
-        }
-      ]
-    },
-    {
-      "id": "b614dacc701a",
+      "id": "806193fe1593",
       "importance": "high",
       "category": "funding",
-      "title_ja": "Kara、人工ダイヤでAIチップ冷却へ820万ドル調達",
-      "summary_ja": "Karaが人工ダイヤモンドを使ったAIチップ冷却技術の開発に向けて820万ドルを調達した。AIチップの冷却はコストと技術面で業界の大きなボトルネックとなっている。",
+      "title_ja": "AI安全性監査のGoodfire、2.1B評価額で200M資金調達",
+      "summary_ja": "OpenAIのモデル安全性監査を担う企業の一つであるGoodfireが、評価額21億ドルで2億ドルの資金調達を実施した。同社は2024年設立で、OpenAIがモデルの理解・制御のために採用した数社のうちの一社である。AI解釈可能性・安全性分野への投資家の関心の高さを示す事例であり、関連ツールやサービスの今後の展開を注視する価値がある。",
       "sources": [
         {
           "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
         }
       ]
     },
     {
-      "id": "6c2e4ad3655e",
+      "id": "5efddc4eda89",
+      "importance": "high",
+      "category": "new_model",
+      "title_ja": "Google、意思決定特化のフロンティアモデルGemini Decision 2発表",
+      "summary_ja": "Google DeepMindは意思決定タスクに特化したフロンティアモデル「Gemini Decision 2」を発表した。Artificial AnalysisのDecision Indexなど専門ベンチマークでの評価が話題になっており、エージェント型タスクでの意思決定精度を重視するプロダクトを設計する際の選択肢として検討価値がある。",
+      "sources": [
+        {
+          "name": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+        }
+      ]
+    },
+    {
+      "id": "90c969e3b229",
+      "importance": "high",
+      "category": "tool",
+      "title_ja": "Amazon、Bedrock AgentCoreでヒューマンインザループの多エージェント構築",
+      "summary_ja": "Amazon Finance TechnologyはAmazon Bedrock AgentCore上で、企業の銀行口座管理のためのヒューマンインザループ型マルチエージェントワークフローを構築した。5つの専門エージェントを協調させるイベント駆動の照合ループと、Treasuryが不可逆的な操作を制御し続けるための設計判断が解説されており、金融業務でのエージェント運用設計の参考になる。",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/"
+        }
+      ]
+    },
+    {
+      "id": "cb54ba7291cb",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "Mac版Gemini、コンピュータ操作機能が無料化",
+      "summary_ja": "GoogleはMacのGeminiアプリで「computer use」機能を無料で利用可能にしたと発表した。バックグラウンドウィンドウで動作し、チャットからライブプレビューを確認しながらPDFからの情報抽出などの反復作業を任せられる。デスクトップ操作の自動化をすぐに試せる点で、業務効率化の検証に直結する機能である。",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+        }
+      ]
+    },
+    {
+      "id": "2a0063895b87",
       "importance": "medium",
       "category": "product",
-      "title_ja": "オープンソースの事後学習スタック「Grad」公開",
-      "summary_ja": "開発者向けのオープンソース事後学習（post-training）スタック「Grad」がHacker Newsで公開された。",
+      "title_ja": "自動運転支援ソフト「OpenPilot 1.0」がリリース",
+      "summary_ja": "オープンソースの運転支援ソフトウェア「OpenPilot」のバージョン1.0がリリースされた。",
       "sources": [
         {
           "name": "Hacker News",
-          "url": "https://github.com/gradiated/grad"
+          "url": "https://blog.comma.ai/openpilot1.0/"
         }
       ]
     },
     {
-      "id": "49ed5ffadecc",
-      "importance": "medium",
+      "id": "e3439fd096ec",
+      "importance": "high",
       "category": "tool",
-      "title_ja": "Neuralwatt、新規電力なしで推論能力倍増を主張",
-      "summary_ja": "Neuralwattは、既存データセンターの推論処理能力を追加の発電設備なしで倍増できるとするソフトウェアを開発したと発表した。",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
-        }
-      ]
-    },
-    {
-      "id": "8e3524aa5ac5",
-      "importance": "medium",
-      "category": "funding",
-      "title_ja": "Freebuff、広告型無料AIツールで1500万ドル調達",
-      "summary_ja": "Y Combinator出身のFreebuffが広告収益で無料AIツールを提供するモデルで1500万ドルを調達し、ユーザー数100万人、年間経常収益750万ドルと発表した。",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
-        }
-      ]
-    },
-    {
-      "id": "7ce666b206b0",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "Google、Gemini エージェント機能を刷新",
-      "summary_ja": "GoogleはGeminiのエージェント機能を刷新し、米国・カナダ・豪州・韓国で提供を開始した。MetaのMuseなど他社エージェント型AIに対抗する位置付けとされる。",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
-        },
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
-        }
-      ]
-    },
-    {
-      "id": "c3885bfd5623",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "Amazon、新モデル「Ergo」をHugging Faceに公開",
-      "summary_ja": "AmazonのFMRチームがコーディング向けMoEモデル「Ergo」をHugging Faceで公開した。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/Amazon-FMR/Ergo"
-        }
-      ]
-    },
-    {
-      "id": "b9a90148188f",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "Claude、iOS/Android向けウィジェット作成機能追加",
-      "summary_ja": "AnthropicはClaudeアプリにiOSとAndroid向けのカスタムウィジェット作成機能を追加した。アプリストア申請不要の端末上ミニアプリとして動作する。",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
-        }
-      ]
-    },
-    {
-      "id": "4428b646c10b",
-      "importance": "medium",
-      "category": "business",
-      "title_ja": "AWS Quick、本番導入の実践ガイドを公開",
-      "summary_ja": "AWSはパイロット導入後に本番環境へ移行する際の実践知を「統治・連携・有効化・測定」の4軸で整理したガイドを公開した。",
+      "title_ja": "Churchill Downs、ケンタッキーダービー規模にBedrockで対応",
+      "summary_ja": "競馬場運営のChurchill Downsは、エージェント型AI賭けアシスタント「Paddock PRO」をAmazon Bedrock上でケンタッキーダービー規模のトラフィックに対応させた。AWS Generative AI Innovation Centerと共同でスロットリングやプロンプト、キャッシング、ツール呼び出しを最適化し、次バージョンではBedrock AgentCoreを使い正解データやシミュレーションプレイヤーでの評価を組み込んでいる。",
       "sources": [
         {
           "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/"
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/"
         }
       ]
     },
     {
-      "id": "a80f56f832cd",
+      "id": "a615e1646a98",
       "importance": "medium",
       "category": "tool",
-      "title_ja": "ComfyUI v0.49.0公開、タイリングノード追加",
-      "summary_ja": "ComfyUIのv0.49.0が公開され、ACE Music V1 Flashやシームレスタイリング生成ノード、旧世代GPU向けのスパースアテンション対応などが追加された。",
+      "title_ja": "Deep Insight、AIエージェントを本番環境へ移行",
+      "summary_ja": "AIエージェント「Deep Insight」をプロトタイプから本番環境へ移行する際の課題に対し、AWS Fargateでのコード実行、Amazon S3による共有データハブ、階層型VPCセキュリティ設計で対応した事例が紹介されている。",
       "sources": [
         {
-          "name": "GitHub comfyanonymous/ComfyUI",
-          "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0"
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/"
         }
       ]
     },
     {
-      "id": "050531955e6e",
+      "id": "4e8d7ac29fe6",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "Meesho、低リスクなプルリクエストをAIが承認",
+      "summary_ja": "MeeshoはGPT-6.1 SolとCodex SDKを使い、既知のバグをチェックしリスクの高い変更を人間のレビューに回すコードレビューシステムを構築した。",
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+        }
+      ]
+    },
+    {
+      "id": "2b553968a774",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "AWS Quick、Q&AからチャットエージェントへAI機能強化",
+      "summary_ja": "AWS Quickは知識ベース検索型のQ&Aから、実際にアクションを実行するチャットエージェントへの移行を解説している。",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/"
+        }
+      ]
+    },
+    {
+      "id": "6b2e7b3a5c37",
       "importance": "medium",
       "category": "product",
-      "title_ja": "DeepSeek、V4.1-Flash-1214を公開",
-      "summary_ja": "DeepSeekが「DeepSeek-V4.1-Flash-1214」をHugging Faceで公開し、旧版の課題を改善したと説明している。ベンチマークでは同規模のオープンソースモデルに匹敵する性能だが、最先端の独自モデルにはまだ及ばないとされる。",
+      "title_ja": "Google、曲構成を先に組み立てる音楽生成モデルLyria 4発表",
+      "summary_ja": "Googleの音楽生成AI最新版「Lyria 4」は、曲を生成する前にイントロやサビなどのセクション構成、BPM、楽器編成、歌詞などの概要を先に組み立てる。セクションごとにタイムスタンプが付与され、曲全体を変更せずに特定部分だけを修正指示できる。",
       "sources": [
         {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+          "name": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
         }
       ]
     },
     {
-      "id": "c5aed2515ead",
+      "id": "e86aae62215a",
       "importance": "medium",
-      "category": "business",
-      "title_ja": "Google、6000万件のAI対話から得た知見公開",
-      "summary_ja": "Googleは6000万件のAI対話データを分析した結果を「AI & Economy ATLAS v2.0 2026」として公開した。",
+      "category": "tool",
+      "title_ja": "OpenAI、GPT-6 Cyberで脆弱性評価を実施",
+      "summary_ja": "OpenAIはGPT-6 Cyberと動的ウィアードマシンプログラミングを用いてNGINXのHTTP/2脆弱性を評価し、一部の欠陥がこれまで考えられていたより悪用されやすい可能性を示した。",
       "sources": [
         {
-          "name": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming"
         }
       ]
     },
     {
-      "id": "4d2081e7300d",
+      "id": "b0322f4778df",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "8GBのJetsonでシミュレーション学習したロボットアームを実機制御",
+      "summary_ja": "シミュレーションで習得したスキルを使い、8GBメモリのJetson上で実際のロボットアームを動作させる事例「Ash」が紹介されている。",
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+        }
+      ]
+    },
+    {
+      "id": "eecd25eb3c4a",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Nvidia、初のオープンウェイト意思決定モデルを公開",
+      "summary_ja": "NvidiaはCEO交代の話題が続く中、初のオープンウェイト意思決定モデルを公開した。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+        }
+      ]
+    },
+    {
+      "id": "e76a8dd793ac",
       "importance": "medium",
       "category": "business",
-      "title_ja": "Stack Overflow CEO、サービス存続を強調",
-      "summary_ja": "Stack OverflowのCEOがThe Vergeのインタビューで、AIエージェントによるコード生成が急増する中でも自社サービスは衰退していないと述べた。",
+      "title_ja": "オープンソース・オープンウェイトAI保護を議会に求める請願",
+      "summary_ja": "オープンソースおよびオープンウェイトAIの保護を米議会に求める請願がHacker Newsで話題になっている。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://openintelligence.foundation/protect-open-models/"
+        }
+      ]
+    },
+    {
+      "id": "2ce26f469498",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "Anthropic、自社AI研究でのエージェント活用による生産性向上を報告",
+      "summary_ja": "Anthropicの新レポートでは、自社AI研究にエージェントを活用した結果、以前1か月かかっていた作業が午後だけで終わるようになった事例が示されている。",
+      "sources": [
+        {
+          "name": "Bluesky @emollick.bsky.social",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4psqqgnos2f"
+        }
+      ]
+    },
+    {
+      "id": "470c3da240f3",
+      "importance": "medium",
+      "category": "new_model",
+      "title_ja": "NVIDIAとKumo-Labs、表形式データ向け言語予測モデルを発表",
+      "summary_ja": "NVIDIAとKumo-Labsは表形式データのインコンテキスト学習をLLMにもたらす「Tabular Language Prediction Model」を発表した。",
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+        }
+      ]
+    },
+    {
+      "id": "4b9bd6bfd268",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "SageMaker AI、オンラインモデル監視機能を追加",
+      "summary_ja": "Amazon SageMaker AIのオプティマイザに、正解ラベルなしで数分ごとにモデルの回答品質をスコアリングするオンラインモデル監視機能が追加された。",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/"
+        }
+      ]
+    },
+    {
+      "id": "ff95f8a8cc40",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "証券会社Public、AI組み込みの新取引プラットフォーム発表",
+      "summary_ja": "デジタル証券会社PublicはAI機能を組み込んだ新取引プラットフォーム「Public Pro」のウェイトリストを公開した。",
       "sources": [
         {
           "name": "The Verge AI",
-          "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex"
-        }
-      ]
-    },
-    {
-      "id": "b739d6df3366",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "Anthropic SDK Python v2.21.0公開",
-      "summary_ja": "Anthropicの公式Python SDKがv2.21.0に更新され、使用量・コストレポート関連フィールドの追加やプラグイン機能の正式対応などが行われた。",
-      "sources": [
-        {
-          "name": "GitHub anthropics/anthropic-sdk-python",
-          "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0"
-        }
-      ]
-    },
-    {
-      "id": "753f06bdc4db",
-      "importance": "medium",
-      "category": "business",
-      "title_ja": "NVIDIA、AIモデル進化下の投資戦略を解説",
-      "summary_ja": "NVIDIAはNemotron Labsブログで、AIモデルが進化し続ける中で企業が何に投資すべきかについて、オープンスタックを活用した実践例を紹介した。",
-      "sources": [
-        {
-          "name": "NVIDIA Blog",
-          "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform"
         }
       ]
     }
   ],
   "budget": {
-    "spent_usd": 12.65,
-    "run_cost_usd": 0.0949,
-    "average_run_usd": 0.0664,
-    "runs_recorded": 135
+    "spent_usd": 12.7613,
+    "run_cost_usd": 0.1112,
+    "average_run_usd": 0.0676,
+    "runs_recorded": 136
   }
 }
