@@ -1,295 +1,295 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T17:56:45+09:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T09:53:57+09:00",
   "stats": {
-    "collected": 112,
-    "fresh": 95,
-    "selected": 43,
+    "collected": 110,
+    "fresh": 99,
+    "selected": 37,
     "published": 20
   },
   "highlights": [
-    "AllstateがAIを使ったサイバー攻撃による障害を認める",
-    "NYTとGoogleがAIコンテンツライセンス契約を締結",
-    "Googleが決定特化モデルGemini Decision 2を発表"
+    "Google DeepMindがGemini Titanium発表、サイバー防御に特化",
+    "Cyeraがエージェント安全性分野で10億ドル調達、評価額200億ドルに",
+    "Qwen4-35B-A3BとLTX-2.5など新モデルがHugging Faceで公開"
   ],
   "items": [
     {
-      "id": "210921403214",
+      "id": "ec20092f3711",
       "importance": "high",
-      "category": "business",
-      "title_ja": "Allstate、大規模障害の原因はAI駆使のサイバー攻撃と認める",
-      "summary_ja": "保険大手Allstateは、以前発生した大規模なシステム障害がAIを活用したサイバー攻撃によるものだったと認めた。同社は現在も影響範囲と被害規模を調査中としているが、財務への重大な影響はないとの見方を示している。",
+      "category": "new_model",
+      "title_ja": "Google、サイバー防御特化のGemini Titaniumを発表",
+      "summary_ja": "Google DeepMindがフロンティアのサイバー防御能力を強化するGemini Titaniumを発表した。セキュリティ分野に特化した推論能力を持つモデルとして位置づけられており、企業のセキュリティ運用への組み込みが見込まれる。",
       "sources": [
         {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+          "name": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
         }
       ]
     },
     {
-      "id": "ab546075fe29",
-      "importance": "high",
-      "category": "business",
-      "title_ja": "NYTとGoogle、AIコンテンツのライセンス契約締結",
-      "summary_ja": "New York TimesはGoogleとAIコンテンツのライセンス契約を締結したと発表した。複数年契約で、GoogleはNYTの記事をAIモデルの学習に利用でき、要約や抜粋をGoogleのAI製品に組み込むことも可能になる。これはNYTにとって2件目のAIライセンス契約であり、報道コンテンツとAI企業の商業的関係が広がっていることを示す事例として実務上注目に値する。",
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
-        }
-      ]
-    },
-    {
-      "id": "806193fe1593",
+      "id": "c0a2bc366fa1",
       "importance": "high",
       "category": "funding",
-      "title_ja": "AI安全性監査のGoodfire、2.1B評価額で200M資金調達",
-      "summary_ja": "OpenAIのモデル安全性監査を担う企業の一つであるGoodfireが、評価額21億ドルで2億ドルの資金調達を実施した。同社は2024年設立で、OpenAIがモデルの理解・制御のために採用した数社のうちの一社である。AI解釈可能性・安全性分野への投資家の関心の高さを示す事例であり、関連ツールやサービスの今後の展開を注視する価値がある。",
+      "title_ja": "Cyera、エージェント安全性プラットフォームで10億ドル調達",
+      "summary_ja": "サイバーセキュリティスタートアップのCyeraが、エージェントの監視・承認を支援するソフトウェアプラットフォームで10億ドルを調達し、評価額200億ドルとなった。エージェントの挙動管理市場への投資が急速に拡大していることを示す。",
       "sources": [
         {
           "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
         }
       ]
     },
     {
-      "id": "5efddc4eda89",
+      "id": "479aad624a0c",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "Qwen4-35B-A3B、Hugging Faceで公開",
+      "summary_ja": "Qwen4アーキテクチャの後処理済みモデルQwen4-35B-A3BがHugging Face Transformers形式で公開され、vLLMやSGLangなど主要推論エンジンと互換性がある。Multi-Token Prediction（MTP）モジュールが更新され生成速度が改善されており、本体重みは変更されていないため出力品質への影響はないとされている。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+        }
+      ]
+    },
+    {
+      "id": "f2fa605e58ec",
       "importance": "high",
       "category": "new_model",
-      "title_ja": "Google、意思決定特化のフロンティアモデルGemini Decision 2発表",
-      "summary_ja": "Google DeepMindは意思決定タスクに特化したフロンティアモデル「Gemini Decision 2」を発表した。Artificial AnalysisのDecision Indexなど専門ベンチマークでの評価が話題になっており、エージェント型タスクでの意思決定精度を重視するプロダクトを設計する際の選択肢として検討価値がある。",
+      "title_ja": "Gemini Live 1とDuplex 1、自然な会話を強化",
+      "summary_ja": "Google DeepMindが自然な対話を実現するGemini Live 1およびGemini Live Duplex 1を発表した。音声対話アプリケーションの応答性・自然さ向上に活用できる。",
       "sources": [
         {
           "name": "Google DeepMind Blog",
-          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
         },
         {
           "name": "Hacker News",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
         }
       ]
     },
     {
-      "id": "90c969e3b229",
+      "id": "7fbfe78b4ab7",
       "importance": "high",
-      "category": "tool",
-      "title_ja": "Amazon、Bedrock AgentCoreでヒューマンインザループの多エージェント構築",
-      "summary_ja": "Amazon Finance TechnologyはAmazon Bedrock AgentCore上で、企業の銀行口座管理のためのヒューマンインザループ型マルチエージェントワークフローを構築した。5つの専門エージェントを協調させるイベント駆動の照合ループと、Treasuryが不可逆的な操作を制御し続けるための設計判断が解説されており、金融業務でのエージェント運用設計の参考になる。",
-      "sources": [
-        {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/"
-        }
-      ]
-    },
-    {
-      "id": "cb54ba7291cb",
-      "importance": "high",
-      "category": "product",
-      "title_ja": "Mac版Gemini、コンピュータ操作機能が無料化",
-      "summary_ja": "GoogleはMacのGeminiアプリで「computer use」機能を無料で利用可能にしたと発表した。バックグラウンドウィンドウで動作し、チャットからライブプレビューを確認しながらPDFからの情報抽出などの反復作業を任せられる。デスクトップ操作の自動化をすぐに試せる点で、業務効率化の検証に直結する機能である。",
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
-        }
-      ]
-    },
-    {
-      "id": "2a0063895b87",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "自動運転支援ソフト「OpenPilot 1.0」がリリース",
-      "summary_ja": "オープンソースの運転支援ソフトウェア「OpenPilot」のバージョン1.0がリリースされた。",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://blog.comma.ai/openpilot1.0/"
-        }
-      ]
-    },
-    {
-      "id": "e3439fd096ec",
-      "importance": "high",
-      "category": "tool",
-      "title_ja": "Churchill Downs、ケンタッキーダービー規模にBedrockで対応",
-      "summary_ja": "競馬場運営のChurchill Downsは、エージェント型AI賭けアシスタント「Paddock PRO」をAmazon Bedrock上でケンタッキーダービー規模のトラフィックに対応させた。AWS Generative AI Innovation Centerと共同でスロットリングやプロンプト、キャッシング、ツール呼び出しを最適化し、次バージョンではBedrock AgentCoreを使い正解データやシミュレーションプレイヤーでの評価を組み込んでいる。",
-      "sources": [
-        {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/"
-        }
-      ]
-    },
-    {
-      "id": "a615e1646a98",
-      "importance": "medium",
-      "category": "tool",
-      "title_ja": "Deep Insight、AIエージェントを本番環境へ移行",
-      "summary_ja": "AIエージェント「Deep Insight」をプロトタイプから本番環境へ移行する際の課題に対し、AWS Fargateでのコード実行、Amazon S3による共有データハブ、階層型VPCセキュリティ設計で対応した事例が紹介されている。",
-      "sources": [
-        {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/"
-        }
-      ]
-    },
-    {
-      "id": "4e8d7ac29fe6",
-      "importance": "medium",
-      "category": "tool",
-      "title_ja": "Meesho、低リスクなプルリクエストをAIが承認",
-      "summary_ja": "MeeshoはGPT-6.1 SolとCodex SDKを使い、既知のバグをチェックしリスクの高い変更を人間のレビューに回すコードレビューシステムを構築した。",
-      "sources": [
-        {
-          "name": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
-        }
-      ]
-    },
-    {
-      "id": "2b553968a774",
-      "importance": "medium",
-      "category": "tool",
-      "title_ja": "AWS Quick、Q&AからチャットエージェントへAI機能強化",
-      "summary_ja": "AWS Quickは知識ベース検索型のQ&Aから、実際にアクションを実行するチャットエージェントへの移行を解説している。",
-      "sources": [
-        {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/"
-        }
-      ]
-    },
-    {
-      "id": "6b2e7b3a5c37",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "Google、曲構成を先に組み立てる音楽生成モデルLyria 4発表",
-      "summary_ja": "Googleの音楽生成AI最新版「Lyria 4」は、曲を生成する前にイントロやサビなどのセクション構成、BPM、楽器編成、歌詞などの概要を先に組み立てる。セクションごとにタイムスタンプが付与され、曲全体を変更せずに特定部分だけを修正指示できる。",
-      "sources": [
-        {
-          "name": "Google DeepMind Blog",
-          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
-        },
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music"
-        },
-        {
-          "name": "Hacker News",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
-        }
-      ]
-    },
-    {
-      "id": "e86aae62215a",
-      "importance": "medium",
-      "category": "tool",
-      "title_ja": "OpenAI、GPT-6 Cyberで脆弱性評価を実施",
-      "summary_ja": "OpenAIはGPT-6 Cyberと動的ウィアードマシンプログラミングを用いてNGINXのHTTP/2脆弱性を評価し、一部の欠陥がこれまで考えられていたより悪用されやすい可能性を示した。",
-      "sources": [
-        {
-          "name": "OpenAI News",
-          "url": "https://openai.com/index/dynamic-weird-machine-programming"
-        }
-      ]
-    },
-    {
-      "id": "b0322f4778df",
-      "importance": "medium",
-      "category": "tool",
-      "title_ja": "8GBのJetsonでシミュレーション学習したロボットアームを実機制御",
-      "summary_ja": "シミュレーションで習得したスキルを使い、8GBメモリのJetson上で実際のロボットアームを動作させる事例「Ash」が紹介されている。",
-      "sources": [
-        {
-          "name": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
-        }
-      ]
-    },
-    {
-      "id": "eecd25eb3c4a",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "Nvidia、初のオープンウェイト意思決定モデルを公開",
-      "summary_ja": "NvidiaはCEO交代の話題が続く中、初のオープンウェイト意思決定モデルを公開した。",
+      "category": "business",
+      "title_ja": "元研究者、OpenAIとAnthropicの安全基準逸脱を証言",
+      "summary_ja": "OpenAIとAnthropicの元研究者による宣誓供述書が、商業的圧力や従業員への金銭的インセンティブ、競争の激化がAI安全対策の自己統制能力を損なっているのではないかという疑問を提起している。業界の安全性ガバナンスに対する信頼性に関わる内容であり、今後の規制論議にも影響し得る。",
       "sources": [
         {
           "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
         }
       ]
     },
     {
-      "id": "e76a8dd793ac",
-      "importance": "medium",
-      "category": "business",
-      "title_ja": "オープンソース・オープンウェイトAI保護を議会に求める請願",
-      "summary_ja": "オープンソースおよびオープンウェイトAIの保護を米議会に求める請願がHacker Newsで話題になっている。",
+      "id": "1b15cdfebb47",
+      "importance": "high",
+      "category": "funding",
+      "title_ja": "Ramp、評価額780億ドルで30億ドル調達",
+      "summary_ja": "財務オペレーションプラットフォームのRampが、評価額780億ドルで30億ドルを調達した。半年で評価額がほぼ倍増しており、今年3回目の資金調達となる。調達資金はAIツール群の拡充に充てられる予定で、企業向け財務AI市場の競争激化を示す。",
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://openintelligence.foundation/protect-open-models/"
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
         }
       ]
     },
     {
-      "id": "2ce26f469498",
-      "importance": "medium",
-      "category": "business",
-      "title_ja": "Anthropic、自社AI研究でのエージェント活用による生産性向上を報告",
-      "summary_ja": "Anthropicの新レポートでは、自社AI研究にエージェントを活用した結果、以前1か月かかっていた作業が午後だけで終わるようになった事例が示されている。",
+      "id": "92c1824269f4",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "Lightricks、画像から動画生成のLTX-2.5公開",
+      "summary_ja": "LightricksがHugging Faceで画像・動画生成モデルLTX-2.5を公開した。image-to-videoに加えtext-to-video、video-to-video、audio-to-videoなど複数モダリティに対応しており、マルチモーダル動画生成パイプラインへの組み込みが可能。",
       "sources": [
         {
-          "name": "Bluesky @emollick.bsky.social",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4psqqgnos2f"
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/Lightricks/LTX-2.5"
         }
       ]
     },
     {
-      "id": "470c3da240f3",
-      "importance": "medium",
-      "category": "new_model",
-      "title_ja": "NVIDIAとKumo-Labs、表形式データ向け言語予測モデルを発表",
-      "summary_ja": "NVIDIAとKumo-Labsは表形式データのインコンテキスト学習をLLMにもたらす「Tabular Language Prediction Model」を発表した。",
+      "id": "604b7ae9f863",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "Meta、Muse Image 2・Video 2で新機能追加",
+      "summary_ja": "MetaがMuse Video 2とMuse Image 2を搭載した新しい作成機能をMuseに追加した。",
       "sources": [
         {
-          "name": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+          "name": "Meta Newsroom",
+          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
         }
       ]
     },
     {
-      "id": "4b9bd6bfd268",
-      "importance": "medium",
-      "category": "tool",
-      "title_ja": "SageMaker AI、オンラインモデル監視機能を追加",
-      "summary_ja": "Amazon SageMaker AIのオプティマイザに、正解ラベルなしで数分ごとにモデルの回答品質をスコアリングするオンラインモデル監視機能が追加された。",
+      "id": "11fa08c9b1c6",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "AWS、エージェントへの権限委譲を段階的に設計する手法提示",
+      "summary_ja": "AWSが企業向けにAIエージェントの権限委譲を安全に行う「Trust in Depth」の考え方を紹介した。航空会社の予約変更ルールを例に、AWS GreenlightやIAM for agentsを用いて取り消し困難な業務を安全に委任する方法を具体的に示しており、エージェント権限設計の実務指針として参考になる。",
       "sources": [
         {
           "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/"
+          "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/"
         }
       ]
     },
     {
-      "id": "ff95f8a8cc40",
+      "id": "d753bf71acad",
       "importance": "medium",
       "category": "product",
-      "title_ja": "証券会社Public、AI組み込みの新取引プラットフォーム発表",
-      "summary_ja": "デジタル証券会社PublicはAI機能を組み込んだ新取引プラットフォーム「Public Pro」のウェイトリストを公開した。",
+      "title_ja": "OpenAI Skydiveのオープンソース代替Openskyが登場",
+      "summary_ja": "OpenAIのSkydiveに対するオープンソース代替として「Opensky」がHacker Newsで紹介された。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/saadkamal/opensky"
+        }
+      ]
+    },
+    {
+      "id": "620dd4cd8a62",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Brex、OpenAI Daybreakをセキュリティ審査で試験導入",
+      "summary_ja": "Brexがアプリケーションセキュリティ審査の高速化のためOpenAIのDaybreakを試験導入している。",
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+        }
+      ]
+    },
+    {
+      "id": "c6c0d459a275",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Sevii、Amazon Bedrockで自律型サイバー防御エージェント構築",
+      "summary_ja": "SeviiがAmazon Bedrockを活用し、脅威を自動で検知・調査・対処する自律型防御・修復プラットフォームを構築した。",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/"
+        }
+      ]
+    },
+    {
+      "id": "cf427f988965",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "Cognition、Zellicを買収しセキュリティ事業を拡大",
+      "summary_ja": "AIコーディングエージェントDevinを手がけるCognitionが、2か月連続となるサイバーセキュリティ分野の買収としてZellicを取得した。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+        }
+      ]
+    },
+    {
+      "id": "b45e142bd3b8",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "llama.cpp v1.2.0リリース、新モデル対応とサーバー機能追加",
+      "summary_ja": "llama.cppのv1.2.0がリリースされ、clef-2やCohere Transcribe 2.0などの新モデル対応に加え、MoEキャッシュ拡張やllama-serverのサービスモードなどが追加された。",
+      "sources": [
+        {
+          "name": "GitHub ggml-org/llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0"
+        }
+      ]
+    },
+    {
+      "id": "b9e09e746230",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "ドイツテレコム、OpenAIでリアルタイム通話翻訳を実現",
+      "summary_ja": "ドイツテレコムがOpenAIのモデルとCodexを用いて、通話中のリアルタイムAI翻訳機能を構築した。",
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+        }
+      ]
+    },
+    {
+      "id": "83a9bdcfc8db",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Meta、Museを米国のAIスマートグラスにも展開",
+      "summary_ja": "MetaがAIパーソナルエージェントMuseを米国のAIスマートグラスにベータ機能として展開し始め、専用ウェイクワードでの起動やデバイス間での会話継続が可能になった。",
+      "sources": [
+        {
+          "name": "Meta Newsroom",
+          "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
+        },
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+        }
+      ]
+    },
+    {
+      "id": "ddaaf9106a6c",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Cloudflare、マルチモーダル判定モデルclef-2を公開",
+      "summary_ja": "Cloudflareが、状態と質問スキーマから選択肢の確率を直接出力するマルチモーダル判定モデルclef-2をHugging Faceで公開した。自由形式のテキスト生成を行わず、Qwen4-35B-A3Bをバックボーンとしている。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/Cloudflare/clef-2"
+        }
+      ]
+    },
+    {
+      "id": "336b588f0243",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "AWS QuickとListen Labs連携で顧客調査ワークフロー構築",
+      "summary_ja": "AWSがListen LabsのMCPサーバーとAWS Quickを連携させ、目標設定から調査結果まで一つの会話で完結する顧客調査ワークフローの構築方法を紹介した。",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/"
+        }
+      ]
+    },
+    {
+      "id": "7d6eb1fe070a",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "OpenAI幹部、AIエージェントの簡素化が必要と指摘",
+      "summary_ja": "OpenAIのエージェント責任者ティボー・ソティオー氏が、AIエージェント開発は複雑化しすぎており簡素化が必要だとの見解を示した。",
       "sources": [
         {
           "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+        }
+      ]
+    },
+    {
+      "id": "f30172a6e27e",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "DeepSeek Flash、コーディングベンチマークで高得点",
+      "summary_ja": "新しいDeepSeek FlashモデルがSonnet 5.5やGPT-6 Astraを上回るコーディングベンチマーク結果を示し、Artificial Analysis Coding Agent Indexでも12ポイント上昇したと報告されている。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
         }
       ]
     }
   ],
   "budget": {
-    "spent_usd": 12.7613,
-    "run_cost_usd": 0.1112,
-    "average_run_usd": 0.0676,
-    "runs_recorded": 136
+    "spent_usd": 12.8713,
+    "run_cost_usd": 0.1101,
+    "average_run_usd": 0.0684,
+    "runs_recorded": 137
   }
 }

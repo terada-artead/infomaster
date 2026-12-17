@@ -1,0 +1,295 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T09:53:57+09:00",
+  "stats": {
+    "collected": 110,
+    "fresh": 99,
+    "selected": 37,
+    "published": 20
+  },
+  "highlights": [
+    "Google DeepMindがGemini Titanium発表、サイバー防御に特化",
+    "Cyeraがエージェント安全性分野で10億ドル調達、評価額200億ドルに",
+    "Qwen4-35B-A3BとLTX-2.5など新モデルがHugging Faceで公開"
+  ],
+  "items": [
+    {
+      "id": "ec20092f3711",
+      "importance": "high",
+      "category": "new_model",
+      "title_ja": "Google、サイバー防御特化のGemini Titaniumを発表",
+      "summary_ja": "Google DeepMindがフロンティアのサイバー防御能力を強化するGemini Titaniumを発表した。セキュリティ分野に特化した推論能力を持つモデルとして位置づけられており、企業のセキュリティ運用への組み込みが見込まれる。",
+      "sources": [
+        {
+          "name": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+        }
+      ]
+    },
+    {
+      "id": "c0a2bc366fa1",
+      "importance": "high",
+      "category": "funding",
+      "title_ja": "Cyera、エージェント安全性プラットフォームで10億ドル調達",
+      "summary_ja": "サイバーセキュリティスタートアップのCyeraが、エージェントの監視・承認を支援するソフトウェアプラットフォームで10億ドルを調達し、評価額200億ドルとなった。エージェントの挙動管理市場への投資が急速に拡大していることを示す。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+        }
+      ]
+    },
+    {
+      "id": "479aad624a0c",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "Qwen4-35B-A3B、Hugging Faceで公開",
+      "summary_ja": "Qwen4アーキテクチャの後処理済みモデルQwen4-35B-A3BがHugging Face Transformers形式で公開され、vLLMやSGLangなど主要推論エンジンと互換性がある。Multi-Token Prediction（MTP）モジュールが更新され生成速度が改善されており、本体重みは変更されていないため出力品質への影響はないとされている。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+        }
+      ]
+    },
+    {
+      "id": "f2fa605e58ec",
+      "importance": "high",
+      "category": "new_model",
+      "title_ja": "Gemini Live 1とDuplex 1、自然な会話を強化",
+      "summary_ja": "Google DeepMindが自然な対話を実現するGemini Live 1およびGemini Live Duplex 1を発表した。音声対話アプリケーションの応答性・自然さ向上に活用できる。",
+      "sources": [
+        {
+          "name": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+        }
+      ]
+    },
+    {
+      "id": "7fbfe78b4ab7",
+      "importance": "high",
+      "category": "business",
+      "title_ja": "元研究者、OpenAIとAnthropicの安全基準逸脱を証言",
+      "summary_ja": "OpenAIとAnthropicの元研究者による宣誓供述書が、商業的圧力や従業員への金銭的インセンティブ、競争の激化がAI安全対策の自己統制能力を損なっているのではないかという疑問を提起している。業界の安全性ガバナンスに対する信頼性に関わる内容であり、今後の規制論議にも影響し得る。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+        }
+      ]
+    },
+    {
+      "id": "1b15cdfebb47",
+      "importance": "high",
+      "category": "funding",
+      "title_ja": "Ramp、評価額780億ドルで30億ドル調達",
+      "summary_ja": "財務オペレーションプラットフォームのRampが、評価額780億ドルで30億ドルを調達した。半年で評価額がほぼ倍増しており、今年3回目の資金調達となる。調達資金はAIツール群の拡充に充てられる予定で、企業向け財務AI市場の競争激化を示す。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+        }
+      ]
+    },
+    {
+      "id": "92c1824269f4",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "Lightricks、画像から動画生成のLTX-2.5公開",
+      "summary_ja": "LightricksがHugging Faceで画像・動画生成モデルLTX-2.5を公開した。image-to-videoに加えtext-to-video、video-to-video、audio-to-videoなど複数モダリティに対応しており、マルチモーダル動画生成パイプラインへの組み込みが可能。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/Lightricks/LTX-2.5"
+        }
+      ]
+    },
+    {
+      "id": "604b7ae9f863",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "Meta、Muse Image 2・Video 2で新機能追加",
+      "summary_ja": "MetaがMuse Video 2とMuse Image 2を搭載した新しい作成機能をMuseに追加した。",
+      "sources": [
+        {
+          "name": "Meta Newsroom",
+          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+        }
+      ]
+    },
+    {
+      "id": "11fa08c9b1c6",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "AWS、エージェントへの権限委譲を段階的に設計する手法提示",
+      "summary_ja": "AWSが企業向けにAIエージェントの権限委譲を安全に行う「Trust in Depth」の考え方を紹介した。航空会社の予約変更ルールを例に、AWS GreenlightやIAM for agentsを用いて取り消し困難な業務を安全に委任する方法を具体的に示しており、エージェント権限設計の実務指針として参考になる。",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/"
+        }
+      ]
+    },
+    {
+      "id": "d753bf71acad",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "OpenAI Skydiveのオープンソース代替Openskyが登場",
+      "summary_ja": "OpenAIのSkydiveに対するオープンソース代替として「Opensky」がHacker Newsで紹介された。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/saadkamal/opensky"
+        }
+      ]
+    },
+    {
+      "id": "620dd4cd8a62",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Brex、OpenAI Daybreakをセキュリティ審査で試験導入",
+      "summary_ja": "Brexがアプリケーションセキュリティ審査の高速化のためOpenAIのDaybreakを試験導入している。",
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+        }
+      ]
+    },
+    {
+      "id": "c6c0d459a275",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Sevii、Amazon Bedrockで自律型サイバー防御エージェント構築",
+      "summary_ja": "SeviiがAmazon Bedrockを活用し、脅威を自動で検知・調査・対処する自律型防御・修復プラットフォームを構築した。",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/"
+        }
+      ]
+    },
+    {
+      "id": "cf427f988965",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "Cognition、Zellicを買収しセキュリティ事業を拡大",
+      "summary_ja": "AIコーディングエージェントDevinを手がけるCognitionが、2か月連続となるサイバーセキュリティ分野の買収としてZellicを取得した。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+        }
+      ]
+    },
+    {
+      "id": "b45e142bd3b8",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "llama.cpp v1.2.0リリース、新モデル対応とサーバー機能追加",
+      "summary_ja": "llama.cppのv1.2.0がリリースされ、clef-2やCohere Transcribe 2.0などの新モデル対応に加え、MoEキャッシュ拡張やllama-serverのサービスモードなどが追加された。",
+      "sources": [
+        {
+          "name": "GitHub ggml-org/llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0"
+        }
+      ]
+    },
+    {
+      "id": "b9e09e746230",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "ドイツテレコム、OpenAIでリアルタイム通話翻訳を実現",
+      "summary_ja": "ドイツテレコムがOpenAIのモデルとCodexを用いて、通話中のリアルタイムAI翻訳機能を構築した。",
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+        }
+      ]
+    },
+    {
+      "id": "83a9bdcfc8db",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Meta、Museを米国のAIスマートグラスにも展開",
+      "summary_ja": "MetaがAIパーソナルエージェントMuseを米国のAIスマートグラスにベータ機能として展開し始め、専用ウェイクワードでの起動やデバイス間での会話継続が可能になった。",
+      "sources": [
+        {
+          "name": "Meta Newsroom",
+          "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
+        },
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+        }
+      ]
+    },
+    {
+      "id": "ddaaf9106a6c",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Cloudflare、マルチモーダル判定モデルclef-2を公開",
+      "summary_ja": "Cloudflareが、状態と質問スキーマから選択肢の確率を直接出力するマルチモーダル判定モデルclef-2をHugging Faceで公開した。自由形式のテキスト生成を行わず、Qwen4-35B-A3Bをバックボーンとしている。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/Cloudflare/clef-2"
+        }
+      ]
+    },
+    {
+      "id": "336b588f0243",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "AWS QuickとListen Labs連携で顧客調査ワークフロー構築",
+      "summary_ja": "AWSがListen LabsのMCPサーバーとAWS Quickを連携させ、目標設定から調査結果まで一つの会話で完結する顧客調査ワークフローの構築方法を紹介した。",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/"
+        }
+      ]
+    },
+    {
+      "id": "7d6eb1fe070a",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "OpenAI幹部、AIエージェントの簡素化が必要と指摘",
+      "summary_ja": "OpenAIのエージェント責任者ティボー・ソティオー氏が、AIエージェント開発は複雑化しすぎており簡素化が必要だとの見解を示した。",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+        }
+      ]
+    },
+    {
+      "id": "f30172a6e27e",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "DeepSeek Flash、コーディングベンチマークで高得点",
+      "summary_ja": "新しいDeepSeek FlashモデルがSonnet 5.5やGPT-6 Astraを上回るコーディングベンチマーク結果を示し、Artificial Analysis Coding Agent Indexでも12ポイント上昇したと報告されている。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+        }
+      ]
+    }
+  ],
+  "budget": {
+    "spent_usd": 12.8713,
+    "run_cost_usd": 0.1101,
+    "average_run_usd": 0.0684,
+    "runs_recorded": 137
+  }
+}
