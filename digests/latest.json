@@ -1,295 +1,299 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T07:45:41+09:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T07:43:26+09:00",
   "stats": {
-    "collected": 99,
-    "fresh": 88,
+    "collected": 92,
+    "fresh": 79,
     "selected": 29,
     "published": 20
   },
   "highlights": [
-    "MistralがNano/Flash2モデルを公開、NVIDIAと共同事前学習",
-    "AI代理人の口座アクセスで責任の所在が不明確と報道",
-    "GS CaltexがClaude Code活用でMLOpsを標準化、導入4.3時間に短縮"
+    "Google、月更新のGemini Helium公開 性能向上かつトークン削減",
+    "OpenAI、全二重ビデオ対応のGPT-Live-1.2を発表",
+    "Anthropicが生物学研究にClaudeを活用 検証に100億円規模の助成"
   ],
   "items": [
     {
-      "id": "d2c5683a0005",
+      "id": "079f19b76519",
       "importance": "high",
       "category": "product",
-      "title_ja": "Mistralが新モデルNanoとFlashを公開",
-      "summary_ja": "フランスのMistral AIが、オープンウェイトの新モデル「Mistral 5 Nano」と「Flash」を公開した。NanoはNemoChonkファミリーの950億パラメータMoEモデルで、アクティブパラメータは67億、単一のH100/H200で動作し、100万トークンのコンテキスト窓とテキスト・画像入力に対応する。NVIDIAとのNemotron Coalitionによる共同事前学習モデルで、推論強度を低・高・最大で切り替え可能なため、コストと精度のトレードオフを用途に応じて調整できる。",
-      "sources": [
-        {
-          "name": "Mistral AI",
-          "url": "https://mistral.ai/news/mistral-5/"
-        },
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
-        },
-        {
-          "name": "Hacker News",
-          "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7"
-        },
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
-        }
-      ]
-    },
-    {
-      "id": "1e52228e1c5c",
-      "importance": "high",
-      "category": "new_model",
-      "title_ja": "Thinking MachinesがInkling-2-Miniを公開",
-      "summary_ja": "Thinking Machinesが画像テキスト対応の新モデル「Inkling-2-Mini」をHugging Faceで公開し、MoE構成のベースモデルからファインチューニングされている。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
-        }
-      ]
-    },
-    {
-      "id": "368d2d90054f",
-      "importance": "high",
-      "category": "business",
-      "title_ja": "GS Caltex、Claude Code活用でMLOps効率化",
-      "summary_ja": "GS CaltexとGS Neotekは、既存の機械学習モデルを単一のテンプレートとJenkinsパイプラインに統合し、Claude CodeとAmazon Bedrock上のエージェントで複数のMLプロジェクトを並行運用できるようにした。新規モデルのオンボーディングにかかる時間は、従来1週間かかっていたものが中央値4.3時間まで短縮された。MLOps標準化とエージェント活用による運用工数削減の具体事例として参考になる。",
-      "sources": [
-        {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/"
-        }
-      ]
-    },
-    {
-      "id": "40dbfac25aab",
-      "importance": "high",
-      "category": "business",
-      "title_ja": "AIエージェントの口座操作、責任の所在が不明確と報道",
-      "summary_ja": "Citibank、Bank of America、JPMorgan Chaseなど米金融機関は、AIエージェントに口座アクセスを許可した場合の責任を負わない旨を顧客に警告していると報じられている。AIエージェントに金融・個人情報へのアクセスを委ねる動きが広がる中、規約上の責任分界が未整備な状態が続いている。",
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
-        }
-      ]
-    },
-    {
-      "id": "6db4baca7435",
-      "importance": "high",
-      "category": "product",
-      "title_ja": "CohereがTranscribe 2.0の音声認識モデルを公開",
-      "summary_ja": "Cohereが音声認識タスク向けの新モデル「cohere-transcribe-2.0」をHugging Faceで公開した。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
-        }
-      ]
-    },
-    {
-      "id": "59a89b432895",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "BaiduがUnlimited-SVGモデルを公開",
-      "summary_ja": "BaiduがDeepSeek VL v2ベースの視覚言語モデル「Unlimited-SVG」をHugging Faceで公開した。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/baidu/Unlimited-SVG"
-        }
-      ]
-    },
-    {
-      "id": "77bfa96f5826",
-      "importance": "medium",
-      "category": "tool",
-      "title_ja": "SageMaker AIにエージェント型最適化機能を追加",
-      "summary_ja": "Amazon SageMaker AIに、タスクと品質基準を指定するとAIエージェントが計画立案からモデル検証、ファインチューニングまでを自動で行う新機能「optimizer」が追加された。",
-      "sources": [
-        {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/"
-        }
-      ]
-    },
-    {
-      "id": "1469eee72458",
-      "importance": "medium",
-      "category": "business",
-      "title_ja": "Pocket、端末60万台販売と業務自動化エージェントを準備",
-      "summary_ja": "ハードウェア企業Pocketは端末を60万台販売し、年間経常収益が今年前半の1億ドルから2億ドルに倍増、収益の3〜4割をソフトウェアが占めると発表した。",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
-        }
-      ]
-    },
-    {
-      "id": "26040c66e29c",
-      "importance": "medium",
-      "category": "new_model",
-      "title_ja": "vLLMがMolmo 3のセグメンテーション機能に対応",
-      "summary_ja": "vLLMにMolmo 3向けのセグメンテーションとテキストフリーのポインティング機能が追加された。",
-      "sources": [
-        {
-          "name": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
-        }
-      ]
-    },
-    {
-      "id": "c849194c25f5",
-      "importance": "medium",
-      "category": "tool",
-      "title_ja": "AWS Quick、運用チームの業務自動化を支援",
-      "summary_ja": "AWSは、分断されたシステム間のデータを統合し、自然言語での質問応答や定期レポート配信を自動化する「AWS Quick」の運用チーム向け活用方法を紹介した。",
-      "sources": [
-        {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/"
-        }
-      ]
-    },
-    {
-      "id": "e5f0b4156fa3",
-      "importance": "medium",
-      "category": "tool",
-      "title_ja": "Lovable、ネイティブのiOS/Androidアプリ開発に対応",
-      "summary_ja": "AIアプリ構築ツールのLovableが、Webアプリに加えてネイティブのiOS/Androidアプリの作成・テスト・ストア申請にも対応した。",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
-        }
-      ]
-    },
-    {
-      "id": "c15a5e33bf07",
-      "importance": "medium",
-      "category": "business",
-      "title_ja": "AI動画スタートアップHiggsfieldの成長戦略",
-      "summary_ja": "AI動画生成スタートアップHiggsfieldの共同創業者が、急成長の要因と競合優位性の維持戦略について説明した。",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
-        }
-      ]
-    },
-    {
-      "id": "c55ac896ce09",
-      "importance": "medium",
-      "category": "new_model",
-      "title_ja": "Google、生物医学向けEmbeddingGemmaを発表",
-      "summary_ja": "Googleが生物医学分野向けの埋め込みモデル「EmbeddingGemma for Biomedicine」を発表した。",
-      "sources": [
-        {
-          "name": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
-        }
-      ]
-    },
-    {
-      "id": "9a9184967064",
-      "importance": "medium",
-      "category": "tool",
-      "title_ja": "AWS Quick、対話形式でのダッシュボード構築に対応",
-      "summary_ja": "AWS Quickが、対話形式で複数シートの分析を作成・調整し、ダッシュボードとして公開できる機能を追加した。",
-      "sources": [
-        {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/"
-        }
-      ]
-    },
-    {
-      "id": "96e93181cf89",
-      "importance": "medium",
-      "category": "tool",
-      "title_ja": "Metaの音声モデルMuse、開発者向けに提供開始",
-      "summary_ja": "Metaの音声対話AI「Muse」を支えるモデルが、開発者向けに利用可能になった。",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
-        }
-      ]
-    },
-    {
-      "id": "7861a2e65be3",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "OpenAI、スマートスピーカー製品の発売を延期と報道",
-      "summary_ja": "OpenAIが今年予定していたスマートスピーカー型デバイスの発表を取りやめ、ビジネス用途での活用を検討していると報じられている。",
+      "title_ja": "Google、Gemini Heliumを公開 Hydrogenから1か月で刷新",
+      "summary_ja": "Googleは発表から1か月のGemini 4 Hydrogenを置き換える新モデル「Gemini Helium」を公開した。Heliumはより少ないトークン数でHydrogenを上回る性能を示すとされ、早期テストでは動画からの3D再現タスクを一発で成功させた例が報告されている。モデルサイズ縮小と性能向上の両立を示す事例として、コスト最適化を検討するエンジニアには参考になる。",
       "sources": [
         {
           "name": "Ars Technica AI",
-          "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
-        }
-      ]
-    },
-    {
-      "id": "ae3d9de5f0b5",
-      "importance": "medium",
-      "category": "business",
-      "title_ja": "2026年のAI業界動向を10のグラフで総括",
-      "summary_ja": "MIT Technology Reviewが、サイバー攻撃への悪用から数学問題の解決、中国の急速な追い上げまで、2026年のAI業界の変化を10のグラフでまとめた。",
-      "sources": [
-        {
-          "name": "MIT Technology Review AI",
-          "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
-        }
-      ]
-    },
-    {
-      "id": "095028da83b4",
-      "importance": "medium",
-      "category": "business",
-      "title_ja": "GoogleがGemini規約違反疑いでGCPプロジェクト停止",
-      "summary_ja": "Hacker Newsで、Geminiの利用規約違反が疑われたことを理由にGCPプロジェクト全体が停止されたという報告が投稿された。",
-      "sources": [
+          "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
+        },
         {
           "name": "Hacker News",
-          "url": "https://canarics.com/blog/google-suspended-our-gcp-project"
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        },
+        {
+          "name": "Bluesky @emollick.bsky.social",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4xizh5p5s2t"
         }
       ]
     },
     {
-      "id": "ee706ac25855",
-      "importance": "medium",
-      "category": "new_model",
-      "title_ja": "Granite Switch 4.1.2がフロンティアモデルを拡張",
-      "summary_ja": "IBMが、フロンティアモデルを補強する新バージョン「Granite Switch 4.1.2」を発表した。",
+      "id": "59a3bc9939b0",
+      "importance": "high",
+      "category": "product",
+      "title_ja": "OpenAI、全二重ビデオ対応のGPT-Live-1.2を発表",
+      "summary_ja": "OpenAIはChatGPTとAPI向けに、映像を見ながらリアルタイムで聞いて応答する全二重ビデオ機能を備えたGPT-Live-1.2を発表した。音声と映像入力を同時処理するマルチモーダルな対話エージェントを構築する際の新たな基盤API選択肢となる。",
       "sources": [
         {
-          "name": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/"
         }
       ]
     },
     {
-      "id": "ac09c0cdcee7",
-      "importance": "medium",
+      "id": "7d4d9ecdf3e6",
+      "importance": "high",
+      "category": "business",
+      "title_ja": "Anthropic、Claudeの生物学的発見検証に100億円規模の助成",
+      "summary_ja": "AnthropicはClaudeのAIエージェントが生物学分野で「数万件」の潜在的発見を生成したとし、これを実験で検証する科学者向けに最大1億ドルの助成プログラムを開始した。AI生成の仮説を実験室で検証するワークフローの実例として、研究開発にLLMを組み込む際の参考になる。",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+        },
+        {
+          "name": "Ars Technica AI",
+          "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+        }
+      ]
+    },
+    {
+      "id": "d6c677e3b388",
+      "importance": "high",
       "category": "tool",
-      "title_ja": "複数ノード学習でのGPU配置戦略を解説",
-      "summary_ja": "AWSは、マルチノード学習でモデルをGPU間に誤って分割するとスループットが半減しうるとし、Amazon EKSとSageMaker HyperPod上でEFA転送の確認やネットワークトポロジーに基づく配置を行うワークフローを解説した。",
+      "title_ja": "AWS、Bedrock AgentCoreにエージェント単位のコスト可視化機能",
+      "summary_ja": "AWSはAmazon Bedrock AgentCore Observabilityで、実行時に経路が変わるAIエージェントのコストをセッションやトレース単位で推定・可視化する機能を発表した。CloudWatchでのコストアラーム設定やタスク成功率に対するコスト効率のスコアリングが可能になり、エージェント運用のコスト管理を具体化できる。",
       "sources": [
         {
           "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/"
+          "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/"
+        }
+      ]
+    },
+    {
+      "id": "dcd3a2af1c52",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Amazon Bedrock、GLM 5.4の提供開始",
+      "summary_ja": "Z.aiの最新フラッグシップモデルGLM 5.4がAmazon Bedrockで利用可能になった。",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/"
+        }
+      ]
+    },
+    {
+      "id": "7746de6878ba",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Thinking Machines、リアルタイムAIモデルを限定プレビュー公開",
+      "summary_ja": "MuratiのThinking Machinesが予告していたリアルタイムAIモデルを限定プレビューとして公開した。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+        }
+      ]
+    },
+    {
+      "id": "88f5bfc0a828",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "OpenAI、AI研究における人間の監視度合いを計測",
+      "summary_ja": "OpenAIはCodexが実験設計で下す判断を追跡し、研究者がそれをどの程度識別できるかを測定することで、エージェント主導のAI研究における人間の監視状況を調査している。",
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
+        }
+      ]
+    },
+    {
+      "id": "efb8eae1a318",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Ollama v0.40.24、MolmoWeb2ブラウザエージェントに対応",
+      "summary_ja": "Ollama v0.40.24がAi2のブラウザエージェントMolmoWeb2(2B〜27B)のローカル実行に対応し、Windows/Linux向けのClef 2対応なども追加された。",
+      "sources": [
+        {
+          "name": "GitHub ollama/ollama",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24"
+        }
+      ]
+    },
+    {
+      "id": "85d0a198e9da",
+      "importance": "medium",
+      "category": "new_model",
+      "title_ja": "Mistral AI、MoE構成のMistral 5 Flash Previewを公開",
+      "summary_ja": "Mistralは総パラメータ422.1B・活性24.1Bのミクスチャーオブエキスパート型モデル「Mistral 5 Flash Preview」をHugging Faceで公開し、100万トークンのコンテキストとエージェント・コーディング用途での強さを謳っている。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        }
+      ]
+    },
+    {
+      "id": "9de54abae847",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Meta、2026年のAI施策まとめを公開 MuseやARグラス",
+      "summary_ja": "Metaは個人向けAIエージェント「Muse」やAIグラスなど、2026年のAI関連の取り組みをまとめたレビュー記事を公開した。",
+      "sources": [
+        {
+          "name": "Meta Newsroom",
+          "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/"
+        }
+      ]
+    },
+    {
+      "id": "a42ddbd5edf4",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "AIベンチマークの信頼性に関する論考が話題",
+      "summary_ja": "AIベンチマークの測定方法や評価の妥当性を批判的に検証する記事がHacker Newsで話題になった。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://hamel.dev/blog/posts/benchmarks/"
+        }
+      ]
+    },
+    {
+      "id": "3505a9f189f9",
+      "importance": "medium",
+      "category": "new_model",
+      "title_ja": "Apple、高速画像from3D生成モデルFLiToを公開",
+      "summary_ja": "AppleはB200で0.2秒、MacBook M5 Maxで3.2秒という高速な一枚画像から3Dガウシアン/メッシュを生成するモデル「FLiTo」をHugging Faceで公開した。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/apple/FLiTo"
+        }
+      ]
+    },
+    {
+      "id": "88243b2551bd",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "OpenAI、ChatGPTの「Intelligent UI」実装を解説",
+      "summary_ja": "OpenAIは新しいレスポンス形式とサーバーサイドコンパイラ、クライアントランタイムを用いたChatGPTの「Intelligent UI」の構築手法を解説する記事を公開した。",
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui"
+        }
+      ]
+    },
+    {
+      "id": "8d3771b92a34",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "SageMaker AI、推論推奨に数値目標設定機能を追加",
+      "summary_ja": "Amazon SageMaker AIの推論推奨機能が、レイテンシ・スループット・コストの具体的な数値目標を指定しMET/NOT_METで判定する方式に対応した。",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/"
+        }
+      ]
+    },
+    {
+      "id": "e9a91c137ec8",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "米大手小売、問題発覚でAIチャットボット玩具を撤去",
+      "summary_ja": "米国の大手小売企業が、消費者テストで懸念が見つかったAIチャットボット搭載の玩具を店頭から撤去したと報じられている。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc"
+        }
+      ]
+    },
+    {
+      "id": "c57e45770949",
+      "importance": "medium",
+      "category": "new_model",
+      "title_ja": "Fish Audio、全二重音声対話モデルを公開",
+      "summary_ja": "Fish Audioが音声からテキストを扱う全二重・リアルタイム対応の音声対話モデル「realtime1-mini-thinker」をHugging Faceで公開した。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker"
+        }
+      ]
+    },
+    {
+      "id": "5deaeedc4f14",
+      "importance": "medium",
+      "category": "other",
+      "title_ja": "Google、2026年のAI研究成果をまとめて公開",
+      "summary_ja": "GoogleはGemini NeonやGemma 4などを含む、エージェント時代に向けた2026年の研究成果をまとめたブログ記事を公開した。",
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+        }
+      ]
+    },
+    {
+      "id": "3fd5342efb14",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "AI企業の本音発言が話題に",
+      "summary_ja": "AI企業が従来言わなかった本音を公に語り始めたことを指摘する記事がHacker Newsで話題になった。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud"
+        }
+      ]
+    },
+    {
+      "id": "9f85da13e937",
+      "importance": "medium",
+      "category": "other",
+      "title_ja": "Metaのデータセンター計画、送電網整備法の試金石に",
+      "summary_ja": "Metaがルイジアナ州に建設予定の大規模データセンターに電力供給するため、地元電力会社Entergyが7基のガス火力発電所新設を計画しており、新たな許認可法の運用が試されていると報じられている。",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+        }
+      ]
+    },
+    {
+      "id": "f6de8fae7727",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "RTX 3090単体でMistral 5 Nanoが107.9 tok/sを達成",
+      "summary_ja": "RTX 3090一枚でMistral 5 Nano(95B)モデルをchonk.cppにより107.9 tok/sで動作させた事例がHacker Newsで共有された。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/V3sr/chonk.cpp"
         }
       ]
     }
   ],
   "budget": {
-    "spent_usd": 12.9779,
-    "run_cost_usd": 0.1065,
-    "average_run_usd": 0.0698,
-    "runs_recorded": 138
+    "spent_usd": 13.0834,
+    "run_cost_usd": 0.1056,
+    "average_run_usd": 0.0722,
+    "runs_recorded": 139
   }
 }
