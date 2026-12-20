@@ -1,144 +1,101 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T07:00:56+09:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T07:16:07+09:00",
   "stats": {
-    "collected": 66,
-    "fresh": 53,
-    "selected": 11,
-    "published": 9
+    "collected": 56,
+    "fresh": 43,
+    "selected": 7,
+    "published": 6
   },
   "highlights": [
-    "FTC・DOJが「リバース・アクワイハイア」型買収を独禁法審査対象に",
-    "Claude Opus 5.5が生物学関連コードを拒否する事例をHNで報告",
-    "NVIDIAやMeta、LoyalAIなど新モデルが相次ぎ公開"
+    "OpenAIがミレニアム懸賞問題の1つを解決したと発表",
+    "政府がAIラボのリリース可否に大きな権限を持つとの指摘",
+    "ACE Music V1 Flashが公開、ローカル推論向けの音楽生成モデル"
   ],
   "items": [
     {
-      "id": "459b9f1e320f",
+      "id": "8eb530568dbe",
+      "importance": "high",
+      "category": "new_model",
+      "title_ja": "OpenAI、ミレニアム懸賞問題を解決したと主張",
+      "summary_ja": "OpenAIは、数十年にわたり世界トップクラスの数学者を悩ませてきたミレニアム懸賞問題の1つを解決したと発表した。検証されれば、急速にAIの能力が数学分野を塗り替えている事例がまた1つ加わることになる。実務面では、数学的推論タスクにおけるLLMの能力向上を示す指標として、今後の研究・検証の動向を注視する価値がある。",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+        }
+      ]
+    },
+    {
+      "id": "225b05dda418",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "音楽生成モデル「ACE Music V1 Flash」公開",
+      "summary_ja": "Hugging Faceにローカル推論向けの音楽生成モデル「ACE Music V1 Flash」が公開され、Qwen3.5 2Bベースのループ型トランスフォーマーで最大10分の楽曲をストリーミング生成できる。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+        }
+      ]
+    },
+    {
+      "id": "fd31551531dd",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "画像編集モデル「Ideogram 4.6 dev」がComfyUI向けに公開",
+      "summary_ja": "Ideogram AIが画像編集・生成モデル「Ideogram 4.6 dev」のComfyUI対応版をHugging Faceで公開した。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
+        }
+      ]
+    },
+    {
+      "id": "3f6c14f061ed",
       "importance": "medium",
       "category": "business",
-      "title_ja": "FTCとDOJ、リバース・アクワイハイアに独禁法審査を要求",
-      "summary_ja": "FTCとDOJは、人材と技術の両方を買収する「リバース・アクワイハイア」型の取引について、独禁法上の報告義務が生じるとする政策声明を発表した。",
+      "title_ja": "政府がAIラボの提供可否を左右するとの指摘",
+      "summary_ja": "2026年の教訓として、政府が各AIラボの機能提供範囲やリリース判断に対して大きな権限を持つことが指摘されている。",
       "sources": [
         {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+          "name": "Bluesky @emollick.bsky.social",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n54llb4hck2q"
         }
       ]
     },
     {
-      "id": "5ac80c669cad",
+      "id": "b555ccabbfa1",
       "importance": "medium",
-      "category": "new_model",
-      "title_ja": "NVIDIA、Nemotron-3.5-Decision-8Bを公開",
-      "summary_ja": "NVIDIAが分類・構造化出力向けの意思決定モデルNemotron-3.5-Decision-8BをHugging Faceで公開した。",
+      "category": "product",
+      "title_ja": "画像からテキスト・3D生成の新モデル公開",
+      "summary_ja": "Hugging Faceに画像テキスト変換や3D生成・コード生成に対応した「Dust Research V1 9B」モデルが公開された。",
       "sources": [
         {
           "name": "Hugging Face",
-          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"
+          "url": "https://huggingface.co/Sandflow/dust-research-v1-9b"
         }
       ]
     },
     {
-      "id": "54c0130a1171",
+      "id": "964a64476890",
       "importance": "medium",
-      "category": "tool",
-      "title_ja": "Google、コーディングエージェントのトークン削減ツールをOSS公開",
-      "summary_ja": "Googleがコーディングエージェントのトークン使用量を削減するオープンソースツールを公開した。",
+      "category": "business",
+      "title_ja": "Anthropicのクローラートラフィックを遮断する動き",
+      "summary_ja": "Hacker Newsで、ウェブサイトからAnthropicのクローラートラフィックを遮断する方法が話題になっている。",
       "sources": [
         {
           "name": "Hacker News",
-          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
-        }
-      ]
-    },
-    {
-      "id": "28ae8fee7971",
-      "importance": "medium",
-      "category": "new_model",
-      "title_ja": "NVIDIA、MoE構成のCascade-3-30Bを公開",
-      "summary_ja": "NVIDIAが推論特化のMixture-of-ExpertsモデルNemotron-Labs-Cascade-3-30B-A3BをHugging Faceで公開した。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
-        }
-      ]
-    },
-    {
-      "id": "ff6a9d3ae94f",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "Meta、エージェント向けMuse Glimmer 1.5を公開",
-      "summary_ja": "Meta Superintelligence Labsが300億パラメータのマルチモーダルモデルMuse Glimmer 1.5を公開し、エージェント・コーディング能力と長文脈処理、ローカル推論速度を改善した。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
-        },
-        {
-          "name": "Hacker News",
-          "url": "https://dev.meta.ai/models/muse-glimmer"
-        }
-      ]
-    },
-    {
-      "id": "a6e5a764e5dc",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "ChatGPTの音声操作Skydive、Windowsにも対応",
-      "summary_ja": "OpenAIはmacOSに続きWindows版ChatGPTデスクトップアプリでもSkydive音声操作モードを提供開始し、一時的に低価格プランにも開放した。",
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
-        }
-      ]
-    },
-    {
-      "id": "4637619f0031",
-      "importance": "medium",
-      "category": "new_model",
-      "title_ja": "LoyalAI、三値量子化の軽量モデルLoyal-6GBを公開",
-      "summary_ja": "LoyalAIが270億パラメータのモデルをほぼ三値量子化し、6.16GBのGGUFファイル1つに収めたLoyal-6GBを公開した。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/LoyalAI/loyal-6gb"
-        }
-      ]
-    },
-    {
-      "id": "74ceec1c306f",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "Claude Opus 5.5、生物学関連コードの作業を拒否と報告",
-      "summary_ja": "生物医学研究者がHacker Newsで、Claude Opus 5.5が「生物学関連」と判断したコーディング作業を拒否する事例を報告した。",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50968353"
-        }
-      ]
-    },
-    {
-      "id": "bbb8c416511f",
-      "importance": "medium",
-      "category": "tool",
-      "title_ja": "Ollama、v0.40.25をリリース",
-      "summary_ja": "Ollamaがmlxランナーの改善やllama.cppのバージョン更新などを含むv0.40.25をリリースした。",
-      "sources": [
-        {
-          "name": "GitHub ollama/ollama",
-          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25"
+          "url": "https://github.com/LEXUGE/robotic"
         }
       ]
     }
   ],
   "budget": {
-    "spent_usd": 13.1458,
-    "run_cost_usd": 0.0624,
-    "average_run_usd": 0.0733,
-    "runs_recorded": 140
+    "spent_usd": 13.1911,
+    "run_cost_usd": 0.0453,
+    "average_run_usd": 0.0735,
+    "runs_recorded": 141
   }
 }
