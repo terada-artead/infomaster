@@ -1,167 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-12-15",
-      "id": "297804c941d4",
-      "title_ja": "企業のAI活用、2026年に倍増と報告",
-      "urls": [
-        "https://openai.com/index/enterprise-ai-in-2027"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "id": "e818a8ac823d",
-      "title_ja": "Perplexity、350億ドル評価額で資金調達",
-      "urls": [
-        "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "id": "db0dc8bb8f48",
-      "title_ja": "OpenAI、Mac操作エージェント「Skydive」発表",
-      "urls": [
-        "https://openai.com/index/meet-skydive"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "id": "e719e468787f",
-      "title_ja": "英CMA、MetaにWhatsAppの他社AI開放を命令",
-      "urls": [
-        "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "id": "34e3f7bbc215",
-      "title_ja": "Meta、AI学習用に書籍スキャン計画か",
-      "urls": [
-        "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "id": "694d603f1aae",
-      "title_ja": "AWS re:Invent、エージェント統制機能を発表",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "id": "b614dacc701a",
-      "title_ja": "Kara、人工ダイヤでAIチップ冷却へ820万ドル調達",
-      "urls": [
-        "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "id": "6c2e4ad3655e",
-      "title_ja": "オープンソースの事後学習スタック「Grad」公開",
-      "urls": [
-        "https://github.com/gradiated/grad"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "id": "49ed5ffadecc",
-      "title_ja": "Neuralwatt、新規電力なしで推論能力倍増を主張",
-      "urls": [
-        "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "id": "8e3524aa5ac5",
-      "title_ja": "Freebuff、広告型無料AIツールで1500万ドル調達",
-      "urls": [
-        "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "id": "7ce666b206b0",
-      "title_ja": "Google、Gemini エージェント機能を刷新",
-      "urls": [
-        "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-        "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "id": "c3885bfd5623",
-      "title_ja": "Amazon、新モデル「Ergo」をHugging Faceに公開",
-      "urls": [
-        "https://huggingface.co/Amazon-FMR/Ergo"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "id": "b9a90148188f",
-      "title_ja": "Claude、iOS/Android向けウィジェット作成機能追加",
-      "urls": [
-        "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "id": "4428b646c10b",
-      "title_ja": "AWS Quick、本番導入の実践ガイドを公開",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "id": "a80f56f832cd",
-      "title_ja": "ComfyUI v0.49.0公開、タイリングノード追加",
-      "urls": [
-        "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "id": "050531955e6e",
-      "title_ja": "DeepSeek、V4.1-Flash-1214を公開",
-      "urls": [
-        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "id": "c5aed2515ead",
-      "title_ja": "Google、6000万件のAI対話から得た知見公開",
-      "urls": [
-        "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "id": "4d2081e7300d",
-      "title_ja": "Stack Overflow CEO、サービス存続を強調",
-      "urls": [
-        "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "id": "b739d6df3366",
-      "title_ja": "Anthropic SDK Python v2.21.0公開",
-      "urls": [
-        "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "id": "753f06bdc4db",
-      "title_ja": "NVIDIA、AIモデル進化下の投資戦略を解説",
-      "urls": [
-        "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/"
-      ]
-    },
-    {
       "date": "2026-12-16",
       "id": "210921403214",
       "title_ja": "Allstate、大規模障害の原因はAI駆使のサイバー攻撃と認める",
@@ -1101,6 +940,166 @@
       "title_ja": "EY調査、業務再設計なしではAIの価値が失われると指摘",
       "urls": [
         "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "e702e41132f0",
+      "title_ja": "Zuora、本番トレースのみでエージェントをQwen3.6-27Bに最適化",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "4ac5b262c4fe",
+      "title_ja": "Kimi K3.2 Flashモデルがリリース",
+      "urls": [
+        "https://www.kimi.ai/blog/kimi-k3-2-flash"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "9f7bf1184d47",
+      "title_ja": "SAP、Amazon NovaをABAP向けに事後学習",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "2d83cc92713d",
+      "title_ja": "トークナイザーへのアクセス制限を巡る議論",
+      "urls": [
+        "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "5a9bda72c1d1",
+      "title_ja": "画像生成モデルFlux-3-Image-Klein-Comfyが公開",
+      "urls": [
+        "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "3e5bf4c21d68",
+      "title_ja": "Mistral、科学研究向けチーム「Discovery」を始動",
+      "urls": [
+        "https://mistral.ai/news/mistral-discovery/"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "4f28525cabac",
+      "title_ja": "Cognition、コーディングエージェントDevinをモバイル対応",
+      "urls": [
+        "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "2167129a8f63",
+      "title_ja": "Google、AI検索によるサイト流入減少を認める",
+      "urls": [
+        "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "c29f4b23a5ae",
+      "title_ja": "Claudeがセキュリティ監査の実行を拒否する事例",
+      "urls": [
+        "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "679a6df9f788",
+      "title_ja": "Claude Opus 5.6、データ保持がデフォルトで必須に",
+      "urls": [
+        "https://claude.com/changelog/claude-opus-5-6-data-retention"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "13d722a7a4cc",
+      "title_ja": "MoEモデルNemoChonk-Nano-95BのGGUF量子化版が公開",
+      "urls": [
+        "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "3df0162a4f68",
+      "title_ja": "Google DeepMind、AIエージェント向けセキュリティ監視機能を発表",
+      "urls": [
+        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "cf7617b3e505",
+      "title_ja": "Nice One、Amazon Bedrockでアラビア語セマンティック検索を構築",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "649f4c9ce040",
+      "title_ja": "数学者らがOpenAIに数学的発見の証拠開示を要求",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "0f2bafe3b2d0",
+      "title_ja": "OpenRouter、「Verified ZDR」機能を導入",
+      "urls": [
+        "https://openrouter.ai/blog/announcements/verified-zdr/"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "e7c82686d6d9",
+      "title_ja": "Claude Opus 5.6の安全対策が家系図調査を拒否",
+      "urls": [
+        "https://news.ycombinator.com/item?id=51000903"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "f3cbf77cada1",
+      "title_ja": "Qwen4-35B-A3B検閲解除版のGGUFが公開",
+      "urls": [
+        "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "3a8ca996351b",
+      "title_ja": "Amazon Bedrock上で自己修正型Text-to-SQLエージェントを構築",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "3be9851aa425",
+      "title_ja": "AWS QuickとHarveyで法務向けエージェントワークフローを構築",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "9b477168eadd",
+      "title_ja": "AI大手の暗号解析制限がコミュニティと対立",
+      "urls": [
+        "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
       ]
     }
   ]

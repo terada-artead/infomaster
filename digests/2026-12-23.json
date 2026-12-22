@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T08:48:01+09:00",
+  "stats": {
+    "collected": 91,
+    "fresh": 75,
+    "selected": 34,
+    "published": 20
+  },
+  "highlights": [
+    "ZuoraがAIエージェントをClaudeから軽量OSSモデルに移行、インシデント検知精度を倍増",
+    "GoogleがAI検索によるサイト流入減少を公式に認める",
+    "数学者がOpenAI・Anthropicの数学的発見の検証可能性を要求"
+  ],
+  "items": [
+    {
+      "id": "e702e41132f0",
+      "importance": "high",
+      "category": "business",
+      "title_ja": "Zuora、本番トレースのみでエージェントをQwen3.6-27Bに最適化",
+      "summary_ja": "Zuoraはオンコール障害トリアージ用エージェントをClaude Sonnet 4.5からオープンウェイトのQwen3.6-27Bへ移行し、本番トレースのみを用いてAmazon Bedrock AgentCoreとAmazon SageMaker AIのマルチターン強化学習で最適化した。人手ラベル付けデータなしで、ライブのシャドートラフィック上でP2インシデントの再現率を45.3%から93.3%に向上させた。実運用ログを直接学習データに転用できる点は、同様のエージェント運用改善を検討するチームにとって参考になる。",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/"
+        }
+      ]
+    },
+    {
+      "id": "4ac5b262c4fe",
+      "importance": "medium",
+      "category": "new_model",
+      "title_ja": "Kimi K3.2 Flashモデルがリリース",
+      "summary_ja": "Kimi K3.2 Flashというモデルが公開された。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+        }
+      ]
+    },
+    {
+      "id": "9f7bf1184d47",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "SAP、Amazon NovaをABAP向けに事後学習",
+      "summary_ja": "AWSとSAPが共同で、Amazon Nova 2 LiteをABAPおよびSAP Ariba独自コードベース向けに継続事前学習とSFTの2段階レシピで事後学習し、実運用SAPシステム上で実行ベース評価を行った。",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/"
+        }
+      ]
+    },
+    {
+      "id": "2d83cc92713d",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "トークナイザーへのアクセス制限を巡る議論",
+      "summary_ja": "トークナイザーの提供制限に関する議論がHacker Newsで取り上げられた。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+        }
+      ]
+    },
+    {
+      "id": "5a9bda72c1d1",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "画像生成モデルFlux-3-Image-Klein-Comfyが公開",
+      "summary_ja": "Black Forest LabsがComfyUI向け画像編集・生成モデルFlux-3-Image-Klein-Comfyを公開した。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
+        }
+      ]
+    },
+    {
+      "id": "3e5bf4c21d68",
+      "importance": "medium",
+      "category": "new_model",
+      "title_ja": "Mistral、科学研究向けチーム「Discovery」を始動",
+      "summary_ja": "Mistral AIは物理・化学・数学の研究者と連携する新チームMistral Discoveryを立ち上げ、オープンモデルやデータセットを提供する。",
+      "sources": [
+        {
+          "name": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-discovery/"
+        }
+      ]
+    },
+    {
+      "id": "4f28525cabac",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Cognition、コーディングエージェントDevinをモバイル対応",
+      "summary_ja": "CognitionはAIコーディングエージェントDevinをiPhoneとiPadに対応させ、外出先でもコーディングタスクの委任やPRレビュー・マージが可能になった。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+        }
+      ]
+    },
+    {
+      "id": "2167129a8f63",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "Google、AI検索によるサイト流入減少を認める",
+      "summary_ja": "Googleは削除済みのブログ投稿で、AI検索機能によって参照元サイトへのクリック数が大幅に減少していることを認めた。",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+        }
+      ]
+    },
+    {
+      "id": "c29f4b23a5ae",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Claudeがセキュリティ監査の実行を拒否する事例",
+      "summary_ja": "ユーザー自身のウェブサイトに対するXSS監査を、ClaudeがDefense Accessなしでは完了しないという事例が報告された。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+        }
+      ]
+    },
+    {
+      "id": "679a6df9f788",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Claude Opus 5.6、データ保持がデフォルトで必須に",
+      "summary_ja": "Claude Opus 5.6ではデフォルトでデータ保持が要求されることが報告された。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+        }
+      ]
+    },
+    {
+      "id": "13d722a7a4cc",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "MoEモデルNemoChonk-Nano-95BのGGUF量子化版が公開",
+      "summary_ja": "Mistral 5 Nano系のNemoChonk-Nano-95B(95.2B総パラメータ、6.7Bアクティブ)のGGUF量子化版がUnslothから公開され、単一GPUでの推論に対応する。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF"
+        }
+      ]
+    },
+    {
+      "id": "3df0162a4f68",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Google DeepMind、AIエージェント向けセキュリティ監視機能を発表",
+      "summary_ja": "Google DeepMindはAIエージェントの挙動をリアルタイムで監視する組み込みセキュリティオーバーサイト機能を発表した。",
+      "sources": [
+        {
+          "name": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+        }
+      ]
+    },
+    {
+      "id": "cf7617b3e505",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "Nice One、Amazon Bedrockでアラビア語セマンティック検索を構築",
+      "summary_ja": "サウジアラビアのECプラットフォームNice Oneが、Amazon BedrockとOpenSearch Serviceでキーワード検索からAIベースのアラビア語セマンティック検索へ移行した。",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/"
+        }
+      ]
+    },
+    {
+      "id": "649f4c9ce040",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "数学者らがOpenAIに数学的発見の証拠開示を要求",
+      "summary_ja": "OpenAIとAnthropicが数学上の難問を解決したと主張する一方で詳細な証拠を示していないとして、数学者コミュニティから検証可能な公開を求める声が上がっている。",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+        }
+      ]
+    },
+    {
+      "id": "0f2bafe3b2d0",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "OpenRouter、「Verified ZDR」機能を導入",
+      "summary_ja": "OpenRouterがデータゼロ保持を検証可能にする「Verified ZDR」機能を導入した。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://openrouter.ai/blog/announcements/verified-zdr/"
+        }
+      ]
+    },
+    {
+      "id": "e7c82686d6d9",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Claude Opus 5.6の安全対策が家系図調査を拒否",
+      "summary_ja": "ユーザーが自身の家系図を調べようとした際に、Claude Opus 5.6の安全対策が応答をブロックした事例が報告された。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51000903"
+        }
+      ]
+    },
+    {
+      "id": "f3cbf77cada1",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Qwen4-35B-A3B検閲解除版のGGUFが公開",
+      "summary_ja": "AtomicChatがQwen4-35B-A3Bの検閲解除(uncensored)版GGUFを公開し、旧版より出力トークン数と処理時間を削減した改良版も提供している。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+        }
+      ]
+    },
+    {
+      "id": "3a8ca996351b",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "Amazon Bedrock上で自己修正型Text-to-SQLエージェントを構築",
+      "summary_ja": "Strands Agents SDKを用い、CloudFormationテンプレート一つでベクトルストアとセマンティックキャッシュを備えた自己修正型Text-to-SQLエージェントをAgentCore上に構築できる手法が紹介された。",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/"
+        }
+      ]
+    },
+    {
+      "id": "3be9851aa425",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "AWS QuickとHarveyで法務向けエージェントワークフローを構築",
+      "summary_ja": "AWS QuickのHarvey Legal AIコネクタを用いて、社内法務チーム向けに税務メモ作成や契約条項レビューなどのエージェントワークフローを構築する方法が紹介された。",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/"
+        }
+      ]
+    },
+    {
+      "id": "9b477168eadd",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "AI大手の暗号解析制限がコミュニティと対立",
+      "summary_ja": "主要AI研究機関が導入した暗号解析に関する制限に対し、米国の暗号学コミュニティから反発が起きている。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
+        }
+      ]
+    }
+  ],
+  "budget": {
+    "spent_usd": 13.3943,
+    "run_cost_usd": 0.0946,
+    "average_run_usd": 0.0809,
+    "runs_recorded": 143
+  }
+}
