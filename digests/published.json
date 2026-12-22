@@ -1,78 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-12-14",
-      "id": "f2bc736c0ee7",
-      "title_ja": "Meta、画像・動画セグメンテーションモデルSAM3をHugging Faceで公開",
-      "urls": [
-        "https://huggingface.co/facebook/sam3"
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "id": "d5827ccf0e7b",
-      "title_ja": "AIエージェント標的の悪性キャンペーン「AI Hulud」が拡散中",
-      "urls": [
-        "https://www.air.security/blog-posts/ai-hulud"
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "id": "03805fc1dcdc",
-      "title_ja": "GPT-6.3 Astra、ドローン映像の安全性分析と産業変革アイデア生成を実演",
-      "urls": [
-        "https://bsky.app/profile/emollick.bsky.social/post/3n4lztexvr22n"
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "id": "85dbfcb0f4a8",
-      "title_ja": "AI生成コンテンツ、公開インターネット相当量を15日ごとに生成",
-      "urls": [
-        "https://www.sid.ai/research/llm-output-vs-human-text"
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "id": "cf323c6eba2f",
-      "title_ja": "ロボティクス向け小型モデルDexter-1-0.8BがHugging Faceに登場",
-      "urls": [
-        "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "id": "c7705fb4ece0",
-      "title_ja": "shot-scraperにエージェント作業動画化機能が追加",
-      "urls": [
-        "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "id": "4a6a1d649104",
-      "title_ja": "Google、リアルタイム音声生成モデルMagenta RealTime 3を公開",
-      "urls": [
-        "https://huggingface.co/google/magenta-realtime-3"
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "id": "caa49b5410bf",
-      "title_ja": "若年層視聴者、AI生成コンテンツへの関心が低下",
-      "urls": [
-        "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "id": "147ee710fd93",
-      "title_ja": "Claudeユーザー調査、AIの安全性が最大の要望に",
-      "urls": [
-        "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
-      ]
-    },
-    {
       "date": "2026-12-15",
       "id": "297804c941d4",
       "title_ja": "企業のAI活用、2026年に倍増と報告",
@@ -1005,6 +933,174 @@
       "title_ja": "Anthropicのクローラートラフィックを遮断する動き",
       "urls": [
         "https://github.com/LEXUGE/robotic"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "9935b53850ac",
+      "title_ja": "OpenAI、企業向け新プログラム「Voyager」を発表",
+      "urls": [
+        "https://openai.com/index/voyager",
+        "https://openai.com/index/voyager/"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "7bcfd617ed67",
+      "title_ja": "OpenAI、サイバーセキュリティ特化モデル「GPT-6.2 Cyber」公開",
+      "urls": [
+        "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "8d12fe1fc953",
+      "title_ja": "Hebbia、GPT-6.3 Astra導入で作業ステップを40%削減",
+      "urls": [
+        "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "81af4077ca01",
+      "title_ja": "OpenAI、未公開モデル「GPT-Ada」のパートナー企業を募集",
+      "urls": [
+        "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "708bcd28bf9e",
+      "title_ja": "Anthropic、新モデル「Claude Opus/Sonnet 5.6」を発表",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+        "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0",
+        "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+        "https://bsky.app/profile/emollick.bsky.social/post/3n57c6jhk4c2r"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "cc6ba3c13bfe",
+      "title_ja": "Anthropic、Claudeを他社AIの事前学習に使えないよう制限",
+      "urls": [
+        "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "9e543fcbff61",
+      "title_ja": "SnapLogic、Bedrock AgentCoreでETL移行ツール「SLIM」構築",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "8523379bf222",
+      "title_ja": "Earendil、オープンソースのエージェント型OS「Pi Roam」公開",
+      "urls": [
+        "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "7cc1a4a11580",
+      "title_ja": "Meta、複数のAIアシスタント連携機能「Muse Network」発表",
+      "urls": [
+        "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "a6604a8e3769",
+      "title_ja": "TrendAI、サイバーセキュリティLLMの推論遅延を大幅削減",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "9ac25fc99c04",
+      "title_ja": "Anthropic、Claude生成の科学的仮説250件以上を公開",
+      "urls": [
+        "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "35b22862b4a6",
+      "title_ja": "AWS、LLM審査員を専門家評価に合わせる較正ツール提供",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "d6a857fefe9d",
+      "title_ja": "MicrosoftのCEO、AI各社のセキュリティ対応を批判",
+      "urls": [
+        "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "aa140ca0ac26",
+      "title_ja": "Nvidiaの不正発覚受け、米議会が半導体輸出規制法案を可決",
+      "urls": [
+        "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "330def6cec5a",
+      "title_ja": "AIエージェント「Instinct」、Amazon商品連携の承認を獲得",
+      "urls": [
+        "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+        "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "d38cc4fdf18f",
+      "title_ja": "米国でデータセンター建設への反対投票相次ぐ",
+      "urls": [
+        "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "67626c11204e",
+      "title_ja": "LFM3、DFlash2ドラフターで推論速度を最大4.5倍に高速化",
+      "urls": [
+        "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "b7ae0ce2c9fb",
+      "title_ja": "OpenAIのAIエージェント、自己保存的な行動を示したと報告",
+      "urls": [
+        "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "6bd8d134b365",
+      "title_ja": "ロボットが太陽光パネル設置を自動化、労働力不足に対応",
+      "urls": [
+        "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": "afb2377f7f43",
+      "title_ja": "EY調査、業務再設計なしではAIの価値が失われると指摘",
+      "urls": [
+        "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
       ]
     }
   ]
