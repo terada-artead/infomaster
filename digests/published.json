@@ -1,169 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-12-16",
-      "id": "210921403214",
-      "title_ja": "Allstate、大規模障害の原因はAI駆使のサイバー攻撃と認める",
-      "urls": [
-        "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "id": "ab546075fe29",
-      "title_ja": "NYTとGoogle、AIコンテンツのライセンス契約締結",
-      "urls": [
-        "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "id": "806193fe1593",
-      "title_ja": "AI安全性監査のGoodfire、2.1B評価額で200M資金調達",
-      "urls": [
-        "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "id": "5efddc4eda89",
-      "title_ja": "Google、意思決定特化のフロンティアモデルGemini Decision 2発表",
-      "urls": [
-        "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "id": "90c969e3b229",
-      "title_ja": "Amazon、Bedrock AgentCoreでヒューマンインザループの多エージェント構築",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "id": "cb54ba7291cb",
-      "title_ja": "Mac版Gemini、コンピュータ操作機能が無料化",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "id": "2a0063895b87",
-      "title_ja": "自動運転支援ソフト「OpenPilot 1.0」がリリース",
-      "urls": [
-        "https://blog.comma.ai/openpilot1.0/"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "id": "e3439fd096ec",
-      "title_ja": "Churchill Downs、ケンタッキーダービー規模にBedrockで対応",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "id": "a615e1646a98",
-      "title_ja": "Deep Insight、AIエージェントを本番環境へ移行",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "id": "4e8d7ac29fe6",
-      "title_ja": "Meesho、低リスクなプルリクエストをAIが承認",
-      "urls": [
-        "https://openai.com/business/customer-stories/meesho-code-review-codex"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "id": "2b553968a774",
-      "title_ja": "AWS Quick、Q&AからチャットエージェントへAI機能強化",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "id": "6b2e7b3a5c37",
-      "title_ja": "Google、曲構成を先に組み立てる音楽生成モデルLyria 4発表",
-      "urls": [
-        "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-        "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "id": "e86aae62215a",
-      "title_ja": "OpenAI、GPT-6 Cyberで脆弱性評価を実施",
-      "urls": [
-        "https://openai.com/index/dynamic-weird-machine-programming"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "id": "b0322f4778df",
-      "title_ja": "8GBのJetsonでシミュレーション学習したロボットアームを実機制御",
-      "urls": [
-        "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "id": "eecd25eb3c4a",
-      "title_ja": "Nvidia、初のオープンウェイト意思決定モデルを公開",
-      "urls": [
-        "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "id": "e76a8dd793ac",
-      "title_ja": "オープンソース・オープンウェイトAI保護を議会に求める請願",
-      "urls": [
-        "https://openintelligence.foundation/protect-open-models/"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "id": "2ce26f469498",
-      "title_ja": "Anthropic、自社AI研究でのエージェント活用による生産性向上を報告",
-      "urls": [
-        "https://bsky.app/profile/emollick.bsky.social/post/3n4psqqgnos2f"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "id": "470c3da240f3",
-      "title_ja": "NVIDIAとKumo-Labs、表形式データ向け言語予測モデルを発表",
-      "urls": [
-        "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "id": "4b9bd6bfd268",
-      "title_ja": "SageMaker AI、オンラインモデル監視機能を追加",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "id": "ff95f8a8cc40",
-      "title_ja": "証券会社Public、AI組み込みの新取引プラットフォーム発表",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform"
-      ]
-    },
-    {
       "date": "2026-12-17",
       "id": "ec20092f3711",
       "title_ja": "Google、サイバー防御特化のGemini Titaniumを発表",
@@ -1100,6 +937,122 @@
       "title_ja": "AI大手の暗号解析制限がコミュニティと対立",
       "urls": [
         "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "id": "772401b2d9ab",
+      "title_ja": "Anthropic社内、AIエージェントが大半のコード生成を担う実態",
+      "urls": [
+        "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+        "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+        "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+        "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "id": "050531955e6e",
+      "title_ja": "DeepSeek-V4.1-Flash-1214がHugging Faceに公開",
+      "urls": [
+        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "id": "76db316bfc8e",
+      "title_ja": "Loopアーキテクチャ採用のGLM-5.4が公開",
+      "urls": [
+        "https://huggingface.co/zai-org/GLM-5.4"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "id": "7c825765ca73",
+      "title_ja": "OpenAI、アーティスト向けアニメーション作成ツールを公開",
+      "urls": [
+        "https://openai.com/index/animating-worlds"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "id": "3c59ab578501",
+      "title_ja": "Meta、3D人体モデル推定モデルSAM-3D-Body-DINOv3を公開",
+      "urls": [
+        "https://huggingface.co/facebook/sam-3d-body-dinov3"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "id": "97f29dd5695c",
+      "title_ja": "Cloudflare、サイバー攻撃対応急増とAI学習方針の変更を報告",
+      "urls": [
+        "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+        "https://news.ycombinator.com/item?id=51016411"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "id": "172b42babdba",
+      "title_ja": "AWS Quick、エージェント型BI移行機能を発表",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "id": "f3dfeb787859",
+      "title_ja": "貿易摩擦懸念で2027年の半導体不足悪化予測",
+      "urls": [
+        "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "id": "a56637d79907",
+      "title_ja": "RustとMetal製LLM推論エンジンInferraxが公開",
+      "urls": [
+        "https://github.com/erfanzar/inferrex"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "id": "6b157c7757c3",
+      "title_ja": "人の介在なしで学習を進める教育ツールTimeback",
+      "urls": [
+        "https://www.theverge.com/features/1055139/no-human-in-the-loop"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "id": "50c071a9339e",
+      "title_ja": "OpenAIのSkyDive、ゲームを自律選択しプレイするデモ",
+      "urls": [
+        "https://bsky.app/profile/emollick.bsky.social/post/3n5dxmc2egs2x"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "id": "e9de73f7f78d",
+      "title_ja": "サム・アルトマン氏、AI安全性を担う連邦機関の新設を提案",
+      "urls": [
+        "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "id": "af2e248fe0da",
+      "title_ja": "AIエージェント向けサンドボックス、FirecrackerとgVisorを比較",
+      "urls": [
+        "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "id": "ff6ed301d689",
+      "title_ja": "意思決定モデル向け推論エンジニアリングに関する議論",
+      "urls": [
+        "https://www.baseten.co/blog/inference-engineering-for-decision-models/"
       ]
     }
   ]
