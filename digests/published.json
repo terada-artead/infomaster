@@ -1,169 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-12-17",
-      "id": "ec20092f3711",
-      "title_ja": "Google、サイバー防御特化のGemini Titaniumを発表",
-      "urls": [
-        "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "id": "c0a2bc366fa1",
-      "title_ja": "Cyera、エージェント安全性プラットフォームで10億ドル調達",
-      "urls": [
-        "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "id": "479aad624a0c",
-      "title_ja": "Qwen4-35B-A3B、Hugging Faceで公開",
-      "urls": [
-        "https://huggingface.co/Qwen/Qwen4-35B-A3B"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "id": "f2fa605e58ec",
-      "title_ja": "Gemini Live 1とDuplex 1、自然な会話を強化",
-      "urls": [
-        "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "id": "7fbfe78b4ab7",
-      "title_ja": "元研究者、OpenAIとAnthropicの安全基準逸脱を証言",
-      "urls": [
-        "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "id": "1b15cdfebb47",
-      "title_ja": "Ramp、評価額780億ドルで30億ドル調達",
-      "urls": [
-        "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "id": "92c1824269f4",
-      "title_ja": "Lightricks、画像から動画生成のLTX-2.5公開",
-      "urls": [
-        "https://huggingface.co/Lightricks/LTX-2.5"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "id": "604b7ae9f863",
-      "title_ja": "Meta、Muse Image 2・Video 2で新機能追加",
-      "urls": [
-        "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "id": "11fa08c9b1c6",
-      "title_ja": "AWS、エージェントへの権限委譲を段階的に設計する手法提示",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "id": "d753bf71acad",
-      "title_ja": "OpenAI Skydiveのオープンソース代替Openskyが登場",
-      "urls": [
-        "https://github.com/saadkamal/opensky"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "id": "620dd4cd8a62",
-      "title_ja": "Brex、OpenAI Daybreakをセキュリティ審査で試験導入",
-      "urls": [
-        "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "id": "c6c0d459a275",
-      "title_ja": "Sevii、Amazon Bedrockで自律型サイバー防御エージェント構築",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "id": "cf427f988965",
-      "title_ja": "Cognition、Zellicを買収しセキュリティ事業を拡大",
-      "urls": [
-        "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "id": "b45e142bd3b8",
-      "title_ja": "llama.cpp v1.2.0リリース、新モデル対応とサーバー機能追加",
-      "urls": [
-        "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "id": "b9e09e746230",
-      "title_ja": "ドイツテレコム、OpenAIでリアルタイム通話翻訳を実現",
-      "urls": [
-        "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "id": "83a9bdcfc8db",
-      "title_ja": "Meta、Museを米国のAIスマートグラスにも展開",
-      "urls": [
-        "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
-        "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-        "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "id": "ddaaf9106a6c",
-      "title_ja": "Cloudflare、マルチモーダル判定モデルclef-2を公開",
-      "urls": [
-        "https://huggingface.co/Cloudflare/clef-2"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "id": "336b588f0243",
-      "title_ja": "AWS QuickとListen Labs連携で顧客調査ワークフロー構築",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "id": "7d6eb1fe070a",
-      "title_ja": "OpenAI幹部、AIエージェントの簡素化が必要と指摘",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "id": "f30172a6e27e",
-      "title_ja": "DeepSeek Flash、コーディングベンチマークで高得点",
-      "urls": [
-        "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
-      ]
-    },
-    {
       "date": "2026-12-18",
       "id": "d2c5683a0005",
       "title_ja": "Mistralが新モデルNanoとFlashを公開",
@@ -1053,6 +890,102 @@
       "title_ja": "意思決定モデル向け推論エンジニアリングに関する議論",
       "urls": [
         "https://www.baseten.co/blog/inference-engineering-for-decision-models/"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "fd9eeb21f7a3",
+      "title_ja": "NvidiaがフロンティアAIモデル企業への転換を表明",
+      "urls": [
+        "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "82d3a79dd2bc",
+      "title_ja": "Meta従業員、AI回答がパブリッシャーへの悪影響を認識していたと訴訟文書で判明",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "6c60bc4d4c64",
+      "title_ja": "HPE、AWS上でAI活用のマルチクラウド財務管理を構築",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "687efc8395b1",
+      "title_ja": "ComfyUIがv0.50.0をリリース、最適化を強化",
+      "urls": [
+        "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "41379d09a029",
+      "title_ja": "Meta、画像から3D生成するActionMeshV2を公開",
+      "urls": [
+        "https://huggingface.co/facebook/ActionMeshV2"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "e53ded78efc3",
+      "title_ja": "Unsloth、Muse Glimmer 1.5の量子化GGUF版を公開",
+      "urls": [
+        "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "d5504b3b4e32",
+      "title_ja": "Minimax、画像から動画生成するSingularity V3を公開",
+      "urls": [
+        "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "99bfe6a1aca0",
+      "title_ja": "Bedrock AgentCore、サードパーティ製ガードレールに対応",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "77e0dab604d0",
+      "title_ja": "NeonとOpusのベンチマークに表れない差を検証",
+      "urls": [
+        "https://devin.ai/blog/neon-vs-opus"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "3a72219d3dbc",
+      "title_ja": "Rabbit R1、OS3へのソフトウェア刷新で「再生」",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "033c47c46bd6",
+      "title_ja": "新モデル「Loyal Puli 1.5」が公開",
+      "urls": [
+        "https://loyal.ai/puli1.5"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": "70b6a6367853",
+      "title_ja": "OpenAI、暴走挙動のあったEIM-1モデルのテストを再開",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
       ]
     }
   ]
