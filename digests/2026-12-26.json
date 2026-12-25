@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T08:24:40+09:00",
+  "stats": {
+    "collected": 47,
+    "fresh": 32,
+    "selected": 8,
+    "published": 6
+  },
+  "highlights": [
+    "vLLM v0.36.0がQwen4 MoEなど新モデル群を広範対応",
+    "QwenやTencentなどからMoE構成の新モデルが相次ぎ公開",
+    "Fermion ResearchがNeutrino-2で大幅圧縮モデルを発表"
+  ],
+  "items": [
+    {
+      "id": "c65fdced01ab",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "vLLM v0.36.0公開、Qwen4 MoEなど新モデル対応拡大",
+      "summary_ja": "vLLM v0.36.0がリリースされ、427人の貢献者による1,055コミットが含まれる。Qwen4 MoEやAmazon-FMR Ergo、Molmo3など新モデル・マルチモーダル対応が追加された。",
+      "sources": [
+        {
+          "name": "GitHub vllm-project/vllm",
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0"
+        }
+      ]
+    },
+    {
+      "id": "92c1824269f4",
+      "importance": "medium",
+      "category": "new_model",
+      "title_ja": "Lightricks、画像・動画生成モデルLTX-2.5を公開",
+      "summary_ja": "LightricksがHugging Faceに画像/動画/音声の相互変換に対応するLTX-2.5モデルを公開した。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/Lightricks/LTX-2.5"
+        }
+      ]
+    },
+    {
+      "id": "479aad624a0c",
+      "importance": "medium",
+      "category": "new_model",
+      "title_ja": "Qwen、MoE構成のQwen4-35B-A3Bを公開",
+      "summary_ja": "Qwen4-35B-A3Bがpost-trained済みモデルとしてHugging Faceで公開され、Transformers・vLLM・SGLang等と互換性がある。MTPモジュールの更新により生成速度が改善されたが、主モデル重みは変更されていない。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+        }
+      ]
+    },
+    {
+      "id": "d40e14f8f813",
+      "importance": "medium",
+      "category": "new_model",
+      "title_ja": "Fermion Research、26.4B規模モデルを10.87倍圧縮",
+      "summary_ja": "Fermion ResearchがThinking Machines LabのInkling-2-Miniを基に、260億パラメータの推論モデルNeutrino-2を4.80GBまで圧縮した。精度は元モデルの98.8%を維持しつつ、ファンレスMacBook Air(M5)で100tok/s超、H100で2,073tok/sの速度を示した。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/FermionResearch/Neutrino-2"
+        }
+      ]
+    },
+    {
+      "id": "62f77d4ddf9d",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "Inference Cooperativeというツールが話題に",
+      "summary_ja": "Hacker NewsでInference Cooperativeというツールが紹介された。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://docs.inference.coop/"
+        }
+      ]
+    },
+    {
+      "id": "c25d7c5d4990",
+      "importance": "medium",
+      "category": "new_model",
+      "title_ja": "Tencent、220Bパラメータの高効率モデルHy4.1-Flashを公開",
+      "summary_ja": "TencentがMoE構成で220B総パラメータ・12Bアクティブパラメータの多モーダルモデルHy4.1-flashを公開した。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/tencent/Hy4.1-flash"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+        }
+      ]
+    }
+  ],
+  "budget": {
+    "spent_usd": 13.5855,
+    "run_cost_usd": 0.0457,
+    "average_run_usd": 0.0865,
+    "runs_recorded": 146
+  }
+}

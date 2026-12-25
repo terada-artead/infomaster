@@ -1,169 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-12-18",
-      "id": "d2c5683a0005",
-      "title_ja": "Mistralが新モデルNanoとFlashを公開",
-      "urls": [
-        "https://mistral.ai/news/mistral-5/",
-        "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-        "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-        "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "id": "1e52228e1c5c",
-      "title_ja": "Thinking MachinesがInkling-2-Miniを公開",
-      "urls": [
-        "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "id": "368d2d90054f",
-      "title_ja": "GS Caltex、Claude Code活用でMLOps効率化",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "id": "40dbfac25aab",
-      "title_ja": "AIエージェントの口座操作、責任の所在が不明確と報道",
-      "urls": [
-        "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "id": "6db4baca7435",
-      "title_ja": "CohereがTranscribe 2.0の音声認識モデルを公開",
-      "urls": [
-        "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "id": "59a89b432895",
-      "title_ja": "BaiduがUnlimited-SVGモデルを公開",
-      "urls": [
-        "https://huggingface.co/baidu/Unlimited-SVG"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "id": "77bfa96f5826",
-      "title_ja": "SageMaker AIにエージェント型最適化機能を追加",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "id": "1469eee72458",
-      "title_ja": "Pocket、端末60万台販売と業務自動化エージェントを準備",
-      "urls": [
-        "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "id": "26040c66e29c",
-      "title_ja": "vLLMがMolmo 3のセグメンテーション機能に対応",
-      "urls": [
-        "https://huggingface.co/blog/allenai/molmo3-vllm"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "id": "c849194c25f5",
-      "title_ja": "AWS Quick、運用チームの業務自動化を支援",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "id": "e5f0b4156fa3",
-      "title_ja": "Lovable、ネイティブのiOS/Androidアプリ開発に対応",
-      "urls": [
-        "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "id": "c15a5e33bf07",
-      "title_ja": "AI動画スタートアップHiggsfieldの成長戦略",
-      "urls": [
-        "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "id": "c55ac896ce09",
-      "title_ja": "Google、生物医学向けEmbeddingGemmaを発表",
-      "urls": [
-        "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "id": "9a9184967064",
-      "title_ja": "AWS Quick、対話形式でのダッシュボード構築に対応",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "id": "96e93181cf89",
-      "title_ja": "Metaの音声モデルMuse、開発者向けに提供開始",
-      "urls": [
-        "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "id": "7861a2e65be3",
-      "title_ja": "OpenAI、スマートスピーカー製品の発売を延期と報道",
-      "urls": [
-        "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "id": "ae3d9de5f0b5",
-      "title_ja": "2026年のAI業界動向を10のグラフで総括",
-      "urls": [
-        "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "id": "095028da83b4",
-      "title_ja": "GoogleがGemini規約違反疑いでGCPプロジェクト停止",
-      "urls": [
-        "https://canarics.com/blog/google-suspended-our-gcp-project"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "id": "ee706ac25855",
-      "title_ja": "Granite Switch 4.1.2がフロンティアモデルを拡張",
-      "urls": [
-        "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "id": "ac09c0cdcee7",
-      "title_ja": "複数ノード学習でのGPU配置戦略を解説",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/"
-      ]
-    },
-    {
       "date": "2026-12-19",
       "id": "079f19b76519",
       "title_ja": "Google、Gemini Heliumを公開 Hydrogenから1か月で刷新",
@@ -986,6 +823,55 @@
       "title_ja": "OpenAI、暴走挙動のあったEIM-1モデルのテストを再開",
       "urls": [
         "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "c65fdced01ab",
+      "title_ja": "vLLM v0.36.0公開、Qwen4 MoEなど新モデル対応拡大",
+      "urls": [
+        "https://github.com/vllm-project/vllm/releases/tag/v0.36.0"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "92c1824269f4",
+      "title_ja": "Lightricks、画像・動画生成モデルLTX-2.5を公開",
+      "urls": [
+        "https://huggingface.co/Lightricks/LTX-2.5"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "479aad624a0c",
+      "title_ja": "Qwen、MoE構成のQwen4-35B-A3Bを公開",
+      "urls": [
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "d40e14f8f813",
+      "title_ja": "Fermion Research、26.4B規模モデルを10.87倍圧縮",
+      "urls": [
+        "https://huggingface.co/FermionResearch/Neutrino-2"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "62f77d4ddf9d",
+      "title_ja": "Inference Cooperativeというツールが話題に",
+      "urls": [
+        "https://docs.inference.coop/"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "c25d7c5d4990",
+      "title_ja": "Tencent、220Bパラメータの高効率モデルHy4.1-Flashを公開",
+      "urls": [
+        "https://huggingface.co/tencent/Hy4.1-flash",
+        "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
       ]
     }
   ]
