@@ -1,105 +1,88 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T08:24:40+09:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T07:44:01+09:00",
   "stats": {
-    "collected": 47,
-    "fresh": 32,
+    "collected": 51,
+    "fresh": 33,
     "selected": 8,
-    "published": 6
+    "published": 5
   },
   "highlights": [
-    "vLLM v0.36.0がQwen4 MoEなど新モデル群を広範対応",
-    "QwenやTencentなどからMoE構成の新モデルが相次ぎ公開",
-    "Fermion ResearchがNeutrino-2で大幅圧縮モデルを発表"
+    "Mistral、95B/6.7B活性のMoEモデルNemoChonk Nano公開",
+    "inclusionAIがLing-3.3-flashを公開、知能指標が大幅向上",
+    "NVIDIAがGGUF形式の小型Nemotron Dory 2.0を公開"
   ],
   "items": [
     {
-      "id": "c65fdced01ab",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "vLLM v0.36.0公開、Qwen4 MoEなど新モデル対応拡大",
-      "summary_ja": "vLLM v0.36.0がリリースされ、427人の貢献者による1,055コミットが含まれる。Qwen4 MoEやAmazon-FMR Ergo、Molmo3など新モデル・マルチモーダル対応が追加された。",
-      "sources": [
-        {
-          "name": "GitHub vllm-project/vllm",
-          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0"
-        }
-      ]
-    },
-    {
-      "id": "92c1824269f4",
-      "importance": "medium",
+      "id": "ecfe77bc5040",
+      "importance": "high",
       "category": "new_model",
-      "title_ja": "Lightricks、画像・動画生成モデルLTX-2.5を公開",
-      "summary_ja": "LightricksがHugging Faceに画像/動画/音声の相互変換に対応するLTX-2.5モデルを公開した。",
+      "title_ja": "Mistral、NVIDIAと共同開発したMoEモデル「NemoChonk Nano 95B」公開",
+      "summary_ja": "Mistralが総パラメータ95.2B・活性パラメータ6.7BのMoEモデル「Mistral 5 Nano (NemoChonk 95B Preview)」をHugging Faceで公開した。単一のH100/H200で動作し、100万トークンのコンテキストウィンドウ、テキスト・画像入力、推論強度の調整（low/high/max）に対応する。本モデルはNemotron Coalitionを通じてNVIDIAと共同事前学習された初のモデルで、少ない活性パラメータで推論コストを抑えつつフロンティア級の性能を狙える点が実運用での採用検討材料になる。",
       "sources": [
         {
           "name": "Hugging Face",
-          "url": "https://huggingface.co/Lightricks/LTX-2.5"
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
         }
       ]
     },
     {
-      "id": "479aad624a0c",
+      "id": "08ed59069cfe",
       "importance": "medium",
       "category": "new_model",
-      "title_ja": "Qwen、MoE構成のQwen4-35B-A3Bを公開",
-      "summary_ja": "Qwen4-35B-A3Bがpost-trained済みモデルとしてHugging Faceで公開され、Transformers・vLLM・SGLang等と互換性がある。MTPモジュールの更新により生成速度が改善されたが、主モデル重みは変更されていない。",
+      "title_ja": "inclusionAI、マルチモーダルMoE「Ling-3.3-flash」公開",
+      "summary_ja": "inclusionAIが総パラメータ560B・活性25Bのネイティブマルチモーダルモデル「Ling-3.3-flash」を公開し、Artificial Analysis Intelligence Indexが前モデルの30から41に向上した。",
       "sources": [
         {
           "name": "Hugging Face",
-          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
         }
       ]
     },
     {
-      "id": "d40e14f8f813",
+      "id": "3afb74a181bc",
       "importance": "medium",
       "category": "new_model",
-      "title_ja": "Fermion Research、26.4B規模モデルを10.87倍圧縮",
-      "summary_ja": "Fermion ResearchがThinking Machines LabのInkling-2-Miniを基に、260億パラメータの推論モデルNeutrino-2を4.80GBまで圧縮した。精度は元モデルの98.8%を維持しつつ、ファンレスMacBook Air(M5)で100tok/s超、H100で2,073tok/sの速度を示した。",
+      "title_ja": "NVIDIA、小型モデル「Nemotron Dory 2.0 4B」をGGUF形式で公開",
+      "summary_ja": "NVIDIAがllama.cpp向けGGUF形式の4Bパラメータモデル「Nemotron Dory 2.0」をHugging Faceで公開した。",
       "sources": [
         {
           "name": "Hugging Face",
-          "url": "https://huggingface.co/FermionResearch/Neutrino-2"
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
         }
       ]
     },
     {
-      "id": "62f77d4ddf9d",
+      "id": "45cdc552181d",
       "importance": "medium",
-      "category": "tool",
-      "title_ja": "Inference Cooperativeというツールが話題に",
-      "summary_ja": "Hacker NewsでInference Cooperativeというツールが紹介された。",
+      "category": "new_model",
+      "title_ja": "ノートPC級の小型モデルがフロンティア性能に到達と報告",
+      "summary_ja": "Hacker Newsで、ノートPCサイズの小型オープンモデルがフロンティアAIの性能に到達したとする記事が話題になった。",
       "sources": [
         {
           "name": "Hacker News",
-          "url": "https://docs.inference.coop/"
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
         }
       ]
     },
     {
-      "id": "c25d7c5d4990",
+      "id": "2ef44a5f5e85",
       "importance": "medium",
-      "category": "new_model",
-      "title_ja": "Tencent、220Bパラメータの高効率モデルHy4.1-Flashを公開",
-      "summary_ja": "TencentがMoE構成で220B総パラメータ・12Bアクティブパラメータの多モーダルモデルHy4.1-flashを公開した。",
+      "category": "business",
+      "title_ja": "Opus 5.6利用時のプロバイダー互換性に関する注意喚起",
+      "summary_ja": "Hacker Newsで、Opus 5.6を使用する際はプロバイダーによって挙動が異なる可能性があるため、プロジェクトやスキルの確認が推奨されている。",
       "sources": [
         {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/tencent/Hy4.1-flash"
-        },
-        {
           "name": "Hacker News",
-          "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+          "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
         }
       ]
     }
   ],
   "budget": {
-    "spent_usd": 13.5855,
-    "run_cost_usd": 0.0457,
-    "average_run_usd": 0.0865,
-    "runs_recorded": 146
+    "spent_usd": 13.6278,
+    "run_cost_usd": 0.0423,
+    "average_run_usd": 0.0851,
+    "runs_recorded": 147
   }
 }

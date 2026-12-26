@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T07:44:01+09:00",
+  "stats": {
+    "collected": 51,
+    "fresh": 33,
+    "selected": 8,
+    "published": 5
+  },
+  "highlights": [
+    "Mistral、95B/6.7B活性のMoEモデルNemoChonk Nano公開",
+    "inclusionAIがLing-3.3-flashを公開、知能指標が大幅向上",
+    "NVIDIAがGGUF形式の小型Nemotron Dory 2.0を公開"
+  ],
+  "items": [
+    {
+      "id": "ecfe77bc5040",
+      "importance": "high",
+      "category": "new_model",
+      "title_ja": "Mistral、NVIDIAと共同開発したMoEモデル「NemoChonk Nano 95B」公開",
+      "summary_ja": "Mistralが総パラメータ95.2B・活性パラメータ6.7BのMoEモデル「Mistral 5 Nano (NemoChonk 95B Preview)」をHugging Faceで公開した。単一のH100/H200で動作し、100万トークンのコンテキストウィンドウ、テキスト・画像入力、推論強度の調整（low/high/max）に対応する。本モデルはNemotron Coalitionを通じてNVIDIAと共同事前学習された初のモデルで、少ない活性パラメータで推論コストを抑えつつフロンティア級の性能を狙える点が実運用での採用検討材料になる。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        }
+      ]
+    },
+    {
+      "id": "08ed59069cfe",
+      "importance": "medium",
+      "category": "new_model",
+      "title_ja": "inclusionAI、マルチモーダルMoE「Ling-3.3-flash」公開",
+      "summary_ja": "inclusionAIが総パラメータ560B・活性25Bのネイティブマルチモーダルモデル「Ling-3.3-flash」を公開し、Artificial Analysis Intelligence Indexが前モデルの30から41に向上した。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+        }
+      ]
+    },
+    {
+      "id": "3afb74a181bc",
+      "importance": "medium",
+      "category": "new_model",
+      "title_ja": "NVIDIA、小型モデル「Nemotron Dory 2.0 4B」をGGUF形式で公開",
+      "summary_ja": "NVIDIAがllama.cpp向けGGUF形式の4Bパラメータモデル「Nemotron Dory 2.0」をHugging Faceで公開した。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+        }
+      ]
+    },
+    {
+      "id": "45cdc552181d",
+      "importance": "medium",
+      "category": "new_model",
+      "title_ja": "ノートPC級の小型モデルがフロンティア性能に到達と報告",
+      "summary_ja": "Hacker Newsで、ノートPCサイズの小型オープンモデルがフロンティアAIの性能に到達したとする記事が話題になった。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+        }
+      ]
+    },
+    {
+      "id": "2ef44a5f5e85",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "Opus 5.6利用時のプロバイダー互換性に関する注意喚起",
+      "summary_ja": "Hacker Newsで、Opus 5.6を使用する際はプロバイダーによって挙動が異なる可能性があるため、プロジェクトやスキルの確認が推奨されている。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
+        }
+      ]
+    }
+  ],
+  "budget": {
+    "spent_usd": 13.6278,
+    "run_cost_usd": 0.0423,
+    "average_run_usd": 0.0851,
+    "runs_recorded": 147
+  }
+}

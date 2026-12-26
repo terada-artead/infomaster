@@ -1,170 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-12-19",
-      "id": "079f19b76519",
-      "title_ja": "Google、Gemini Heliumを公開 Hydrogenから1か月で刷新",
-      "urls": [
-        "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-        "https://bsky.app/profile/emollick.bsky.social/post/3n4xizh5p5s2t"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "id": "59a3bc9939b0",
-      "title_ja": "OpenAI、全二重ビデオ対応のGPT-Live-1.2を発表",
-      "urls": [
-        "https://openai.com/index/introducing-gpt-live-1-2",
-        "https://openai.com/index/introducing-gpt-live-1-2/"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "id": "7d4d9ecdf3e6",
-      "title_ja": "Anthropic、Claudeの生物学的発見検証に100億円規模の助成",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-        "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "id": "d6c677e3b388",
-      "title_ja": "AWS、Bedrock AgentCoreにエージェント単位のコスト可視化機能",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "id": "dcd3a2af1c52",
-      "title_ja": "Amazon Bedrock、GLM 5.4の提供開始",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "id": "7746de6878ba",
-      "title_ja": "Thinking Machines、リアルタイムAIモデルを限定プレビュー公開",
-      "urls": [
-        "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "id": "88f5bfc0a828",
-      "title_ja": "OpenAI、AI研究における人間の監視度合いを計測",
-      "urls": [
-        "https://openai.com/index/human-oversight-of-ai-research"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "id": "efb8eae1a318",
-      "title_ja": "Ollama v0.40.24、MolmoWeb2ブラウザエージェントに対応",
-      "urls": [
-        "https://github.com/ollama/ollama/releases/tag/v0.40.24"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "id": "85d0a198e9da",
-      "title_ja": "Mistral AI、MoE構成のMistral 5 Flash Previewを公開",
-      "urls": [
-        "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "id": "9de54abae847",
-      "title_ja": "Meta、2026年のAI施策まとめを公開 MuseやARグラス",
-      "urls": [
-        "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "id": "a42ddbd5edf4",
-      "title_ja": "AIベンチマークの信頼性に関する論考が話題",
-      "urls": [
-        "https://hamel.dev/blog/posts/benchmarks/"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "id": "3505a9f189f9",
-      "title_ja": "Apple、高速画像from3D生成モデルFLiToを公開",
-      "urls": [
-        "https://huggingface.co/apple/FLiTo"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "id": "88243b2551bd",
-      "title_ja": "OpenAI、ChatGPTの「Intelligent UI」実装を解説",
-      "urls": [
-        "https://openai.com/index/how-we-built-intelligent-ui"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "id": "8d3771b92a34",
-      "title_ja": "SageMaker AI、推論推奨に数値目標設定機能を追加",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "id": "e9a91c137ec8",
-      "title_ja": "米大手小売、問題発覚でAIチャットボット玩具を撤去",
-      "urls": [
-        "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "id": "c57e45770949",
-      "title_ja": "Fish Audio、全二重音声対話モデルを公開",
-      "urls": [
-        "https://huggingface.co/fishaudio/realtime1-mini-thinker"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "id": "5deaeedc4f14",
-      "title_ja": "Google、2026年のAI研究成果をまとめて公開",
-      "urls": [
-        "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "id": "3fd5342efb14",
-      "title_ja": "AI企業の本音発言が話題に",
-      "urls": [
-        "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "id": "9f85da13e937",
-      "title_ja": "Metaのデータセンター計画、送電網整備法の試金石に",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "id": "f6de8fae7727",
-      "title_ja": "RTX 3090単体でMistral 5 Nanoが107.9 tok/sを達成",
-      "urls": [
-        "https://github.com/V3sr/chonk.cpp"
-      ]
-    },
-    {
       "date": "2026-12-20",
       "id": "459b9f1e320f",
       "title_ja": "FTCとDOJ、リバース・アクワイハイアに独禁法審査を要求",
@@ -872,6 +708,46 @@
       "urls": [
         "https://huggingface.co/tencent/Hy4.1-flash",
         "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "id": "ecfe77bc5040",
+      "title_ja": "Mistral、NVIDIAと共同開発したMoEモデル「NemoChonk Nano 95B」公開",
+      "urls": [
+        "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "id": "08ed59069cfe",
+      "title_ja": "inclusionAI、マルチモーダルMoE「Ling-3.3-flash」公開",
+      "urls": [
+        "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "id": "3afb74a181bc",
+      "title_ja": "NVIDIA、小型モデル「Nemotron Dory 2.0 4B」をGGUF形式で公開",
+      "urls": [
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "id": "45cdc552181d",
+      "title_ja": "ノートPC級の小型モデルがフロンティア性能に到達と報告",
+      "urls": [
+        "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "id": "2ef44a5f5e85",
+      "title_ja": "Opus 5.6利用時のプロバイダー互換性に関する注意喚起",
+      "urls": [
+        "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
       ]
     }
   ]
