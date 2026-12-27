@@ -1,79 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-12-20",
-      "id": "459b9f1e320f",
-      "title_ja": "FTCとDOJ、リバース・アクワイハイアに独禁法審査を要求",
-      "urls": [
-        "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "id": "5ac80c669cad",
-      "title_ja": "NVIDIA、Nemotron-3.5-Decision-8Bを公開",
-      "urls": [
-        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "id": "54c0130a1171",
-      "title_ja": "Google、コーディングエージェントのトークン削減ツールをOSS公開",
-      "urls": [
-        "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "id": "28ae8fee7971",
-      "title_ja": "NVIDIA、MoE構成のCascade-3-30Bを公開",
-      "urls": [
-        "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "id": "ff6a9d3ae94f",
-      "title_ja": "Meta、エージェント向けMuse Glimmer 1.5を公開",
-      "urls": [
-        "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-        "https://dev.meta.ai/models/muse-glimmer"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "id": "a6e5a764e5dc",
-      "title_ja": "ChatGPTの音声操作Skydive、Windowsにも対応",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "id": "4637619f0031",
-      "title_ja": "LoyalAI、三値量子化の軽量モデルLoyal-6GBを公開",
-      "urls": [
-        "https://huggingface.co/LoyalAI/loyal-6gb"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "id": "74ceec1c306f",
-      "title_ja": "Claude Opus 5.5、生物学関連コードの作業を拒否と報告",
-      "urls": [
-        "https://news.ycombinator.com/item?id=50968353"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "id": "bbb8c416511f",
-      "title_ja": "Ollama、v0.40.25をリリース",
-      "urls": [
-        "https://github.com/ollama/ollama/releases/tag/v0.40.25"
-      ]
-    },
-    {
       "date": "2026-12-21",
       "id": "8eb530568dbe",
       "title_ja": "OpenAI、ミレニアム懸賞問題を解決したと主張",
@@ -748,6 +675,86 @@
       "title_ja": "Opus 5.6利用時のプロバイダー互換性に関する注意喚起",
       "urls": [
         "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "id": "460595537776",
+      "title_ja": "NvidiaのAIチップ、世界のEUV生産能力の6〜9%を消費",
+      "urls": [
+        "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "id": "a696edd28276",
+      "title_ja": "Google DeepMind、Gemini向け暗号解読対策を発表",
+      "urls": [
+        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "id": "46cf591b771b",
+      "title_ja": "表現空間上の大規模テキスト動画生成モデル「WorldFlow」",
+      "urls": [
+        "https://tianxingwu.github.io/pages/WorldFlow/"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "id": "3505a9f189f9",
+      "title_ja": "Apple、画像から3D生成する新モデル「FLiTo」公開",
+      "urls": [
+        "https://huggingface.co/apple/FLiTo"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "id": "3cfe295f2302",
+      "title_ja": "AI関連債務の保険コスト、過去最高に",
+      "urls": [
+        "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "id": "5233420ebe3f",
+      "title_ja": "Intel GPU「D270」、進化するAIモデルへのソフトウェア対応を発表",
+      "urls": [
+        "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "id": "3773e432f774",
+      "title_ja": "Telegram、軽量多言語音声認識モデル「TinyASR」公開",
+      "urls": [
+        "https://huggingface.co/TelegramMessenger/TinyASR"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "id": "4aa930634e42",
+      "title_ja": "Zyphra、マルチモーダルモデル「ZONOS3-Small」公開",
+      "urls": [
+        "https://huggingface.co/Zyphra/ZONOS3-Small"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "id": "0a8fe079a7b5",
+      "title_ja": "Armin Ronacher、エージェント型開発の現状を年末レビュー",
+      "urls": [
+        "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "id": "efdd5b455868",
+      "title_ja": "米国で特定AIモデルのダウンロードに身分確認義務化する法案",
+      "urls": [
+        "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models"
       ]
     }
   ]

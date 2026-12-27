@@ -1,88 +1,153 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T07:44:01+09:00",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T07:51:05+09:00",
   "stats": {
     "collected": 51,
     "fresh": 33,
-    "selected": 8,
-    "published": 5
+    "selected": 11,
+    "published": 10
   },
   "highlights": [
-    "Mistral、95B/6.7B活性のMoEモデルNemoChonk Nano公開",
-    "inclusionAIがLing-3.3-flashを公開、知能指標が大幅向上",
-    "NVIDIAがGGUF形式の小型Nemotron Dory 2.0を公開"
+    "Nvidia製AIチップが世界のEUV露光装置能力の6〜9%を消費",
+    "AI関連債務の保険料が過去最高水準に上昇",
+    "米国で特定AIモデルのダウンロードに身分確認を義務付ける法案"
   ],
   "items": [
     {
-      "id": "ecfe77bc5040",
-      "importance": "high",
-      "category": "new_model",
-      "title_ja": "Mistral、NVIDIAと共同開発したMoEモデル「NemoChonk Nano 95B」公開",
-      "summary_ja": "Mistralが総パラメータ95.2B・活性パラメータ6.7BのMoEモデル「Mistral 5 Nano (NemoChonk 95B Preview)」をHugging Faceで公開した。単一のH100/H200で動作し、100万トークンのコンテキストウィンドウ、テキスト・画像入力、推論強度の調整（low/high/max）に対応する。本モデルはNemotron Coalitionを通じてNVIDIAと共同事前学習された初のモデルで、少ない活性パラメータで推論コストを抑えつつフロンティア級の性能を狙える点が実運用での採用検討材料になる。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
-        }
-      ]
-    },
-    {
-      "id": "08ed59069cfe",
-      "importance": "medium",
-      "category": "new_model",
-      "title_ja": "inclusionAI、マルチモーダルMoE「Ling-3.3-flash」公開",
-      "summary_ja": "inclusionAIが総パラメータ560B・活性25Bのネイティブマルチモーダルモデル「Ling-3.3-flash」を公開し、Artificial Analysis Intelligence Indexが前モデルの30から41に向上した。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
-        }
-      ]
-    },
-    {
-      "id": "3afb74a181bc",
-      "importance": "medium",
-      "category": "new_model",
-      "title_ja": "NVIDIA、小型モデル「Nemotron Dory 2.0 4B」をGGUF形式で公開",
-      "summary_ja": "NVIDIAがllama.cpp向けGGUF形式の4Bパラメータモデル「Nemotron Dory 2.0」をHugging Faceで公開した。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
-        }
-      ]
-    },
-    {
-      "id": "45cdc552181d",
-      "importance": "medium",
-      "category": "new_model",
-      "title_ja": "ノートPC級の小型モデルがフロンティア性能に到達と報告",
-      "summary_ja": "Hacker Newsで、ノートPCサイズの小型オープンモデルがフロンティアAIの性能に到達したとする記事が話題になった。",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
-        }
-      ]
-    },
-    {
-      "id": "2ef44a5f5e85",
+      "id": "460595537776",
       "importance": "medium",
       "category": "business",
-      "title_ja": "Opus 5.6利用時のプロバイダー互換性に関する注意喚起",
-      "summary_ja": "Hacker Newsで、Opus 5.6を使用する際はプロバイダーによって挙動が異なる可能性があるため、プロジェクトやスキルの確認が推奨されている。",
+      "title_ja": "NvidiaのAIチップ、世界のEUV生産能力の6〜9%を消費",
+      "summary_ja": "NvidiaのAI向けチップが世界のEUV露光装置能力に占める割合が、2023年の1%から6〜9%まで増加した。",
       "sources": [
         {
           "name": "Hacker News",
-          "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+        }
+      ]
+    },
+    {
+      "id": "a696edd28276",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Google DeepMind、Gemini向け暗号解読対策を発表",
+      "summary_ja": "Google DeepMindがGeminiモデル専用の暗号解読関連の安全対策を発表した。",
+      "sources": [
+        {
+          "name": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ]
+    },
+    {
+      "id": "46cf591b771b",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "表現空間上の大規模テキスト動画生成モデル「WorldFlow」",
+      "summary_ja": "表現空間で大規模なテキストから動画生成を行うモデル「WorldFlow」が公開された。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://tianxingwu.github.io/pages/WorldFlow/"
+        }
+      ]
+    },
+    {
+      "id": "3505a9f189f9",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Apple、画像から3D生成する新モデル「FLiTo」公開",
+      "summary_ja": "AppleがHugging Faceに画像から3Dモデルを生成する「FLiTo」を公開した。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/apple/FLiTo"
+        }
+      ]
+    },
+    {
+      "id": "3cfe295f2302",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "AI関連債務の保険コスト、過去最高に",
+      "summary_ja": "AI関連債務に対する保険コストが過去最高水準まで上昇した。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+        }
+      ]
+    },
+    {
+      "id": "5233420ebe3f",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Intel GPU「D270」、進化するAIモデルへのソフトウェア対応を発表",
+      "summary_ja": "IntelがGPU「D270」について、進化を続けるAIモデルに対するソフトウェア対応状況を発表した。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+        }
+      ]
+    },
+    {
+      "id": "3773e432f774",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Telegram、軽量多言語音声認識モデル「TinyASR」公開",
+      "summary_ja": "TelegramMessengerがINT4量子化された軽量多言語音声認識モデル「TinyASR」をHugging Faceで公開した。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+        }
+      ]
+    },
+    {
+      "id": "4aa930634e42",
+      "importance": "medium",
+      "category": "new_model",
+      "title_ja": "Zyphra、マルチモーダルモデル「ZONOS3-Small」公開",
+      "summary_ja": "Zyphraがテキスト音声変換を含むany-to-any対応のマルチモーダルモデル「ZONOS3-Small」を公開した。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/Zyphra/ZONOS3-Small"
+        }
+      ]
+    },
+    {
+      "id": "0a8fe079a7b5",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "Armin Ronacher、エージェント型開発の現状を年末レビュー",
+      "summary_ja": "Armin Ronacherがエージェント型エンジニアリングの現状と今後の課題についての年末レビューを公開した。",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+        }
+      ]
+    },
+    {
+      "id": "efdd5b455868",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "米国で特定AIモデルのダウンロードに身分確認義務化する法案",
+      "summary_ja": "米国で特定のAIモデルをダウンロードする際に身分確認を義務付ける法案が提出された。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models"
         }
       ]
     }
   ],
   "budget": {
-    "spent_usd": 13.6278,
-    "run_cost_usd": 0.0423,
-    "average_run_usd": 0.0851,
-    "runs_recorded": 147
+    "spent_usd": 13.6714,
+    "run_cost_usd": 0.0436,
+    "average_run_usd": 0.081,
+    "runs_recorded": 148
   }
 }
