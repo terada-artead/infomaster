@@ -1,54 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-12-21",
-      "id": "8eb530568dbe",
-      "title_ja": "OpenAI、ミレニアム懸賞問題を解決したと主張",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "id": "225b05dda418",
-      "title_ja": "音楽生成モデル「ACE Music V1 Flash」公開",
-      "urls": [
-        "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "id": "fd31551531dd",
-      "title_ja": "画像編集モデル「Ideogram 4.6 dev」がComfyUI向けに公開",
-      "urls": [
-        "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "id": "3f6c14f061ed",
-      "title_ja": "政府がAIラボの提供可否を左右するとの指摘",
-      "urls": [
-        "https://bsky.app/profile/emollick.bsky.social/post/3n54llb4hck2q"
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "id": "b555ccabbfa1",
-      "title_ja": "画像からテキスト・3D生成の新モデル公開",
-      "urls": [
-        "https://huggingface.co/Sandflow/dust-research-v1-9b"
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "id": "964a64476890",
-      "title_ja": "Anthropicのクローラートラフィックを遮断する動き",
-      "urls": [
-        "https://github.com/LEXUGE/robotic"
-      ]
-    },
-    {
       "date": "2026-12-22",
       "id": "9935b53850ac",
       "title_ja": "OpenAI、企業向け新プログラム「Voyager」を発表",
@@ -755,6 +707,86 @@
       "title_ja": "米国で特定AIモデルのダウンロードに身分確認義務化する法案",
       "urls": [
         "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "f2bc736c0ee7",
+      "title_ja": "Meta、セグメンテーションモデルSAM3をHugging Faceで公開",
+      "urls": [
+        "https://huggingface.co/facebook/sam3"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "29a94ad86f3e",
+      "title_ja": "WEX、Bedrock AgentCoreでID連携型MCPゲートウェイを構築",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "28ae8fee7971",
+      "title_ja": "NVIDIA、エージェント型コーディング特化のMoEモデルCascade-3公開",
+      "urls": [
+        "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "e866f46456a6",
+      "title_ja": "Bedrock、OpenAIのCodexエージェントをマネージド提供開始",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "253a7835f2b9",
+      "title_ja": "Mistral AIが情報漏えいを公表、認証情報の変更を要請",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "ff6a9d3ae94f",
+      "title_ja": "Meta、30Bマルチモーダルモデル「Muse Glimmer 1.5」を公開",
+      "urls": [
+        "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "cff45173d541",
+      "title_ja": "トランプ氏、AI輸出規制法案に署名せず成立を容認",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "0dedfcf6a7e4",
+      "title_ja": "2026年、AIがセキュリティ分野を大きく変えた1年に",
+      "urls": [
+        "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "0032b46613aa",
+      "title_ja": "Claude Desktopの隠れたデバイスチェックが話題に",
+      "urls": [
+        "https://github.com/LayoutXML/Umber-Finch-check"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "b9d3fd04362d",
+      "title_ja": "Bedrock、基盤モデルのライフサイクル管理手法を解説",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/"
       ]
     }
   ]
