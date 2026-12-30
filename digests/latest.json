@@ -1,153 +1,179 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T11:20:05+09:00",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T09:23:47+09:00",
   "stats": {
-    "collected": 66,
-    "fresh": 50,
-    "selected": 13,
-    "published": 10
+    "collected": 70,
+    "fresh": 53,
+    "selected": 15,
+    "published": 12
   },
   "highlights": [
-    "Meta、画像・動画セグメンテーションモデルSAM3を公開",
-    "NVIDIAがコーディング特化MoEモデルCascade-3-30Bを公開",
-    "WEXがAWSでAIエージェント向けMCPゲートウェイを構築"
+    "Googleのテスト環境からGemini関連コードが流出したと報道",
+    "2027年はAI利用コストが下がり開発コストは上昇と業界予測",
+    "482B規模の動画・音声同時生成モデルMAGI-2が公開"
   ],
   "items": [
     {
-      "id": "f2bc736c0ee7",
-      "importance": "high",
-      "category": "product",
-      "title_ja": "Meta、セグメンテーションモデルSAM3をHugging Faceで公開",
-      "summary_ja": "MetaがマスクジェネレーションタスクのモデルSAM3をHugging Faceで公開した。動画・画像双方に対応したsam3_videoタグを含み、公開後すぐに高いダウンロード数（91万超）といいね数（9721）を記録している。transformers/safetensors形式で提供されており、既存のセグメンテーションパイプラインへの組み込みが容易になる。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/facebook/sam3"
-        }
-      ]
-    },
-    {
-      "id": "29a94ad86f3e",
-      "importance": "high",
-      "category": "product",
-      "title_ja": "WEX、Bedrock AgentCoreでID連携型MCPゲートウェイを構築",
-      "summary_ja": "WEXとAWS Professional Servicesが、Amazon Bedrock AgentCore上に人とAIエージェント共通のID連携型MCPゲートウェイを構築した。Okta認証により約6500人のユーザーと増加するAIエージェントがJira、GitHub、Splunkなどの社内システムに統制されたアクセスができ、全操作が個人IDに紐づけて追跡可能になる。エンタープライズでのエージェント運用におけるガバナンス設計の実例として参考になる。",
-      "sources": [
-        {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"
-        }
-      ]
-    },
-    {
-      "id": "28ae8fee7971",
-      "importance": "high",
-      "category": "product",
-      "title_ja": "NVIDIA、エージェント型コーディング特化のMoEモデルCascade-3公開",
-      "summary_ja": "NVIDIAが30Bパラメータ（活性化3B）のMoEモデルNemotron-Labs Cascade-3-30B-A3Bを公開した。ソフトウェア工学やターミナル操作、フロントエンド開発など約100万件の環境・タスクを用いてCascade RLとマルチドメインのオンポリシー蒸留（MOPD）で学習されており、エージェント型コーディング用途での活用が見込める。",
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
-        }
-      ]
-    },
-    {
-      "id": "e866f46456a6",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "Bedrock、OpenAIのCodexエージェントをマネージド提供開始",
-      "summary_ja": "AmazonがBedrock Managed Agents for OpenAI（プレビュー）を発表し、OpenAIのCodexエージェントループをBedrock上でマネージド実行できるようにした。",
-      "sources": [
-        {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
-        }
-      ]
-    },
-    {
-      "id": "253a7835f2b9",
+      "id": "06faff96d109",
       "importance": "medium",
       "category": "business",
-      "title_ja": "Mistral AIが情報漏えいを公表、認証情報の変更を要請",
-      "summary_ja": "Mistral AIがセキュリティ侵害を公表し、ユーザーに認証情報のローテーションを求めた。",
+      "title_ja": "Google、Gemini関連コードの不正流出を認める",
+      "summary_ja": "Googleはテスト環境から攻撃者によりGemini AIモデルに関連するコードが不正に持ち出されたと発表した。",
       "sources": [
         {
           "name": "Hacker News",
-          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
         }
       ]
     },
     {
-      "id": "ff6a9d3ae94f",
-      "importance": "medium",
+      "id": "9029bbdd3760",
+      "importance": "high",
+      "category": "business",
+      "title_ja": "2027年のAI価格動向、利用は安く開発は高くとの予測",
+      "summary_ja": "AI投資家や創業者らは2027年にかけてAI利用コストが下がる一方でインフラ構築コストは上昇し、業界再編や大手フロンティアラボの価格決定力への圧力が強まると予測している。実務面では、推論コスト低下により自社サービスへのAI組み込みが進めやすくなる一方、モデル開発側のコスト増がAPI価格やライセンス条件に影響する可能性がある。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+        }
+      ]
+    },
+    {
+      "id": "b0752e714401",
+      "importance": "high",
       "category": "product",
-      "title_ja": "Meta、30Bマルチモーダルモデル「Muse Glimmer 1.5」を公開",
-      "summary_ja": "Meta Superintelligence Labsがエージェント・コーディング向けの30B密な因果言語モデル「Muse Glimmer 1.5」をApache 2.0ライセンスで公開し、GSQ・RCO手法による非均一GGUF量子化版も合わせて提供された。",
+      "title_ja": "音声付き動画生成モデルMAGI-2がHugging Faceに公開",
+      "summary_ja": "482B（うち約27Bが各トークンで活性化）のMoE構成を持つテキスト・画像・参照素材からの音声付き動画生成モデルMAGI-2が公開された。540pまたは720pの映像とステレオ音声を1パスで同時生成できる。",
       "sources": [
         {
           "name": "Hugging Face",
-          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+          "url": "https://huggingface.co/sand-ai/MAGI-2"
         }
       ]
     },
     {
-      "id": "cff45173d541",
+      "id": "9946bd40ebda",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "AWS、AIエンジニア離任時の知見継承に「Reuse Layer」提案",
+      "summary_ja": "AWSのブログは、常駐型AIエンジニアが離任すると調整済みのプロンプトやパイプラインが失われる課題に対し、検証済みの構成要素を意図ベースで検索・再利用できるガバナンス付きカタログ「Reuse Layer」のアーキテクチャを提案している。",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/"
+        }
+      ]
+    },
+    {
+      "id": "123a25d23195",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "2.6GBのMarlin-4Bが大型モデルを上回る性能と報告",
+      "summary_ja": "2.6GBサイズのモデルMarlin-4Bが、Mistral 24BやGemma 12Bを上回る性能を115トークン/秒で達成したと報告されている。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/simeronAI/marlin"
+        }
+      ]
+    },
+    {
+      "id": "aedbdae572fd",
       "importance": "medium",
       "category": "business",
-      "title_ja": "トランプ氏、AI輸出規制法案に署名せず成立を容認",
-      "summary_ja": "トランプ大統領は中国への先端AIチップ輸出を制限する法案について、署名はしないものの成立を容認すると表明した。",
+      "title_ja": "XPeng CEO、人型ロボット事業が自動車より高収益化と予測",
+      "summary_ja": "XPengのHe Xiaopeng CEOは、人型ロボット事業が3〜4年以内に自動車事業より高い利益を生むとTechCrunchに語った。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+        }
+      ]
+    },
+    {
+      "id": "1ceec18528e4",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "Qwen4-35B-A3Bの量子化GGUF版が公開",
+      "summary_ja": "Unslothが提供するQwen4-35B-A3BのDynamic v3.5 GGUF量子化版が公開され、精度向上と推論の効率化が図られている。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+        }
+      ]
+    },
+    {
+      "id": "6786eb116754",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "Meta、AIに関する社内外の発信に差との報道",
+      "summary_ja": "TechCrunchは、Metaが公には楽観的なAI戦略を発信する一方、社内では最高AI責任者Alexandr Wangが異なる認識を示していたと報じている。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+        }
+      ]
+    },
+    {
+      "id": "014fff1eb78e",
+      "importance": "medium",
+      "category": "tool",
+      "title_ja": "254KBの超軽量CPU向けTTSモデル「Kanti TTS」公開",
+      "summary_ja": "わずか254KBから動作するCPU専用のオープンソース音声合成モデル「Kanti TTS」がプレビュー公開された。",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://kantiai.com/"
+        }
+      ]
+    },
+    {
+      "id": "b9374b63065b",
+      "importance": "medium",
+      "category": "product",
+      "title_ja": "マルチモーダルモデルMiniCPM-o-5_5が公開",
+      "summary_ja": "any-to-any形式に対応するマルチモーダルモデルMiniCPM-o-5_5がHugging Faceに公開された。",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+        }
+      ]
+    },
+    {
+      "id": "21022bb6a336",
+      "importance": "medium",
+      "category": "funding",
+      "title_ja": "Nvidia、2023年以降のAI・ロボティクス投資先をまとめ",
+      "summary_ja": "TechCrunchは、Nvidiaが2023年以降に投資した100社超のAI・ロボティクス関連スタートアップのうち主要な投資先をまとめている。",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+        }
+      ]
+    },
+    {
+      "id": "410813efb31a",
+      "importance": "medium",
+      "category": "business",
+      "title_ja": "Sony、PlayStationの個人データをAI学習に利用と判明",
+      "summary_ja": "Sonyはユーザー通知前の数カ月間からPlayStationアカウントの個人データをAIシステムの学習に利用していたことが明らかになった。",
       "sources": [
         {
           "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
-        }
-      ]
-    },
-    {
-      "id": "0dedfcf6a7e4",
-      "importance": "medium",
-      "category": "business",
-      "title_ja": "2026年、AIがセキュリティ分野を大きく変えた1年に",
-      "summary_ja": "Ars Technicaが2026年を振り返り、AIがセキュリティ対策に与えた影響について光と影の両面を報じた。",
-      "sources": [
-        {
-          "name": "Ars Technica AI",
-          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
-        }
-      ]
-    },
-    {
-      "id": "0032b46613aa",
-      "importance": "medium",
-      "category": "product",
-      "title_ja": "Claude Desktopの隠れたデバイスチェックが話題に",
-      "summary_ja": "Claude Desktopが実行する非公開のデバイスチェックの有無を確認する方法がHacker Newsで共有された。",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://github.com/LayoutXML/Umber-Finch-check"
-        }
-      ]
-    },
-    {
-      "id": "b9d3fd04362d",
-      "importance": "medium",
-      "category": "tool",
-      "title_ja": "Bedrock、基盤モデルのライフサイクル管理手法を解説",
-      "summary_ja": "AWSが、Bedrockの基盤モデルに設定されているActive・Legacy・End-of-Lifeのライフサイクルに対応するため、モデルインベントリや評価基盤、フォールバック戦略を設計時から準備する方法を解説した。",
-      "sources": [
-        {
-          "name": "AWS Machine Learning Blog",
-          "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/"
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
         }
       ]
     }
   ],
   "budget": {
-    "spent_usd": 13.7329,
-    "run_cost_usd": 0.0615,
-    "average_run_usd": 0.0783,
-    "runs_recorded": 149
+    "spent_usd": 13.7976,
+    "run_cost_usd": 0.0646,
+    "average_run_usd": 0.0764,
+    "runs_recorded": 150
   }
 }
