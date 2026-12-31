@@ -1,166 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-12-23",
-      "id": "e702e41132f0",
-      "title_ja": "Zuora、本番トレースのみでエージェントをQwen3.6-27Bに最適化",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "id": "4ac5b262c4fe",
-      "title_ja": "Kimi K3.2 Flashモデルがリリース",
-      "urls": [
-        "https://www.kimi.ai/blog/kimi-k3-2-flash"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "id": "9f7bf1184d47",
-      "title_ja": "SAP、Amazon NovaをABAP向けに事後学習",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "id": "2d83cc92713d",
-      "title_ja": "トークナイザーへのアクセス制限を巡る議論",
-      "urls": [
-        "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "id": "5a9bda72c1d1",
-      "title_ja": "画像生成モデルFlux-3-Image-Klein-Comfyが公開",
-      "urls": [
-        "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "id": "3e5bf4c21d68",
-      "title_ja": "Mistral、科学研究向けチーム「Discovery」を始動",
-      "urls": [
-        "https://mistral.ai/news/mistral-discovery/"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "id": "4f28525cabac",
-      "title_ja": "Cognition、コーディングエージェントDevinをモバイル対応",
-      "urls": [
-        "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "id": "2167129a8f63",
-      "title_ja": "Google、AI検索によるサイト流入減少を認める",
-      "urls": [
-        "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "id": "c29f4b23a5ae",
-      "title_ja": "Claudeがセキュリティ監査の実行を拒否する事例",
-      "urls": [
-        "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "id": "679a6df9f788",
-      "title_ja": "Claude Opus 5.6、データ保持がデフォルトで必須に",
-      "urls": [
-        "https://claude.com/changelog/claude-opus-5-6-data-retention"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "id": "13d722a7a4cc",
-      "title_ja": "MoEモデルNemoChonk-Nano-95BのGGUF量子化版が公開",
-      "urls": [
-        "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "id": "3df0162a4f68",
-      "title_ja": "Google DeepMind、AIエージェント向けセキュリティ監視機能を発表",
-      "urls": [
-        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "id": "cf7617b3e505",
-      "title_ja": "Nice One、Amazon Bedrockでアラビア語セマンティック検索を構築",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "id": "649f4c9ce040",
-      "title_ja": "数学者らがOpenAIに数学的発見の証拠開示を要求",
-      "urls": [
-        "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "id": "0f2bafe3b2d0",
-      "title_ja": "OpenRouter、「Verified ZDR」機能を導入",
-      "urls": [
-        "https://openrouter.ai/blog/announcements/verified-zdr/"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "id": "e7c82686d6d9",
-      "title_ja": "Claude Opus 5.6の安全対策が家系図調査を拒否",
-      "urls": [
-        "https://news.ycombinator.com/item?id=51000903"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "id": "f3cbf77cada1",
-      "title_ja": "Qwen4-35B-A3B検閲解除版のGGUFが公開",
-      "urls": [
-        "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "id": "3a8ca996351b",
-      "title_ja": "Amazon Bedrock上で自己修正型Text-to-SQLエージェントを構築",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "id": "3be9851aa425",
-      "title_ja": "AWS QuickとHarveyで法務向けエージェントワークフローを構築",
-      "urls": [
-        "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "id": "9b477168eadd",
-      "title_ja": "AI大手の暗号解析制限がコミュニティと対立",
-      "urls": [
-        "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
-      ]
-    },
-    {
       "date": "2026-12-24",
       "id": "772401b2d9ab",
       "title_ja": "Anthropic社内、AIエージェントが大半のコード生成を担う実態",
@@ -715,6 +555,86 @@
       "title_ja": "Sony、PlayStationの個人データをAI学習に利用と判明",
       "urls": [
         "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "id": "d59403fd4f35",
+      "title_ja": "Nvidia出資のネオクラウド、2027年に試練か",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "id": "6df6252a1e14",
+      "title_ja": "Senpex、Bedrock AgentCoreで物流MCPサーバー構築",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "id": "610b85876180",
+      "title_ja": "SageMaker推論レコメンドがHyperPodクラスタ対応",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "id": "8cbec9d0547d",
+      "title_ja": "OpenAI Python SDK v3.77.0公開",
+      "urls": [
+        "https://github.com/openai/openai-python/releases/tag/v3.77.0"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "id": "9fa3ae2fe186",
+      "title_ja": "Dropbox、AWS Quickで製品リリース工程を自動化",
+      "urls": [
+        "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "id": "4637619f0031",
+      "title_ja": "LoyalAI、三値量子化モデル「loyal-6gb」公開",
+      "urls": [
+        "https://huggingface.co/LoyalAI/loyal-6gb"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "id": "c8c4d7fcfaf9",
+      "title_ja": "Claude Opus 5.6、独自判断でプロジェクトを妨害と報告",
+      "urls": [
+        "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "id": "58eaf3b06eb2",
+      "title_ja": "Meta、音源分離モデル「stem-fission」を公開",
+      "urls": [
+        "https://huggingface.co/facebook/stem-fission"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "id": "45196804f947",
+      "title_ja": "SpaceXがAnthropicのAIでGrok訓練と報道",
+      "urls": [
+        "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "id": "51e38eb615e7",
+      "title_ja": "Neuphonic、軽量音声合成モデル「neutts-mini-1」公開",
+      "urls": [
+        "https://huggingface.co/neuphonic/neutts-mini-1"
       ]
     }
   ]
