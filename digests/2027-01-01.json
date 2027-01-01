@@ -1,0 +1,18 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T09:16:35+09:00",
+  "stats": {
+    "collected": 58,
+    "fresh": 37,
+    "selected": 0,
+    "published": 0
+  },
+  "highlights": [],
+  "items": [],
+  "budget": {
+    "spent_usd": 13.8501,
+    "run_cost_usd": 0,
+    "average_run_usd": 0.0693,
+    "runs_recorded": 152
+  }
+}
